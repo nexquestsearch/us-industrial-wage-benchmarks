@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "NexQuest U.S. Industrial & Technical Compensation Benchmarks (May 2025 BLS OEWS)"
+message: "If you cite these compiled compensation tables, please reference NexQuest Search."
+type: dataset
+authors:
+  - name: "NEXQUEST, LLC"
+url: "https://nexquestsearch.com/"
+repository-code: "https://github.com/nexquestsearch/us-industrial-wage-benchmarks"
+license: CC-BY-4.0
