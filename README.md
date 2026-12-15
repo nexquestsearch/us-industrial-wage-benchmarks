@@ -1,5 +1,7 @@
 # U.S. Industrial & Technical Compensation Benchmarks (Latest BLS OEWS: May 2025, Published May 2026)
 
+[![DOI](https://zenodo.org/badge/github/1497301648.svg)](https://doi.org/10.5281/zenodo.25224167)
+
 Compiled by **NexQuest (NEXQUEST, LLC)** from the latest official U.S. Bureau of Labor Statistics (BLS) OEWS release (May 2025 estimates, published May 2026) across Construction, Engineering, Manufacturing, and Energy roles.
 
 Explore interactive role and market benchmarks on [nexquestsearch.com](https://nexquestsearch.com/):
