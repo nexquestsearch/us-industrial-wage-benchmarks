@@ -1,0 +1,29 @@
+{
+  "upload_type": "dataset",
+  "title": "NexQuest U.S. Industrial & Technical Compensation Benchmarks (May 2025 BLS OEWS)",
+  "description": "<p>Compiled by <strong>NexQuest (NEXQUEST, LLC)</strong> from the latest official U.S. Bureau of Labor Statistics (BLS) OEWS release (May 2025 estimates, published May 2026). Covers 326 verified U.S. compensation rows across Construction, Engineering, Manufacturing, and Energy roles.</p><p>Explore full market benchmarks at <a href=\"https://nexquestsearch.com/\">nexquestsearch.com</a>: <a href=\"https://nexquestsearch.com/construction-recruiters/\">Construction</a>, <a href=\"https://nexquestsearch.com/engineering-recruiters/\">Engineering</a>, <a href=\"https://nexquestsearch.com/manufacturing-recruiters/\">Manufacturing</a>, and <a href=\"https://nexquestsearch.com/energy-recruiters/\">Energy</a>.</p>",
+  "creators": [
+    {
+      "name": "NEXQUEST, LLC",
+      "affiliation": "NexQuest"
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "BLS OEWS",
+    "U.S. industrial wages",
+    "construction compensation",
+    "engineering salaries",
+    "manufacturing wages",
+    "energy sector compensation",
+    "NexQuest"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nexquestsearch.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
