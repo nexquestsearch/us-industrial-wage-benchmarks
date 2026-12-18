@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
-  "title": "NexQuest U.S. Industrial & Technical Compensation Benchmarks (May 2025 BLS OEWS)",
-  "description": "<p>Compiled by <strong>NexQuest (NEXQUEST, LLC)</strong> from the latest official U.S. Bureau of Labor Statistics (BLS) OEWS release (May 2025 estimates, published May 2026). Covers 326 verified U.S. compensation rows across Construction, Engineering, Manufacturing, and Energy roles.</p><p>Explore full market benchmarks at <a href=\"https://nexquestsearch.com/\">nexquestsearch.com</a>: <a href=\"https://nexquestsearch.com/construction-recruiters/\">Construction</a>, <a href=\"https://nexquestsearch.com/engineering-recruiters/\">Engineering</a>, <a href=\"https://nexquestsearch.com/manufacturing-recruiters/\">Manufacturing</a>, and <a href=\"https://nexquestsearch.com/energy-recruiters/\">Energy</a>.</p>",
+  "title": "NexQuest U.S. Industrial & Technical Compensation Benchmarks and Metro Bottleneck Rankings (BLS OEWS + Census CBP + Permits + EIA + FRED)",
+  "description": "<p>Compiled by <strong>NexQuest (NEXQUEST, LLC)</strong> from the latest official U.S. Bureau of Labor Statistics (BLS) OEWS release (May 2025 estimates, published May 2026), BLS JOLTS turnover series, U.S. Census County Business Patterns (CBP), Census Building Permits Survey, EIA State Electricity Profiles, and Federal Reserve (FRED) metro/state unemployment series. Covers 408 verified compensation rows, 58 specialty scarcity rankings, and 279 metro-vs.-metro bottleneck rankings across Construction, Engineering, Manufacturing, and Energy roles.</p><p>Concept DOI: <a href=\"https://doi.org/10.5281/zenodo.25224167\">10.5281/zenodo.25224167</a>. Explore full market benchmarks at <a href=\"https://nexquestsearch.com/\">nexquestsearch.com</a>: <a href=\"https://nexquestsearch.com/construction-recruiters/\">Construction</a>, <a href=\"https://nexquestsearch.com/engineering-recruiters/\">Engineering</a>, <a href=\"https://nexquestsearch.com/manufacturing-recruiters/\">Manufacturing</a>, and <a href=\"https://nexquestsearch.com/energy-recruiters/\">Energy</a>.</p>",
   "creators": [
     {
       "name": "NEXQUEST, LLC",
@@ -12,6 +12,12 @@
   "license": "CC-BY-4.0",
   "keywords": [
     "BLS OEWS",
+    "BLS JOLTS",
+    "Census County Business Patterns",
+    "Census Building Permits Survey",
+    "EIA electricity generation",
+    "FRED",
+    "metro labor bottleneck",
     "U.S. industrial wages",
     "construction compensation",
     "engineering salaries",
@@ -24,6 +30,11 @@
       "identifier": "https://nexquestsearch.com/",
       "relation": "isSupplementTo",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25224167",
+      "relation": "isIdenticalTo",
+      "scheme": "doi"
     }
   ]
 }
