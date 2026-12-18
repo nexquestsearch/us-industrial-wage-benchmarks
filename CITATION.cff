@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-title: "NexQuest U.S. Industrial & Technical Compensation Benchmarks (May 2025 BLS OEWS)"
-message: "If you cite these compiled compensation tables, please reference NexQuest Search."
+title: "NexQuest U.S. Industrial & Technical Compensation Benchmarks and Metro Bottleneck Rankings"
+message: "If you cite these compiled compensation tables, scarcity rankings, or metro bottleneck rankings, please reference NexQuest Search."
 type: dataset
+doi: "10.5281/zenodo.25224167"
 authors:
   - name: "NEXQUEST, LLC"
 url: "https://nexquestsearch.com/"
