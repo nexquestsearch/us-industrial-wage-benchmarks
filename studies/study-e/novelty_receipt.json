@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "energy-industrial-process-engineering-workforce-bottlenecks",
+  "topic_title": "U.S. Energy Output, Refining Capacity, and Power Generation vs. Chemical, Petroleum, and Process Engineering Workforce by State",
+  "sector": "Energy",
+  "checked_utc": "2026-12-24T00:00:11Z",
+  "search_backend": "custom_search_fn",
+  "queries": [
+    "US chemical petroleum engineer shortage 2025 2026",
+    "US refinery capacity energy workforce engineering",
+    "electric power generation workforce engineering wages"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "EIA-923 electricity generation state capacity",
+    "EIA refinery atmospheric crude distillation B/CD",
+    "BLS QCEW NAICS 211 324 325 2211",
+    "May 2025 BLS OEWS 17-2041 17-2171 chemical petroleum"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 29,
+  "max_overlap_score": 0.0909,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "US chemical petroleum engineer shortage 2025 2026",
+      "title": "Iran war will debilitate petrochemicals for the rest of 2026 - Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMk5mM2ZzSVRQZkdQd3lGUkhlYUkxU1VYd1R6Szl6NG1SQnVlWE5BR0U0aEpESkpuNmZnMG8tejVwOG1Kc1NmVzRSN0tGcE5TT0s2UGJPbU9JT1dxMjlLYXM0R3ZiWkJYUVJXWW1ZcER5UEtMc0dWdk9hUmdyNzlqNENiNk1KN2VTRmtNVw?oc=5",
+      "source": "Chemical & Engineering News",
+      "published": "Thu, 02 Apr 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electric power generation workforce engineering wages",
+      "title": "4 Workforce Trends in Nuclear Energy in 2026 - Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tamxjTTlUQnJXRjRkNHVsamQyTDNqdGhmcldZT252RzhueE9Jd0dzUGVrcUJrVGc1R0Q0YXBaNUF3LWVxQk5aSHhQNDdsNm1PSXRSQ2k4MDVZbWtBR1Y1Ykw0Q2NPaWlMazFFcTd5ZTB3ckhNRW42Z1MybTY4UQ?oc=5",
+      "source": "Department of Energy (.gov)",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "Nuclear Reactor Safety Training and Workforce Development Program - Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGdLZlhCeVFwYldxQVU4TmdvbjNtYkM4MXhnVmpNVFNlUjVtSG1iazIxOEJaQ21iOWEyMHFhNGxROUh6WUxGc3hFRTZjZVJabE10ZjFPX0NyR0hfMzlOT3FhWE9sekszNkg3LWQwOUUwd3hNVjd6aWJmcm81R1M1OTNuOV9CT3FZT1hSWW84X0M3S1RId0E?oc=5",
+      "source": "Department of Energy (.gov)",
+      "published": "Tue, 15 Dec 2026 18:19:29 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "University of Utah gets $5M federal grant to bolster mining engineering, supply chain workforce - KSL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYU5UdmpSTk9aMmlQSGt5RlJJSEowall2ZmlWMF9oU0dSb0xWVlFxeVhqNGw0cFh6RERrMmtzQVZWbWtWUC1pNlFiNFpSYzJYSGkzVGVEbUwyVk9oRldBVDNNQnduOWJVTmFvYzh6V0JDNzd0RjFveElGSnhqU0FYQXRoaUgzRWJCRThvVFhycnhieWtnR3RtWU1vcUxqV29HTUZLOU00WEkyQy1QYkltS0hZOW5uSE9faUdVRnJQRmd1aF9uejZERVVn?oc=5",
+      "source": "KSL",
+      "published": "Mon, 21 Dec 2026 13:24:34 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US chemical petroleum engineer shortage 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "A new opportunity to rebuild America\u2019s mining workforce - Global Mining Review",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlBxd1JFNlB2b3lmS1BKb2xjREZqcEFyeW5nZFI4S0lIeU5WaXJkRzVZb01yU05xMGZPZXkyUlA0M3BMWndSOHB4dURjRWEzMURqbXc0MUcwOXg1Q2owa3BOb29fUTlzWmx6dVZ3TC1hdnR2WGUzQzI4R2loYVgtaVEtQk0ySXo1OW9nWDFZU0xwUENxS1B6TmtzRjNTTk9PRlBIeHBmeDh6UQ?oc=5",
+      "source": "Global Mining Review",
+      "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US chemical petroleum engineer shortage 2025 2026",
+      "title": "Building a domestic critical mineral workforce through immigration - Niskanen Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTduandsYVozWGFmbXRHZXE1dGp6NE5iNm8ta256dG5ETEtvdnUxRGJCLWVMdTZMby1oa0Vra09GRTZ6dnBqMktQbDhoQjR1T2JBWDZqNFVOWDRtT1oyV1ZVTDlVY2JBYmUyLXh2YUJUVHVRMEJKQ2dZMzVyVGkzQl9XZGlHenplaUx3bVBVMHpSWnJaQml6X09kRC1wRzQ?oc=5",
+      "source": "Niskanen Center",
+      "published": "Thu, 14 Aug 2025 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US chemical petroleum engineer shortage 2025 2026",
+      "title": "China has been preparing for a global energy crisis for years. It is paying off now - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLUV5MjRYbGNUbFJmLWpNMFFUTTF6OXhROW9UV2M2ZW9TYTBWd212UDBYTkwzWGNhUXJfVEdoYXZiRTU0MHZNNzdHSjlEbUFfN3BDS0QtRkVOM1JoVUNwRV93YUtfcTEzTExyU0VkSE1qYzVMS05ZRVZkNE1xdlptdk9JY2xmWjhFZFVfdGVB?oc=5",
+      "source": "The Guardian",
+      "published": "Thu, 19 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electric power generation workforce engineering wages",
+      "title": "Civil engineering salaries continue to rise as industry evolves - American Society of Civil Engineers (ASCE)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnU0eXhTOXZ5ZERNTXUxUUlGdU9DeTYxcmpSNlplMl9QWW5TRi0xZFM3X3BhN2kzakJ2Tk52TzNTa29SSnRWMjB1V2lQeFNBOE1mUUM5c1dGN3BOV2RWZER1d1hobnhBdUh6dl9NY28td21yNW81dnpsYVR6cHN6cndlSkNpT2JTbFQtYVIyMDc3dzVYLXBvWUd5OXNwSzVLR1FnalZLdUY4a0tFdl9ZVGRTSmZZTERmVG0xVENBZDlhdEhNRnktcFFteWowSk1OM0pTMElfbm9XUXdrdjdQcFBRRzQ?oc=5",
+      "source": "American Society of Civil Engineers (ASCE)",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "Dangote Group selects Honeywell Technologies for US$300 million project scope - Hydrocarbon Engineering",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb2tKMllPYW9WQU5XTlMyaUFDM2FPUENiWXRFYXdaeFM3WTFkcEduaVRyaXhYU0JqQzRjM0l1ckZSZGd0ZWhPckp6R2xBZTh3WnE5MjJicmpEb1JTb3k5YWVZVHNTaFJJT3gxb0htdkZSQ3NpbXlTN1JfQ2FNTkJnR2RJUDFMaTNYaGxNM3JrN01aT3BvYndDQi1LYVBCSHFRR3J2dDZsUnNxdmxISERrTUNRdjV5Y0FmNWR0YzA0RWl5WGt5cjNuWmpJRlg1bVU?oc=5",
+      "source": "Hydrocarbon Engineering",
+      "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electric power generation workforce engineering wages",
+      "title": "Data center rush worsens shortages of power, grid workers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2R6LTFPRGt1THNBcEFRY3dwbUtLRk5ldUozbG9HMnJsWkl5WGZSNUNRdzlGRkdWQUFpQUE5dEhKMnBNeUhnMUh5ZlEzX1NvVUh2TVJJWXZJXzRKWVYzVXctTmdIMGNFQko0cXhxd21BWWNIUFIxS0dCT3F0b1lsSnNEV1lCdk0yX2Q0eWFnWVI3ZzVDZjU4OEFBYU5lbm56WVFORUVzR29mRzkySUhheFJ3?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 18 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "Feds eye New England universities in push to reshore rare earth metal refining - New Hampshire Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUUFzNEprN2NQaE9kMWphQ3ZUMFMwRE84R2RwWUJzZkxfRTRGMWdtN2xpUDd0cDdoVFR5X0p1UmNUZkxWWHJHNklucHlnbndvTG1kUENNTjNDRGswbUw4RUNRZ2RxdFpYNDFvLTd4Z1NkVm5UZWVlSndZM2pVZE0xRFlNVjJieW1aWkxZZnBpZVZQTmNxNGk3MUczRmdXaDkza1pLNTBldTE5MnRaTVBoVWVVd1ZaZDlOUkZzTVByM0M?oc=5",
+      "source": "New Hampshire Bulletin",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electric power generation workforce engineering wages",
+      "title": "Growth Prospects, High Wages Seen for U.S. Energy Economy - RTO Insider",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnRXM2ZiOWtmSTV2QXpDMGhiSmtRZW9LanFLcVN5NlR5c2VLN1RKWU1kOVNqZkd1XzJ1NjJjTmY1am4ya0VsZHlyRmtHWkdSTmlhT2FwcFhJaTR1VWJvT013a2gtV1lYTnA0VlhycGxtYXY2UHozaWhKYXU2bEdzeVdVT3JnTHZ0akJIMmFUQXo?oc=5",
+      "source": "RTO Insider",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electric power generation workforce engineering wages",
+      "title": "Help Wanted: Staffing Strategies for the Power Industry - POWER Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnhTYTlOVHJ1VVRVckRTMkIzV0tXckxYTHJwUUZBTDJOdUlVbjQ0ZHBBd2FJMmUxSUtiRk04bTdBMk14QktRSVNTVVlHX1JJYnFnZHZCdmFaOU5ZUS00Y1c5aGRpaGw5a3Fabnd3dUFFbzRtMWQ3VHN3RTh5V3BnSFNYclJ2ZUlKUjJjeVF4cGRyZC1hXy0xM2Y2QXg?oc=5",
+      "source": "POWER Magazine",
+      "published": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US refinery capacity energy workforce engineering",
+      "title": "Interested in Becoming an AFFO Reviewer? - Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yZ2psX3ZBdDlzUzVmQUk0c3ZyNUp0SlI1NUxzLXZzU2lQdXVyXzU2M0pRUmpfQ19fTnB5RUxSU0JDN2ZDNlExX0NlYmU4SlVKNUpQMlJjMUhvcm5MZldwX1JfNFJ3VmJCVmRGRTB4OHV3TEZmdUE?oc=5",
+      "source": "Department of Energy (.gov)",
+      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins EIA-923 51-state net electricity generation (2023-2025), EIA Refinery Capacity Report 2026 operable atmospheric crude distillation capacity (B/CD), EIA SEDS 2024 energy production and industrial consumption (Billion Btu), BLS QCEW private NAICS 211, 324, 325, and 2211 establishments and employment, and May 2023 to May 2025 BLS OEWS counts and CPI-U deflated wages across SOC 17-2041, 17-2141, 17-2171, 17-2112, and 17-2071.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "c9ec51c047d4994c93a33a6020bed4b76a811ead374f171d0f610806a24e1106"
+}

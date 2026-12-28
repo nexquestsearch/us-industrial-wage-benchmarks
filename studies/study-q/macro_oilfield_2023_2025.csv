@@ -1,0 +1,13 @@
+metric_id,record_type,label,series_or_soc,emp_2023,emp_2025,emp_chg_pct,val_2023,val_2024,val_2025,val_2026,val_2023_usd,val_2025_usd,val_2026_usd,latest_usd,nominal_chg_pct,real_chg_pct,p75_2025,p90_2025,note
+SOC_17_2171,bls_national_oews,Petroleum Engineers,17-2171,20390,18060,-11.43,135690,,144910,,135690,144910,,,6.79,1.03,197920,253200,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_19_2042,bls_national_oews,Geoscientists (ex. Hydrologists),19-2042,24620,23470,-4.67,92580,,101920,,92580,101920,,,10.09,4.15,139380,200230,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_47_5013,bls_national_oews,"Service Unit Operators, Oil & Gas",47-5013,46150,43140,-6.52,55750,,58160,,55750,58160,,,4.32,-1.3,73230,97560,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_47_5012,bls_national_oews,"Rotary Drill Operators, Oil & Gas",47-5012,12180,12600,3.45,61770,,67890,,61770,67890,,,9.91,3.98,81360,101860,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_47_5071,bls_national_oews,"Roustabouts, Oil & Gas",47-5071,43830,44970,2.6,46340,,46960,,46340,46960,,,1.34,-4.13,58120,64530,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+CPI_U_MAY,bls_cpi_u,BLS CPI-U All Urban Consumers (May 2023-May 2025 baseline),CUUR0000SA0,,,,304.127,,321.465,336.04,,,,,5.7,0.0,,,May 2023 (304.127) to May 2025 (321.465) NSA; Nov 2026 = 336.04; 2025 M10 absent
+EIA_US_CRUDE_MBBL,eia_crude_prod,"U.S. Crude Oil Field Production (incl. Federal Offshore, k bbl)",EIA_CRUDE_US,,,,4734700,4855656,4986606,,,,,,5.32,,,,PET_CRD_CRPDN_ADC_MBBL_A.xls; thousand barrels; includes Federal Offshore Gulf and Pacific
+FRED_DCOILWTICO,fred_spot_price,WTI Spot Crude Oil Annual Avg ($/bbl),DCOILWTICO,,,,77.5765,76.6322,65.3881,86.9773,77.58,65.39,86.98,86.64,-15.71,,,,Daily spot annual average; latest 2026-12-22 = $86.64
+FRED_DHHNGSP,fred_spot_price,Henry Hub Natural Gas Spot Annual Avg ($/MMBtu),DHHNGSP,,,,2.5336,2.1905,3.5161,3.376,2.53,3.52,3.38,2.7,38.78,,,,Daily spot annual average; latest 2026-12-22 = $2.70
+QCEW_211_US_DIS,bls_qcew_macro,"Oil & Gas Extraction (NAICS 211, disclosed)",211,115429,116052,,6402,,6113,,,,,,,,,,"2025: 41 present, 12 suppressed 'N'"
+QCEW_213111_US_DIS,bls_qcew_macro,"Drilling Oil & Gas Wells (NAICS 213111, disclosed)",213111,43960,37464,,2108,,2015,,,,,,,,,,"2025: 45 present, 15 suppressed 'N'"
+QCEW_213112_US_DIS,bls_qcew_macro,"Support Activities for Oil & Gas (NAICS 213112, disclosed)",213112,219536,213043,,14027,,13638,,,,,,-2.77,,,,"2025: 47 present, 11 suppressed 'N'"

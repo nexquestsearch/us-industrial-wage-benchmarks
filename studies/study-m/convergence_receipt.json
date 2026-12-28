@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-automotive-ev-plastics-manufacturing-workforce",
+  "verified_utc": "2026-12-24T00:46:12Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-auto-ipg-2021-2026.png": "63751b569e7e0f8e40b5e20ba6dbab05fc64ee6907a8fbebf1e6503ea4848f0c",
+    "chart-auto-parts-top10-states.png": "7f007e315a3796febd67acee3405ad41efbec03704a0db5dc63a0470b7d167ab",
+    "chart-auto-plastics-pay-spread.png": "80219088a4472dd6f94cf7084b79e96b6186157dc881338a298041f27d4954b9",
+    "data.csv": "f9c6e65373210fcc80e28f6ec3df504ab87879827c3134eb7f9261db6a8ba0cd",
+    "index.html": "8bd66461e94bbfd5b7887838795a8efd45cd4770032211abb0854fcb232cc2c0",
+    "macro_auto_plastics_reconciliation.csv": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+    "novelty_receipt.json": "b4019d15f915b668a42797037c8ee52ad0cee01bd8eb9fc273614b755d3c03f5",
+    "reproducible_queries.json": "977a0dc68dacb0b7a39d86b6f07bc2441eddb3cd041aa15acbf0b55d41ee824e",
+    "research_manifest.json": "f045b2df0f64d6a692c7a963a85e942c48b4a4a7111a58bfc22316b96749fc47",
+    "study.md": "07d483b6963c7c53d864ccc8d5e0be325a7bd537b8ccae8cf02002ab6d30874b",
+    "us-automotive-ev-plastics-manufacturing-workforce_verification_brief.pdf": "9af7467e370a1883bf9bd79873f64640fe832ccdeb76c3774f82d51860e0b183"
+  },
+  "bundle_sha256": "1cdc28ae24f5dabd132211759a0b8f22383f50e83bc41b6c31e3283febc5095e",
+  "passed": true,
+  "receipt_sha256": "bb01aa23b694754cfff771ee6d9b4e62d03b3a6f3cbe4dd1d772714bfc20f326"
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "biotech-food-cgmp-plant-quality-engineering-scarcity",
+  "verified_utc": "2026-12-24T00:05:53Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "biotech-food-cgmp-plant-quality-engineering-scarcity_verification_brief.pdf": "db657ddfde4434653819f6db2bdcf8b2ba7c4fb26867600ab8276e473eabcf6d",
+    "chart-biochem-vs-ie-wage-shift.png": "7ed9b73a15bd9cdf1e9fa087bb1b6d19472b654164abc1a20f660ac8449cc42c",
+    "chart-cgmp-emp-per-ie.png": "e6c5cb0f9789a8d88f26d937918c30b76cbc3b5c65852d6da271ea9a6487e08b",
+    "chart-cgmp-sector-mix.png": "228660a4d334c649af5393eed17459bd63259415a9b16a0a06c98d4d70f3fe94",
+    "data.csv": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+    "index.html": "ffa1ac0ce5eb6c22aaca82ce71f1452b6bec53846b3774edd06a42d6161182af",
+    "macro_cgmp_2023_2025.csv": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+    "novelty_receipt.json": "e10c73e8cc28486b7ab7b90e18383c7e97f8f9ca7726cb72db035f75a0b742f8",
+    "reproducible_queries.json": "1beb6bd077696067526d788a0973399899ca4befef0c0830c1a131871e8d0a6e",
+    "research_manifest.json": "5a4bc530d945028da7169aa0034ba2e6638040586bf5fd5138313f3b2885d5f1",
+    "study.md": "15e0a6bba93d6f203e6f9221bf1e2e21c7d906510d0bc5a86f2343f8520b55cf"
+  },
+  "bundle_sha256": "14eb2c64cbad7748936d0e849c598f55f1badbad021c458eba154823aef086d3",
+  "passed": true,
+  "receipt_sha256": "62ce2d56709d950abcc1474fbc84030d7c62ec450516812114d5540b3d9e27f5"
+}

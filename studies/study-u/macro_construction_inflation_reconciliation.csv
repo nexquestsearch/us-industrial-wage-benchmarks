@@ -1,0 +1,25 @@
+record_type,key,label,soc_or_series,year,value_num,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+fhwa_nhcci,NHCCI_2021,FHWA NHCCI (2021),NHCCI_NSA,2021,2.0593,,,,,,,,,0,0,0,Average of 4 quarterly observations; 2003 Q1=1.0000.
+fhwa_nhcci,NHCCI_2022,FHWA NHCCI (2022),NHCCI_NSA,2022,2.6014,,,,,,,,,0,0,0,Average of 4 quarterly observations; 2003 Q1=1.0000.
+fhwa_nhcci,NHCCI_2023,FHWA NHCCI (2023),NHCCI_NSA,2023,3.0142,,,,,,,,,0,0,0,Average of 4 quarterly observations; 2003 Q1=1.0000.
+fhwa_nhcci,NHCCI_2024,FHWA NHCCI (2024),NHCCI_NSA,2024,3.2369,,,,,,,,,0,0,0,Average of 4 quarterly observations; 2003 Q1=1.0000.
+fhwa_nhcci,NHCCI_2025,FHWA NHCCI (2025),NHCCI_NSA,2025,3.2254,,,,,,,,,0,0,0,Average of 4 quarterly observations; 2003 Q1=1.0000.
+fhwa_nhcci,NHCCI_2026,"FHWA NHCCI (2026, Q1 partial)",NHCCI_NSA,2026,3.1348,,,,,,,,,0,0,0,Average of 1 quarterly observations; 2003 Q1=1.0000.
+fred_tlnrescons,TLNRESCONS_2021,Nonresidential Construction Spending (2021),TLNRESCONS,2021,844858.58,,,,,,,,,0,0,0,Average of 12 monthly SAAR observations (USD millions).
+fred_tlnrescons,TLNRESCONS_2022,Nonresidential Construction Spending (2022),TLNRESCONS,2022,968253.58,,,,,,,,,0,0,0,Average of 12 monthly SAAR observations (USD millions).
+fred_tlnrescons,TLNRESCONS_2023,Nonresidential Construction Spending (2023),TLNRESCONS,2023,1192857.67,,,,,,,,,0,0,0,Average of 12 monthly SAAR observations (USD millions).
+fred_tlnrescons,TLNRESCONS_2024,Nonresidential Construction Spending (2024),TLNRESCONS,2024,1294614.67,,,,,,,,,0,0,0,Average of 12 monthly SAAR observations (USD millions).
+fred_tlnrescons,TLNRESCONS_2025,Nonresidential Construction Spending (2025),TLNRESCONS,2025,1309048.5,,,,,,,,,0,0,0,Average of 12 monthly SAAR observations (USD millions).
+fred_tlnrescons,TLNRESCONS_2026,"Nonresidential Construction Spending (2026, Jan-Oct)",TLNRESCONS,2026,1294923.0,,,,,,,,,0,0,0,Average of 10 monthly SAAR observations (USD millions).
+fred_context,TLPBLCONS_2021,Public Construction Spending (2021),TLPBLCONS,2021,358027.5,,,,,,,,,0,0,0,SAAR USD millions monthly avg
+fred_context,TLPBLCONS_2025,Public Construction Spending (2025),TLPBLCONS,2025,537560.08,,,,,,,,,0,0,0,SAAR USD millions monthly avg
+fred_context,WPUSI012011_2021,PPI Construction Materials (2021),WPUSI012011,2021,303.41,,,,,,,,,0,0,0,1982=100 NSA monthly avg
+fred_context,WPUSI012011_2025,PPI Construction Materials (2025),WPUSI012011,2025,337.91,,,,,,,,,0,0,0,1982=100 NSA monthly avg
+fred_context,WPUSI012011_2026_NOV,PPI Construction Materials (Nov 2026),WPUSI012011,2026,382.34,,,,,,,,,0,0,0,Latest reading 2026-11-01
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Items (May 2023 baseline to May 2025),CUUR0000SA0,2025,5.7009,,,,304.127,321.465,,5.7009,,0,0,0,All-items NSA index used to deflate OEWS straight-time median wages.
+bls_national_soc,SOC_17_2051,Civil Engineers,17-2051,2025,-0.5097,327950,367840,12.1634,95890.0,100840.0,163220.0,5.7009,-0.5097,0,0,0,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."
+bls_national_soc,SOC_11_9021,Construction Managers,11-9021,2025,3.7065,329190,380360,15.5442,104900.0,114990.0,189440.0,5.7009,3.7065,2,0,0,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."
+bls_national_soc,SOC_13_1051,Cost Estimators,13-1051,2025,-0.3302,220970,224220,1.4708,74740.0,78740.0,130820.0,5.7009,-0.3302,0,0,0,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."
+bls_national_soc,SOC_47_2111,Electricians,47-2111,2025,-2.9357,712580,757220,6.2646,61590.0,63190.0,108510.0,5.7009,-2.9357,0,0,0,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."
+bls_national_soc,SOC_47_2073,Operating Engineers,47-2073,2025,0.8227,450370,478090,6.1549,56160.0,59850.0,101090.0,5.7009,0.8227,0,0,0,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."
+bls_national_soc,SOC_47_2221,Structural Ironworkers,47-2221,2025,-5.3633,63780,68380,7.2123,62760.0,62780.0,108260.0,5.7009,-5.3633,1,1,8,"All-industry BLS OEWS straight-time gross annual wages (excludes OT, per diem, bonuses, benefits)."

@@ -1,0 +1,7 @@
+e02933898af28775826fa2fd0ff1ac1b8a8dbae46859de32353da7f62fb74a65  ./chart-infra-per-pe.png
+3390786057e04131a70d23b2fbc3c66d5061170ef81d5117d19ec40c88ba9879  ./chart-stamp-dependency.png
+1d07fa05a69557220ff044a83e9da95854db732d54afe988888d49e1ffb10f6a  ./data.csv
+3e4fc06d8a8e1e734f905ea97dda309e9c1366daeb047b45dd3a4c0d5f490b2d  ./federal-infrastructure-dollars-vs-licensed-engineers_verification_brief.pdf
+c604555081bc3be6487115c493b6624ae0985e39959ad918999fa9ba9b877140  ./README.md
+c82bbe2c160d9f1a6c60681b86e35419dd0f62629bc98fae9dae436a90d3e403  ./reproducible_queries.json
+745952731b7667bd0b2bffe222c68d4fcb3b6e8082c6f56fbd771252c1953826  ./study_a_v1_1_macro_summary.csv

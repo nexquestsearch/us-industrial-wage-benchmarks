@@ -1,0 +1,1144 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-l-nuclear-mining-workforce",
+  "slug": "us-nuclear-mining-critical-minerals-engineering-workforce",
+  "route_path": "/resources/us-nuclear-mining-critical-minerals-engineering-workforce/",
+  "title": "U.S. Nuclear Power & Critical-Minerals Mining Engineering Workforce",
+  "meta_title": "Nuclear & Mining Engineering Workforce | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 212 and 221113 joined with EIA nuclear generation, May 2023-2025 OEWS engineering wages, and FRED IPMINE across 51 jurisdictions.",
+  "dek": "Between May 2023 and May 2025, national Nuclear Engineer employment (SOC 17-2161) jumped +20.22%. Over the same May 2023-May 2025 baseline window, Nuclear Power Reactor Operators (SOC 51-8011) fell -10.59%. Mining and Geological Engineers (SOC 17-2151) fell -13.64%. Meanwhile, U.S. nuclear net generation rose +1.35% over the 2023-2025 baseline. Over the same window, FRED `IPMINE` averaged +0.76% higher.",
+  "sector": "Energy & Mining",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + EIA + May 2023-2025 OEWS + IPMINE",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 212, 221113)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline private-sector (`own_code=5`)"
+    },
+    {
+      "id": "eia-nuc-api",
+      "name": "EIA Electric Power Operational Data API v2 (Nuclear Net Generation)",
+      "url": "https://www.eia.gov/electricity/data.php",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline annual (fueltypeid=NUC, sectorid=99)"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, 5 Nuclear & Mining SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "fred-ipmine",
+      "name": "Federal Reserve / FRED Mining Industrial Production (IPMINE)",
+      "url": "https://fred.stlouisfed.org/series/IPMINE",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline through 2026-11-01 SA"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.eia.gov/electricity/data.php",
+    "https://www.bls.gov/oes/",
+    "https://fred.stlouisfed.org/series/IPMINE",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions stay in data.csv. In 2025 NAICS 212, DC has no row and 6 states (DE, HI, LA, ME, RI, VT) carry disclosure_code='N'. In 2025 NAICS 221113, 28 states are present and 25 carry disclosure_code='N' (only MD, PA, SC disclosed). All suppressed cells stay blank."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+  "additional_csv_files": [
+    {
+      "path": "macro_nuclear_mining_2023_2025.csv",
+      "sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "label": "Download National OEWS, CPI-U, EIA, FRED IPMINE & QCEW Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-nuclear-gen-top10-states.png",
+      "path": "chart-nuclear-gen-top10-states.png",
+      "sha256": "5ca400bc01aa364083765a90efae07360b4fa4642dc938e4dc0261dd53b2f481",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of 2025 EIA nuclear net generation in thousand megawatt-hours across the top 10 U.S. states, led by Illinois at 97,670.3.",
+      "caption": "Figure 1. Top 10 of 28 nuclear-generating U.S. states by 2025 EIA net generation (thousand MWh, fueltypeid=NUC, all sectors), led by Illinois.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "eia_nuc_gen_2025_mwh_k",
+        "secondary_value_column": "eia_nuc_gen_2023_mwh_k",
+        "series": [
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 97670.262,
+            "secondary_value": 97559.46
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 75049.21,
+            "secondary_value": 75304.581
+          },
+          {
+            "label": "South Carolina",
+            "row_key": "South Carolina",
+            "value": 56670.524,
+            "secondary_value": 55622.34
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 51224.793,
+            "secondary_value": 37376.836
+          },
+          {
+            "label": "North Carolina",
+            "row_key": "North Carolina",
+            "value": 43046.739,
+            "secondary_value": 42335.726
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 42672.668,
+            "secondary_value": 45579.039
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 41840.814,
+            "secondary_value": 40679.87
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 31321.808,
+            "secondary_value": 31522.59
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 30587.612,
+            "secondary_value": 29940.194
+          },
+          {
+            "label": "Tennessee",
+            "row_key": "Tennessee",
+            "value": 29333.225,
+            "secondary_value": 37937.437
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-nuclear-mining-headcount-divergence.png",
+      "path": "chart-nuclear-mining-headcount-divergence.png",
+      "sha256": "e7e88ca8269c31aff230ca1b280e72969f1580be7cc110a4f61f9040dcc57286",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 national employment changes across Nuclear Engineers, Nuclear Technicians, Mechanical Engineers, Nuclear Power Reactor Operators, and Mining Engineers.",
+      "caption": "Figure 2. National employment change across five BLS OEWS nuclear and mining occupations over the May 2023-May 2025 baseline window, contrasting Nuclear Engineer expansion against Reactor Operator and Mining Engineer contraction.",
+      "chart_data_spec": {
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "emp_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "17-2161",
+            "row_key": "17-2161",
+            "value": 20.22,
+            "secondary_value": 15280
+          },
+          {
+            "label": "19-4051",
+            "row_key": "19-4051",
+            "value": 19.81,
+            "secondary_value": 6470
+          },
+          {
+            "label": "17-2141",
+            "row_key": "17-2141",
+            "value": 5.52,
+            "secondary_value": 296810
+          },
+          {
+            "label": "51-8011",
+            "row_key": "51-8011",
+            "value": -10.59,
+            "secondary_value": 5150
+          },
+          {
+            "label": "17-2151",
+            "row_key": "17-2151",
+            "value": -13.64,
+            "secondary_value": 6080
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-mining-212-top10-states.png",
+      "path": "chart-mining-212-top10-states.png",
+      "sha256": "94189d287d555de3f01de37df24631e54cbc7d53dd75b84b5d391825e7d8cfe1",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 U.S. states by 2025 private-sector Mining except Oil and Gas employment, led by Arizona at 14,701 workers.",
+      "caption": "Figure 3. Top 10 of 44 disclosed jurisdictions by 2025 BLS QCEW private-sector NAICS 212 (Mining except Oil and Gas) employment.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_212_emp",
+        "secondary_value_column": "qcew_212_estabs",
+        "series": [
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 14701,
+            "secondary_value": 172
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 13860,
+            "secondary_value": 579
+          },
+          {
+            "label": "West Virginia",
+            "row_key": "West Virginia",
+            "value": 13823,
+            "secondary_value": 188
+          },
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 12110,
+            "secondary_value": 120
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 8959,
+            "secondary_value": 405
+          },
+          {
+            "label": "Wyoming",
+            "row_key": "Wyoming",
+            "value": 6786,
+            "secondary_value": 91
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 6068,
+            "secondary_value": 281
+          },
+          {
+            "label": "Utah",
+            "row_key": "Utah",
+            "value": 5477,
+            "secondary_value": 128
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 5352,
+            "secondary_value": 194
+          },
+          {
+            "label": "Minnesota",
+            "row_key": "Minnesota",
+            "value": 5323,
+            "secondary_value": 176
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "eia_nuc_total_25",
+      "label": "U.S. Nuclear Net Generation (2025, thousand MWh)",
+      "value": 785304.392,
+      "formatted": "785,304.4",
+      "format_spec": "float1",
+      "numerator": 785304.392,
+      "denominator": 1,
+      "sample_n": 28,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 EIA operational data API v2 (fueltypeid=NUC, sectorid=99, thousand MWh)",
+      "formula": "sum(eia_nuc_gen_2025_mwh_k) across 28 nuclear states",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": [
+        "chart-nuclear-gen-top10-states.png"
+      ]
+    },
+    {
+      "id": "eia_nuc_chg_pct",
+      "label": "U.S. Nuclear Generation Change (2023-2025)",
+      "value": 1.3462,
+      "formatted": "+1.35%",
+      "format_spec": "signed_pct_2",
+      "numerator": 10431.223,
+      "denominator": 774873.169,
+      "sample_n": 28,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "28 nuclear-generating states (774,873.2 to 785,304.4 thousand MWh)",
+      "formula": "100 * (EIA_NUC_2025 - EIA_NUC_2023) / EIA_NUC_2023",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "us_212_est_25",
+      "label": "NAICS 212 Mining Estabs (2025, 50 juris.)",
+      "value": 7352,
+      "formatted": "7,352",
+      "format_spec": "int",
+      "numerator": 7352,
+      "denominator": 1,
+      "sample_n": 50,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 212 establishments (DC absent)",
+      "formula": "sum(qcew_212_estabs) across 50 present jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": []
+    },
+    {
+      "id": "us_212_emp_25_dis",
+      "label": "NAICS 212 Disclosed Mining Emp (2025)",
+      "value": 185613,
+      "formatted": "185,613",
+      "format_spec": "int",
+      "numerator": 185613,
+      "denominator": 1,
+      "sample_n": 44,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "44 disclosed jurisdictions (excludes DC absent & suppressed DE, HI, LA, ME, RI, VT)",
+      "formula": "sum(qcew_212_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": [
+        "chart-mining-212-top10-states.png"
+      ]
+    },
+    {
+      "id": "us_221113_est_25",
+      "label": "NAICS 221113 Nuclear Power Estabs (2025)",
+      "value": 193,
+      "formatted": "193",
+      "format_spec": "int",
+      "numerator": 193,
+      "denominator": 1,
+      "sample_n": 28,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 221113 establishments (25/28 suppressed for emp)",
+      "formula": "sum(qcew_221113_estabs) across 28 present states",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": []
+    },
+    {
+      "id": "q221113_est_chg_pct",
+      "label": "NAICS 221113 Estab Growth (2023-2025)",
+      "value": 9.6591,
+      "formatted": "+9.66%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17,
+      "denominator": 176,
+      "sample_n": 28,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "28 nuclear-power states (176 to 193 estabs)",
+      "formula": "100 * (est_2025 - est_2023) / est_2023 for NAICS 221113",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "q212_emp_chg_pct",
+      "label": "NAICS 212 Disclosed Emp Change (2023-2025)",
+      "value": -0.2097,
+      "formatted": "-0.21%",
+      "format_spec": "signed_pct_2",
+      "numerator": -390,
+      "denominator": 186003,
+      "sample_n": 44,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "44 disclosed states (186,003 to 185,613)",
+      "formula": "100 * (emp_2025_dis - emp_2023_dis) / emp_2023_dis for NAICS 212",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "nat_nuc_eng_emp_chg_pct",
+      "label": "National Nuclear Engineer Emp Chg (2023-2025)",
+      "value": 20.2203,
+      "formatted": "+20.22%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2570,
+      "denominator": 12710,
+      "sample_n": 15280,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2161 (12,710 to 15,280)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2161",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": [
+        "chart-nuclear-mining-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_nuc_tech_emp_chg_pct",
+      "label": "National Nuclear Technician Emp Chg (2023-2025)",
+      "value": 19.8148,
+      "formatted": "+19.81%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1070,
+      "denominator": 5400,
+      "sample_n": 6470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-4051 (5,400 to 6,470)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 19-4051",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": [
+        "chart-nuclear-mining-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_reactor_op_emp_chg_pct",
+      "label": "National Reactor Operator Emp Chg (2023-2025)",
+      "value": -10.5903,
+      "formatted": "-10.59%",
+      "format_spec": "signed_pct_2",
+      "numerator": -610,
+      "denominator": 5760,
+      "sample_n": 5150,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 51-8011 (5,760 to 5,150)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 51-8011",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": [
+        "chart-nuclear-mining-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_mining_eng_emp_chg_pct",
+      "label": "National Mining & Geo Engineer Emp Chg (2023-2025)",
+      "value": -13.6364,
+      "formatted": "-13.64%",
+      "format_spec": "signed_pct_2",
+      "numerator": -960,
+      "denominator": 7040,
+      "sample_n": 6080,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2151 (7,040 to 6,080)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2151",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": [
+        "chart-nuclear-mining-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_mech_eng_emp_chg_pct",
+      "label": "National Mechanical Engineer Emp Chg (2023-2025)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2141 (281,290 to 296,810)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2141",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": [
+        "chart-nuclear-mining-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_nuc_eng_real_chg_pct",
+      "label": "Nuclear Engineer Real Median Wage Chg (2023-2025)",
+      "value": 1.0238,
+      "formatted": "+1.02%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1284.42,
+      "denominator": 125460,
+      "sample_n": 15280,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2161 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2161 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "nat_nuc_tech_real_chg_pct",
+      "label": "Nuclear Technician Real Median Wage Chg (2023-2025)",
+      "value": 2.5106,
+      "formatted": "+2.51%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2554.28,
+      "denominator": 101740,
+      "sample_n": 6470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-4051 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 19-4051 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "nat_reactor_op_real_chg_pct",
+      "label": "Reactor Operator Real Median Wage Chg (2023-2025)",
+      "value": -3.3968,
+      "formatted": "-3.40%",
+      "format_spec": "signed_pct_2",
+      "numerator": -4087.99,
+      "denominator": 120350,
+      "sample_n": 5150,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 51-8011 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 51-8011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "nat_mining_eng_real_chg_pct",
+      "label": "Mining & Geo Engineer Real Median Wage Chg (2023-2025)",
+      "value": -0.148,
+      "formatted": "-0.15%",
+      "format_spec": "signed_pct_2",
+      "numerator": -148.9,
+      "denominator": 100640,
+      "sample_n": 6080,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2151 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2151 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "ipmine_23_25_chg_pct",
+      "label": "FRED IPMINE Output Change (2023-2025 Avg)",
+      "value": 0.7613,
+      "formatted": "+0.76%",
+      "format_spec": "signed_pct_2",
+      "numerator": 0.7971,
+      "denominator": 104.7032,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Mining Industrial Production Index SA (104.7032 to 105.5003)",
+      "formula": "100 * (IPMINE_2025_avg - IPMINE_2023_avg) / IPMINE_2023_avg",
+      "csv_file": "macro_nuclear_mining_2023_2025.csv",
+      "csv_sha256": "55d29f194f28ea18dc4ea7ea63458f4d47cc6849acc5581206814050e5e678c6",
+      "chart_files": []
+    },
+    {
+      "id": "q221113_supp_count",
+      "label": "Suppressed NAICS 221113 Jurisdictions (2025)",
+      "value": 25,
+      "formatted": "25",
+      "format_spec": "int",
+      "numerator": 25,
+      "denominator": 28,
+      "sample_n": 28,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "25 of 28 nuclear-power jurisdictions carry disclosure_code='N' (only MD, PA, SC disclosed)",
+      "formula": "count(qcew_221113_suppressed == 'true') across 28 nuclear states",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": []
+    },
+    {
+      "id": "r1_mining_emp",
+      "label": "Largest Mining State Emp (Arizona)",
+      "value": 14701,
+      "formatted": "14,701",
+      "format_spec": "int",
+      "numerator": 14701,
+      "denominator": 1,
+      "sample_n": 44,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Arizona 2025 BLS QCEW private NAICS 212 employment",
+      "formula": "rank_order(#1 disclosed by qcew_212_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "a78de8995435c2832dfa7c8b20703c1e2d35727a16de3ae5b2e0ca6a0076f290",
+      "chart_files": [
+        "chart-mining-212-top10-states.png"
+      ]
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "nuclear engineers SOC 17-2161",
+    "mining geological engineers SOC 17-2151",
+    "nuclear technicians SOC 19-4051",
+    "reactor operators SOC 51-8011",
+    "NAICS 212",
+    "NAICS 221113",
+    "EIA nuclear generation",
+    "FRED IPMINE"
+  ],
+  "measurement_technique": "Public-record cross-join of 2023-2025 baseline BLS QCEW private state records (NAICS 212, 221113) with EIA nuclear net generation, May 2023-May 2025 BLS OEWS employment/wages, BLS CPI-U, and Federal Reserve FRED IPMINE.",
+  "variable_measured": [
+    "EIA State Nuclear Net Generation (thousand MWh)",
+    "BLS QCEW NAICS 212 Mining Employment",
+    "May 2023-May 2025 Nuclear & Mining Workforce Change",
+    "CPI-U Deflated Real Median Wage Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "eia_nuc_total_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "eia_nuc_gen_2025_mwh_k"
+    },
+    {
+      "id": "us_212_est_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_212_estabs"
+    },
+    {
+      "id": "us_212_emp_25_dis",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_212_emp"
+    },
+    {
+      "id": "us_221113_est_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_221113_estabs"
+    },
+    {
+      "id": "eia_nuc_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "EIA_NUC_GEN_US"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "EIA_NUC_GEN_US"
+        }
+      }
+    },
+    {
+      "id": "q212_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "QCEW_212_US_DIS"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "QCEW_212_US_DIS"
+        }
+      }
+    },
+    {
+      "id": "q221113_est_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "QCEW_221113_US_EST"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "QCEW_221113_US_EST"
+        }
+      }
+    },
+    {
+      "id": "nat_nuc_eng_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2161"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2161"
+        }
+      }
+    },
+    {
+      "id": "nat_nuc_tech_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_19_4051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_19_4051"
+        }
+      }
+    },
+    {
+      "id": "nat_reactor_op_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_51_8011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_51_8011"
+        }
+      }
+    },
+    {
+      "id": "nat_mining_eng_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2151"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2151"
+        }
+      }
+    },
+    {
+      "id": "nat_mech_eng_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "nat_nuc_eng_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2161"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2161"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_nuc_tech_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_19_4051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_19_4051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_reactor_op_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_51_8011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_51_8011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_mining_eng_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2151"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2151"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "ipmine_23_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "FRED_IPMINE"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_nuclear_mining_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "FRED_IPMINE"
+        }
+      }
+    },
+    {
+      "id": "q221113_supp_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "qcew_221113_suppressed": "true"
+      }
+    },
+    {
+      "id": "r1_mining_emp",
+      "op": "sum_filter",
+      "csv_file": "data.csv",
+      "column": "qcew_212_emp",
+      "where": {
+        "state": "AZ"
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us_212_emp_25_dis",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_212_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "eia_nuc_total_25",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "eia_nuc_gen_2025_mwh_k"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_221113_suppression",
+      "entity": "Extreme Federal Suppression in Nuclear Power (NAICS 221113)",
+      "note": "Because nuclear utilities are heavily concentrated, 25 of 28 states with NAICS 221113 rows carry disclosure_code='N' suppression in 2025 BLS QCEW. Only three states (MD, PA, SC) disclose employment and wages. All suppressed cells remain blank in data.csv (never replaced with 0)."
+    },
+    {
+      "dimension": "qcew_212_suppression",
+      "entity": "BLS QCEW NAICS 212 Suppression & DC Absence",
+      "note": "District of Columbia has no NAICS 212 row in 2025 BLS QCEW, and six states (DE, HI, LA, ME, RI, VT) carry disclosure_code='N' suppression. All absent and suppressed cells remain blank."
+    },
+    {
+      "dimension": "oews_sparse_state_coverage",
+      "entity": "Sparse State OEWS Coverage & Elevated EMP_PRSE (> 30.0)",
+      "note": "Specialized nuclear and mining occupations have thin state disclosure in May 2025 BLS OEWS: Nuclear Engineers (17-2161) appear in 19/51 states (OH 32.6, TN 33.9, TX 45.2 above 30.0); Mining & Geological Engineers (17-2151) in 26/51 states (9 above 30.0); Nuclear Technicians (19-4051) in 13/51 states (MA 47.8 above 30.0); Reactor Operators (51-8011) in 5/51 states."
+    },
+    {
+      "dimension": "cpi_missing_month",
+      "entity": "BLS CPI-U Missing October 2025 Observation",
+      "note": "The raw BLS CUUR0000SA0 JSON feed reports '-' for 2025 M10. Real wage deflation uses published May 2023 (304.127) and May 2025 (321.465) observations aligned strictly with OEWS survey months."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:41:46Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "e8207f09a50b05bf8b83a092ab15ab3ebbb2401e777688f20a117a7c06243e0d",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-nuclear-mining-critical-minerals-engineering-workforce_verification_brief.pdf",
+    "path": "us-nuclear-mining-critical-minerals-engineering-workforce_verification_brief.pdf",
+    "sha256": "322fd48dd03a2e0605693739e4aeda5f245e3fe90a3d029d8ef44f43f3319801",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

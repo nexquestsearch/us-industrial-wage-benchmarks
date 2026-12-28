@@ -1,0 +1,1853 @@
+{
+  "profile": "data-package",
+  "name": "nexquest-open-workforce-datasets",
+  "title": "NexQuest Open Workforce & Infrastructure Datasets",
+  "description": "CC BY 4.0 datasets (Studies A-F) joining public federal capital spending, grid interconnection queues, manufacturing CapEx, metro construction activity, energy/refining output, regulated cGMP manufacturing footprints, openFDA records, NCEES PE licensure splits, and BLS QCEW/OEWS employment and wage series.",
+  "homepage": "https://nexquestsearch.com/resources/",
+  "version": "1.3",
+  "created": "2026-12-23T00:00:00Z",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "NexQuest Search",
+      "role": "author",
+      "organization": "NEXQUEST, LLC",
+      "email": "research@nexquestsearch.com",
+      "path": "https://nexquestsearch.com/"
+    }
+  ],
+  "keywords": [
+    "infrastructure",
+    "professional engineers",
+    "USAspending",
+    "NCEES",
+    "interconnection queue",
+    "LBNL Queued Up",
+    "manufacturing construction spending",
+    "Census C30",
+    "controls engineering",
+    "construction workforce",
+    "Census BPS",
+    "EIA-923",
+    "refining capacity",
+    "chemical engineers",
+    "biotech cGMP manufacturing",
+    "openFDA",
+    "BLS QCEW",
+    "BLS OEWS",
+    "electrical engineering workforce"
+  ],
+  "resources": [
+    {
+      "name": "study-a-state-panel",
+      "path": "study-a/data.csv",
+      "title": "Study A: State-Level DOT Infrastructure Grants vs. PE Licenses (51 Jurisdictions)",
+      "description": "50 U.S. states and DC joined across USAspending Pure7/Pure8 DOT grants (FY2021-FY2026), non-DOT construction contracts, NCEES Squared 2023-2025 PE splits, and May 2023/2025 BLS OEWS Civil Engineers (SOC 17-2051).",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:1d07fa05a69557220ff044a83e9da95854db732d54afe988888d49e1ffb10f6a",
+      "bytes": 18825,
+      "rows": 51,
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "ncees_split_tracked_2025",
+            "type": "boolean"
+          },
+          {
+            "name": "clean35_cohort",
+            "type": "boolean"
+          },
+          {
+            "name": "ncees_reporting_flag",
+            "type": "string"
+          },
+          {
+            "name": "resident_pe_2025",
+            "type": "integer"
+          },
+          {
+            "name": "nonresident_pe_2025",
+            "type": "integer"
+          },
+          {
+            "name": "total_pe_2025",
+            "type": "integer"
+          },
+          {
+            "name": "nonresident_pe_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "resident_pe_2023",
+            "type": "integer"
+          },
+          {
+            "name": "avg_resident_pe_23_25",
+            "type": "number"
+          },
+          {
+            "name": "resident_pe_growth_23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "total_pe_growth_23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_civil_eng_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "bls_civil_eng_emp",
+            "type": "integer"
+          },
+          {
+            "name": "bls_civil_eng_emp_growth_23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_civil_eng_median",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_dot_fy2021_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_dot_fy2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_dot_fy2024_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_dot_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_dot_fy2026_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_covid_fy2021_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_covid_fy2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_covid_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_ex_covid_fy2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_ex_covid_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "fsp_20326_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "fsp_20340_fy2026_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_dot_fy2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_dot_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_dot_fy2026_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_ex_covid_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_growth_fy23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "pure7_ex_covid_growth_fy23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "pure8_growth_fy23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "pure7_3yr_avg_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_ex_covid_3yr_avg_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_3yr_avg_usd",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_3yr_avg_per_avg_res_pe",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_ex_covid_3yr_avg_per_avg_res_pe",
+            "type": "integer"
+          },
+          {
+            "name": "pure8_3yr_avg_per_avg_res_pe",
+            "type": "integer"
+          },
+          {
+            "name": "pure7_3yr_avg_per_bls_civ_eng",
+            "type": "integer"
+          },
+          {
+            "name": "const_contracts_fy2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "const_contracts_fy2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "const_contracts_fy2026_usd",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-a-macro-summary",
+      "path": "study-a/study_a_v1_1_macro_summary.csv",
+      "title": "Study A: Macro Summary & Deflator Audit Table (101 Metrics)",
+      "description": "Auditable national and Clean-35 rollups with numerators, denominators, scopes, FHWA NHCCI, BLS WPUFD432, CPI-U, and correlation metrics.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:745952731b7667bd0b2bffe222c68d4fcb3b6e8082c6f56fbd771252c1953826",
+      "bytes": 13123,
+      "rows": 101,
+      "schema": {
+        "fields": [
+          {
+            "name": "metric_id",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "numerator",
+            "type": "number"
+          },
+          {
+            "name": "denominator",
+            "type": "number"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-b-state-panel",
+      "path": "study-b/data.csv",
+      "title": "Study B: State-Level Grid Interconnection Queue vs. Electrical Workforce (51 Jurisdictions)",
+      "description": "50 U.S. states and DC joined across LBNL Queued Up 2026 active/late-stage/suspended MW and May 2023/2025 BLS OEWS SOC 17-2071, 49-9051, and 47-2111 counts, wages, PRSE, and ratio flags.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "bytes": 14567,
+      "rows": 51,
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "active_projects",
+            "type": "integer"
+          },
+          {
+            "name": "ia_plus_const_projects",
+            "type": "integer"
+          },
+          {
+            "name": "poi_active_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_expanded_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_uplift_pct",
+            "type": "number"
+          },
+          {
+            "name": "ia_plus_const_mw",
+            "type": "number"
+          },
+          {
+            "name": "ia_plus_const_hybrid_mw",
+            "type": "number"
+          },
+          {
+            "name": "ia_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "suspended_mw",
+            "type": "number"
+          },
+          {
+            "name": "solar_mw",
+            "type": "number"
+          },
+          {
+            "name": "storage_mw",
+            "type": "number"
+          },
+          {
+            "name": "wind_mw",
+            "type": "number"
+          },
+          {
+            "name": "gas_mw",
+            "type": "number"
+          },
+          {
+            "name": "median_queue_age_yrs",
+            "type": "number"
+          },
+          {
+            "name": "ia_median_queue_age_yrs",
+            "type": "number"
+          },
+          {
+            "name": "bls_elec_eng_emp",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_elec_eng_median",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_median_2023",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_median_status",
+            "type": "string"
+          },
+          {
+            "name": "bls_elec_eng_p75",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_p90",
+            "type": "integer"
+          },
+          {
+            "name": "bls_elec_eng_p90_status",
+            "type": "string"
+          },
+          {
+            "name": "bls_elec_eng_real_wage_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_lineman_emp",
+            "type": "integer"
+          },
+          {
+            "name": "bls_lineman_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "bls_lineman_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_lineman_median",
+            "type": "integer"
+          },
+          {
+            "name": "bls_lineman_mean_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "bls_electrician_emp",
+            "type": "integer"
+          },
+          {
+            "name": "bls_electrician_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "bls_electrician_median",
+            "type": "integer"
+          },
+          {
+            "name": "poi_mw_per_bls_elec_eng",
+            "type": "number"
+          },
+          {
+            "name": "ia_mw_per_bls_elec_eng",
+            "type": "number"
+          },
+          {
+            "name": "poi_mw_per_bls_lineman",
+            "type": "number"
+          },
+          {
+            "name": "ia_mw_per_bls_lineman",
+            "type": "number"
+          },
+          {
+            "name": "poi_mw_per_bls_electrician",
+            "type": "number"
+          },
+          {
+            "name": "ia_mw_per_bls_electrician",
+            "type": "number"
+          },
+          {
+            "name": "major_workforce_eligible",
+            "type": "boolean"
+          },
+          {
+            "name": "data_flag",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-b-regional-summary",
+      "path": "study-b/regional_summary.csv",
+      "title": "Study B: ISO/RTO & Non-ISO Regional Queue Summary (9 Regions)",
+      "description": "Regional active projects, multi-resource uplift disclosure, late-stage IA+Construction MW, and historical resolved-only attrition.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "bytes": 2129,
+      "rows": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "active_projects",
+            "type": "integer"
+          },
+          {
+            "name": "us51_projects",
+            "type": "integer"
+          },
+          {
+            "name": "non_us51_projects",
+            "type": "integer"
+          },
+          {
+            "name": "poi_active_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_expanded_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_extra_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_uplift_pct",
+            "type": "number"
+          },
+          {
+            "name": "multi_mw_project_count",
+            "type": "integer"
+          },
+          {
+            "name": "ia_plus_const_projects",
+            "type": "integer"
+          },
+          {
+            "name": "ia_plus_const_mw",
+            "type": "number"
+          },
+          {
+            "name": "ia_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "hist_operational_projects",
+            "type": "integer"
+          },
+          {
+            "name": "hist_withdrawn_projects",
+            "type": "integer"
+          },
+          {
+            "name": "hist_resolved_projects",
+            "type": "integer"
+          },
+          {
+            "name": "hist_operational_mw_poi",
+            "type": "number"
+          },
+          {
+            "name": "hist_withdrawn_mw_poi",
+            "type": "number"
+          },
+          {
+            "name": "hist_resolved_mw_poi",
+            "type": "number"
+          },
+          {
+            "name": "hist_mw_completion_pct",
+            "type": "number"
+          },
+          {
+            "name": "hist_mw_withdrawal_pct",
+            "type": "number"
+          },
+          {
+            "name": "region_note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-b-workforce-macro",
+      "path": "study-b/workforce_macro_2023_2025.csv",
+      "title": "Study B: National Workforce, CPI-U & Sheet 27 Reconciliation Table (15 Rows)",
+      "description": "May 2023 to May 2025 national BLS nominal/real wage changes, CUUR0000SA0 deflator, workbook row reconciliation, and LBNL Sheet 27 post-IA outcomes.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "bytes": 4087,
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "key",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "soc_or_series",
+            "type": "string"
+          },
+          {
+            "name": "count_2023",
+            "type": "integer"
+          },
+          {
+            "name": "count_2025",
+            "type": "integer"
+          },
+          {
+            "name": "median_2023",
+            "type": "number"
+          },
+          {
+            "name": "median_2025",
+            "type": "number"
+          },
+          {
+            "name": "p75_2025",
+            "type": "integer"
+          },
+          {
+            "name": "p90_2025",
+            "type": "integer"
+          },
+          {
+            "name": "emp_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "mean_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "poi_mw",
+            "type": "number"
+          },
+          {
+            "name": "hybrid_mw",
+            "type": "number"
+          },
+          {
+            "name": "ia_projects",
+            "type": "integer"
+          },
+          {
+            "name": "ia_poi_mw",
+            "type": "number"
+          },
+          {
+            "name": "nominal_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "share_pct",
+            "type": "number"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-c-state-panel",
+      "path": "study-c/data.csv",
+      "title": "Study C: State-Level Manufacturing CapEx vs. Controls & Engineering Workforce (51 Jurisdictions)",
+      "description": "50 U.S. states and DC joined across BLS QCEW private NAICS 31-33 establishments/employment (2023-2025), BEA nominal/real manufacturing GDP (SAGDP2/SAGDP9, 2021-2025), and May 2023/2025 BLS OEWS counts/wages/PRSE across 7 manufacturing, engineering, and mechatronics/controls SOCs.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "bytes": 20373,
+      "rows": 51,
+      "schema": {
+        "fields": [
+          {
+            "name": "state_fips",
+            "type": "integer"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "naics_31_33_estabs",
+            "type": "integer"
+          },
+          {
+            "name": "naics_31_33_estabs_2023",
+            "type": "integer"
+          },
+          {
+            "name": "naics_31_33_emp",
+            "type": "integer"
+          },
+          {
+            "name": "naics_31_33_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_disclosure_code",
+            "type": "string"
+          },
+          {
+            "name": "nom_mfg_gdp_usd",
+            "type": "integer"
+          },
+          {
+            "name": "real_mfg_gdp_2021_usd",
+            "type": "integer"
+          },
+          {
+            "name": "real_mfg_gdp_2023_usd",
+            "type": "integer"
+          },
+          {
+            "name": "real_mfg_gdp_usd",
+            "type": "integer"
+          },
+          {
+            "name": "real_mfg_gdp_growth_21_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_mfg_gdp_growth_23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2112_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2112_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_p75",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_real_wage_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_3024_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3024_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3024_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_3024_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3024_p75",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3024_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3024_status",
+            "type": "string"
+          },
+          {
+            "name": "soc_17_2071_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2071_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_p75",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_median_status",
+            "type": "string"
+          },
+          {
+            "name": "soc_11_3051_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_11_3051_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_11_3051_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_11_3051_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_11_3051_p75",
+            "type": "integer"
+          },
+          {
+            "name": "soc_11_3051_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2141_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2141_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3026_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_3026_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_49_9041_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_49_9041_median",
+            "type": "integer"
+          },
+          {
+            "name": "real_mfg_gdp_per_ie_usd",
+            "type": "integer"
+          },
+          {
+            "name": "mfg_estabs_per_controls_eng",
+            "type": "number"
+          },
+          {
+            "name": "eligibility_flag",
+            "type": "boolean"
+          },
+          {
+            "name": "rolling_panel_flag",
+            "type": "string"
+          },
+          {
+            "name": "data_caveat_note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-c-macro-reconciliation",
+      "path": "study-c/macro_c30_reconciliation.csv",
+      "title": "Study C: Census C30, BEA GDP, PPI/CPI-U & 7-SOC Macro Reconciliation (23 Rows)",
+      "description": "Census C30 / FRED TLMFGCONS annual averages (2021-2026 Oct YTD), peak monthly observation, BEA national reconciliation, 7-SOC national BLS OEWS nominal/real wages, CPI-U, and QCEW annual totals.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "bytes": 5281,
+      "rows": 23,
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "key",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "soc_or_series",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "months_n",
+            "type": "integer"
+          },
+          {
+            "name": "amount_usd",
+            "type": "integer"
+          },
+          {
+            "name": "real_2021_usd",
+            "type": "integer"
+          },
+          {
+            "name": "secondary_usd",
+            "type": "integer"
+          },
+          {
+            "name": "index_value",
+            "type": "number"
+          },
+          {
+            "name": "count_2023",
+            "type": "integer"
+          },
+          {
+            "name": "count_2025",
+            "type": "integer"
+          },
+          {
+            "name": "median_2023",
+            "type": "number"
+          },
+          {
+            "name": "median_2025",
+            "type": "number"
+          },
+          {
+            "name": "p75_2025",
+            "type": "integer"
+          },
+          {
+            "name": "p90_2025",
+            "type": "integer"
+          },
+          {
+            "name": "emp_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "mean_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "emp_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "nominal_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-d-metro-panel",
+      "path": "study-d/data.csv",
+      "title": "Study D: Top-100 U.S. MSAs Construction Activity vs. PM, Superintendent & Estimator Supply (100 MSAs)",
+      "description": "Top-100 U.S. mainland MSAs (OMB July 2023 baseline) joined across BLS QCEW private NAICS 2362/237/2382 employment/establishments/wages, May 2025 BLS OEWS metro counts/wages/real P75 for SOC 11-9021, 47-1011, 13-1051, and 17-2051, staffing ratios, and Census BPS residential/multifamily permits only.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "bytes": 33552,
+      "rows": 100,
+      "schema": {
+        "fields": [
+          {
+            "name": "cbsa_code",
+            "type": "integer"
+          },
+          {
+            "name": "cbsa_title",
+            "type": "string"
+          },
+          {
+            "name": "oews_rank_total_emp",
+            "type": "integer"
+          },
+          {
+            "name": "total_oews_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2362_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_237_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2382_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_nonres_civil_equip_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_nonres_civil_equip_estabs",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_nonres_civil_equip_wages_usd",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_estabs_coverage_pct",
+            "type": "number"
+          },
+          {
+            "name": "qcew_suppressed_county_cells",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2023_nonres_civil_equip_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2024_nonres_civil_equip_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_emp_chg_2023_2025_pct",
+            "type": "number"
+          },
+          {
+            "name": "cm_emp",
+            "type": "integer"
+          },
+          {
+            "name": "cm_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "cm_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cm_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cm_p75_real_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cm_p90_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cm_emp_status",
+            "type": "string"
+          },
+          {
+            "name": "super_emp",
+            "type": "integer"
+          },
+          {
+            "name": "super_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "super_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "super_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "super_p75_real_usd",
+            "type": "integer"
+          },
+          {
+            "name": "super_p90_usd",
+            "type": "integer"
+          },
+          {
+            "name": "est_emp",
+            "type": "integer"
+          },
+          {
+            "name": "est_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "est_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "est_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "civil_emp",
+            "type": "integer"
+          },
+          {
+            "name": "civil_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "civil_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "nonres_emp_per_cm",
+            "type": "number"
+          },
+          {
+            "name": "nonres_emp_per_super",
+            "type": "number"
+          },
+          {
+            "name": "estimator_to_cm_ratio",
+            "type": "number"
+          },
+          {
+            "name": "bps_residential_units",
+            "type": "integer"
+          },
+          {
+            "name": "bps_1unit",
+            "type": "integer"
+          },
+          {
+            "name": "bps_5plus_units",
+            "type": "integer"
+          },
+          {
+            "name": "bps_total_val_kusd",
+            "type": "number"
+          },
+          {
+            "name": "bps_2026ytd_nov_units",
+            "type": "integer"
+          },
+          {
+            "name": "omb_vintage_flag",
+            "type": "string"
+          },
+          {
+            "name": "omb_2018_title",
+            "type": "string"
+          },
+          {
+            "name": "eligibility_flag",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-d-macro-deflators",
+      "path": "study-d/macro_construction_deflators.csv",
+      "title": "Study D: National Construction OEWS, Deflators & Spending Reconciliation (15 Rows)",
+      "description": "National May 2023-2025 BLS OEWS series across 4 SOCs, CPI-U deflator, highway-only FHWA NHCCI, FRED TLPBLCONS, Census C30, and OMB 2018-2023 reconciliation.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "bytes": 3923,
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "metric_id",
+            "type": "string"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "series_or_soc",
+            "type": "string"
+          },
+          {
+            "name": "value_2023",
+            "type": "number"
+          },
+          {
+            "name": "value_2024",
+            "type": "number"
+          },
+          {
+            "name": "value_2025",
+            "type": "number"
+          },
+          {
+            "name": "value_2026",
+            "type": "number"
+          },
+          {
+            "name": "value_usd",
+            "type": "number"
+          },
+          {
+            "name": "emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "emp_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "p75_2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "p90_2025_usd",
+            "type": "integer"
+          },
+          {
+            "name": "nominal_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "emp_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-e-state-panel",
+      "path": "study-e/data.csv",
+      "title": "Study E: State-Level Energy Output, Refining Capacity & Process Engineering Workforce (51 Jurisdictions)",
+      "description": "50 U.S. states and DC joined across EIA-923 net electricity generation (2023-2025), EIA 2026 operable refining capacity (process 8D0), EIA SEDS 2024 (TEPRB/TEICB), BLS QCEW private NAICS 211/324/325/2211, and May 2023/2025 BLS OEWS across 5 energy and process engineering SOCs.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "bytes": 14812,
+      "rows": 51,
+      "schema": {
+        "fields": [
+          {
+            "name": "state_fips",
+            "type": "integer"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "elec_gen_2025_mwh",
+            "type": "integer"
+          },
+          {
+            "name": "elec_gen_2023_mwh",
+            "type": "integer"
+          },
+          {
+            "name": "elec_gen_chg_23_25_pct",
+            "type": "number"
+          },
+          {
+            "name": "refinery_bcd_2026",
+            "type": "integer"
+          },
+          {
+            "name": "operable_refineries_2026",
+            "type": "integer"
+          },
+          {
+            "name": "seds_teprb_2024_bbtu",
+            "type": "integer"
+          },
+          {
+            "name": "seds_teicb_2024_bbtu",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_211_estabs_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_211_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_211_discl",
+            "type": "string"
+          },
+          {
+            "name": "qcew_324_estabs_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_324_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_324_discl",
+            "type": "string"
+          },
+          {
+            "name": "qcew_325_estabs_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_325_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2211_estabs_2025",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2211_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2041_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2041_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2041_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2041_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2041_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2171_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2171_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2171_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2171_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "soc_17_2071_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2071_p90",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2141_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2141_median",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_emp",
+            "type": "integer"
+          },
+          {
+            "name": "soc_17_2112_median",
+            "type": "integer"
+          },
+          {
+            "name": "elec_gen_mwh_per_ee",
+            "type": "number"
+          },
+          {
+            "name": "energy_estabs_per_ee",
+            "type": "number"
+          },
+          {
+            "name": "eligibility_flag",
+            "type": "boolean"
+          },
+          {
+            "name": "rolling_panel_flag",
+            "type": "string"
+          },
+          {
+            "name": "data_caveat_note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-e-macro-reconciliation",
+      "path": "study-e/macro_energy_reconciliation.csv",
+      "title": "Study E: EIA National Totals, 5-SOC OEWS & QCEW 4-Sector Reconciliation (13 Rows)",
+      "description": "EIA-923 and refining capacity national totals, May 2023-2025 BLS OEWS nominal/real wages across 5 SOCs, CPI-U deflator, and QCEW 4-sector reconciliation.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "bytes": 2789,
+      "rows": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "key",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "soc_or_series",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "value_primary",
+            "type": "number"
+          },
+          {
+            "name": "value_secondary",
+            "type": "number"
+          },
+          {
+            "name": "count_2023",
+            "type": "integer"
+          },
+          {
+            "name": "count_2025",
+            "type": "integer"
+          },
+          {
+            "name": "median_2023",
+            "type": "number"
+          },
+          {
+            "name": "median_2025",
+            "type": "number"
+          },
+          {
+            "name": "p75_2025",
+            "type": "integer"
+          },
+          {
+            "name": "p90_2025",
+            "type": "integer"
+          },
+          {
+            "name": "emp_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "mean_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "emp_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "nominal_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-f-state-panel",
+      "path": "study-f/data.csv",
+      "title": "Study F: State-Level Biotech, Pharma, Food & Med-Device cGMP Workforce vs. openFDA Context (51 Jurisdictions)",
+      "description": "50 U.S. states and DC joined across BLS QCEW private NAICS 3254/311/3391 establishments/employment/wages, May 2025 BLS OEWS across 5 SOCs (17-2112, 17-2031, 19-4031, 11-3051, 19-1021), staffing ratios, and live openFDA device registration-listing and 2023-2026 enforcement report records.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "bytes": 13818,
+      "rows": 51,
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "qcew_3254_estabs",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3254_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3254_wages_usd",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3254_suppressed",
+            "type": "boolean"
+          },
+          {
+            "name": "qcew_311_estabs",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_311_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_311_wages_usd",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3391_estabs",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3391_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_3391_wages_usd",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_cgmp_estabs_total",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_cgmp_emp_total",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_pharma_med_emp",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_cgmp_wages_total_usd",
+            "type": "integer"
+          },
+          {
+            "name": "qcew_2023_cgmp_emp_total",
+            "type": "integer"
+          },
+          {
+            "name": "ie_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "ie_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "ie_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "ie_p75_usd",
+            "type": "integer"
+          },
+          {
+            "name": "ie_p90_usd",
+            "type": "integer"
+          },
+          {
+            "name": "bio_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "bio_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "bio_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "chemtech_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "chemtech_emp_prse_pct",
+            "type": "number"
+          },
+          {
+            "name": "chemtech_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "ipm_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "ipm_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "biochem_emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "biochem_median_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cgmp_emp_per_ie",
+            "type": "number"
+          },
+          {
+            "name": "cgmp_estabs_per_ie",
+            "type": "number"
+          },
+          {
+            "name": "cgmp_emp_per_chemtech",
+            "type": "number"
+          },
+          {
+            "name": "fda_device_reg_listings",
+            "type": "integer"
+          },
+          {
+            "name": "fda_drug_enf_2023_2026",
+            "type": "integer"
+          },
+          {
+            "name": "fda_food_enf_2023_2026",
+            "type": "integer"
+          },
+          {
+            "name": "fda_device_enf_2023_2026",
+            "type": "integer"
+          },
+          {
+            "name": "fda_enf_total_2023_2026",
+            "type": "integer"
+          },
+          {
+            "name": "headline_eligible",
+            "type": "boolean"
+          },
+          {
+            "name": "data_flag",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "study-f-macro-summary",
+      "path": "study-f/macro_cgmp_2023_2025.csv",
+      "title": "Study F: National cGMP OEWS, CPI-U & openFDA Reconciliation (9 Rows)",
+      "description": "National May 2023-May 2025 BLS OEWS nominal/real wages across 5 SOCs, CPI-U deflator, QCEW total, and openFDA US51 reconciliation.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "bytes": 2319,
+      "rows": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "metric_id",
+            "type": "string"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "series_or_soc",
+            "type": "string"
+          },
+          {
+            "name": "emp_2023",
+            "type": "integer"
+          },
+          {
+            "name": "emp_2025",
+            "type": "integer"
+          },
+          {
+            "name": "emp_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "median_2023",
+            "type": "number"
+          },
+          {
+            "name": "median_2025",
+            "type": "number"
+          },
+          {
+            "name": "p75_2025",
+            "type": "integer"
+          },
+          {
+            "name": "p90_2025",
+            "type": "number"
+          },
+          {
+            "name": "nominal_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "real_chg_pct",
+            "type": "number"
+          },
+          {
+            "name": "emp_prse_2025",
+            "type": "number"
+          },
+          {
+            "name": "count_total",
+            "type": "integer"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

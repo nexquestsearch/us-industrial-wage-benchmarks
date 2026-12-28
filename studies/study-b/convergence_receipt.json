@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-grid-queue-megawatts-vs-electrical-workforce",
+  "verified_utc": "2026-12-18T00:15:43Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-ia-mw-per-ee.png": "54e28a1ac6d37394fc09a6cd046399099225c4a845fccd5f230c2e5958ada62f",
+    "chart-poi-vs-ia-maturity.png": "2abb64d9b4207fed3273e5d0fdb2821cbaa95a766b5577f047478e52d67adaa9",
+    "chart-regional-completion.png": "d06e7553df71e02e4b79cec47a459e15135bcfb6f58eeecfd5e212f9868f45a3",
+    "data.csv": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+    "index.html": "0a5688a41fc00bdbc4ab03142590c86feaecb299705ed45c0521616c57075c0d",
+    "novelty_receipt.json": "2078b65b03299ff33f74a730af80280c3574de7c3d4ce657fe431e7ea133bdc3",
+    "regional_summary.csv": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+    "reproducible_queries.json": "34f9edff23d44a862071174ec4ba7f3e5c5b5a95e571a912f3ea0f3fa311c3d9",
+    "research_manifest.json": "65b6ccb2db372ac9d56e9c80ddec6ce260365ba92840edba005293903b6ec968",
+    "us-grid-queue-megawatts-vs-electrical-workforce_verification_brief.pdf": "d66984a6a552fd44f69352160decbe5e8b7374c47c07b3f207ff3f704f963eed",
+    "workforce_macro_2023_2025.csv": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d"
+  },
+  "bundle_sha256": "0ea74d2b2d669a1f8b08779074c27e2526766453410b8af362ef1f2f0c639611",
+  "passed": true,
+  "receipt_sha256": "fa6d3e7b035b416d1c9250b80cce8ea8467f33ff262aabb0fabdecd38406d8dd"
+}

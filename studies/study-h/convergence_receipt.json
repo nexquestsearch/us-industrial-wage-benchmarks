@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-architecture-licensing-vs-commercial-building-activity",
+  "verified_utc": "2026-12-24T00:30:11Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-arch-drafter-contraction.png": "c4cbd9f0f458b629f6ebc925e4b1d031e2e59a6d4367fc3d9ad6f59a2ddba003",
+    "chart-c30-sector-vs-arch-services.png": "ce8988ab404c29bb389f282300eac8f3ee03ce6118efa45002f8f29723240203",
+    "chart-nonres-per-architect.png": "8f57dc68d48edd15eccdd141cd696032b33a71aa3b35e2d3d783e7b615e3d5aa",
+    "data.csv": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+    "index.html": "1462ee68a5a91559bceb3ffd874b16db41c46f977c978aed07aa167e95066ae7",
+    "macro_building_design_2023_2025.csv": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+    "novelty_receipt.json": "b5ecab78d1722ff8dfcde7a287fba7b2dc80051071e3b5d694478dc194076538",
+    "reproducible_queries.json": "e64f66abd411c6e9e9c6d9d79ae63804e1bc4ffea1b709fe110a91545fd6bbff",
+    "research_manifest.json": "250e9c2d48b66f1501d507671c0bbd7306741f5e508ec7207a4cd8ff63cbbeeb",
+    "study.md": "e7fc405004243aeeb6b753c642edb67618ce44286b5bf876e2078e77a0696008",
+    "us-architecture-licensing-vs-commercial-building-activity_verification_brief.pdf": "753d39eda822f8af7408c2e81e69a7170a1fbbb73dd479268904480a20b85b1e"
+  },
+  "bundle_sha256": "f6dbd06ce09dbfc3a2a9335ccfbe4de07bdd17c31987fab7104c29c9e4ef0610",
+  "passed": true,
+  "receipt_sha256": "ec1cdb34a5ef396574181751bcbb13245a747b6f7fab2dc16d66a311d05d1689"
+}

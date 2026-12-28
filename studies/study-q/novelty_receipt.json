@@ -1,0 +1,81 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-oilfield-services-upstream-petroleum-workforce-vs-production",
+  "topic_title": "U.S. Oilfield Services and Upstream Petroleum Workforce vs Production",
+  "sector": "Energy & Upstream Oil & Gas",
+  "checked_utc": "2026-12-24T00:53:01Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "petroleum engineer workforce decline record oil production BLS",
+    "oilfield services employment NAICS 213112 WTI crude 2025 2026",
+    "upstream oil gas geoscientists rotary drill operators wages"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "EIA crude oil field production 2025",
+    "QCEW NAICS 211 213111 213112",
+    "BLS OEWS 17-2171 19-2042 47-5012",
+    "FRED DCOILWTICO DHHNGSP"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 5,
+  "max_overlap_score": 0.1176,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "petroleum engineer workforce decline record oil production BLS",
+      "title": "Oil and Gas Workforce Shrinks - Rigzone",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTBDaW5XN3hURGhpOUtkaDhpVUxqNVQ3Snh0a3JBZEZJR21KQ3c1d3pkc0dKWjZuWVk2QWYwYms0REVybTJGTmVjeEFra21uT1pGYzg5TjBDVTdWWDY3SzZJT0RWZUdjcmJId1F1SXRBT3VtTm5FWXl4UXJLWUF6S3dLQ0kzNzcyRVV0Vl9Mdw?oc=5",
+      "source": "Rigzone",
+      "published": "Fri, 12 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "petroleum engineer workforce decline record oil production BLS",
+      "title": "USA Oil, Gas Workforce Hits Fresh 2026 Low - Rigzone",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbk0taEt6SWJTWjlEb3FUNTBXREllSWxjekV5U0JybzhTRm5vUWdCa1ZobV9ZdWVIQlF2cS1STEJaSTJQdjVWSlhYM1hQcDdRVHNqVXA5R08tU0wzSGhXbXBWOXZsc0l1Vllvd3dSQlZKckpQS2F0eG1JUXFuQlJGenEyV1pkTVAyOU10SlpiejEwbGJWeUdVM0lFaUpiWlE?oc=5",
+      "source": "Rigzone",
+      "published": "Mon, 14 Dec 2026 12:54:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "petroleum engineer workforce decline record oil production BLS",
+      "title": "The 40% of US Oil Jobs Lost Over the Last Decade Aren\u2019t Coming Back - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3lKdVhPbkhUalA5SDdNMFpBOHlGR01XWVE2VlFQdVhsVlFwVnU2S1k4bURMQ1llR1RJdjBQWXA4MUFJQjg0bUNOZ3IyUnptUGRfV3U5YnByOGtyMVA5azZSdXA1VjRYai0wSVJoaC1rRGZUQ1RjRzBHZVFWUmFfeVZIcjVGdk5yRlFKTEQ5dDkyWkdIdEJzd2ZSTDc?oc=5",
+      "source": "EnergyNow.com",
+      "published": "Fri, 16 Jan 2026 18:15:05 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "petroleum engineer workforce decline record oil production BLS",
+      "title": "From the barrel to the pump: the impact of the COVID-19 pandemic on prices for petroleum products - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85ZUlXVTdCUXVlWGNrWkhIRkw4amdOdUxKeExfRVNEdjJ1M3otVXd1YTBTRk03RzYtS1pfT3lMSzd0RjZJRld3QjFMX1lQWmxNS0JnaXBNV0xuQjVJcUZybVVQbE1FV2VnSF81RVlielVRejJOU2FQSXBGRW9kQQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 30 Oct 2020 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "petroleum engineer workforce decline record oil production BLS",
+      "title": "STEM crisis or STEM surplus? Yes and yes - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFBNSjNZdHIwcTU1T3ZQSjc3N0xLZnNHME1ueE1EZ2ltZUs0Y0p1RFB3VVhjbkpkcFk5Q3dKWWoxc0FVT1lnRFlheERUazlBMjdEQ0c5OUlKYWpmZE9wa2xONk1SV09YUWprcUNxU0JFZFhSbDF6aXdPdy1seGVKRzVMblJqVlZhSGhYTVJB?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 26 May 2015 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins EIA annual crude oil field production (2023-2025 baseline) with BLS QCEW private NAICS 211, 213111, and 213112 state records, May 2023-May 2025 BLS OEWS all-industry wages across five upstream SOCs (17-2171, 19-2042, 47-5013, 47-5012, 47-5071), and FRED WTI and Henry Hub spot prices.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "6b6944c210e77993a7376281e72318c9f0f1af270f46a554df457d5270d76b9d"
+}

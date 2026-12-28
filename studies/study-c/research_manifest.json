@@ -1,0 +1,1814 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-c-manufacturing-capex-vs-controls-automation-workforce",
+  "slug": "manufacturing-capex-vs-controls-automation-workforce",
+  "route_path": "/resources/manufacturing-capex-vs-controls-automation-workforce/",
+  "title": "U.S. Manufacturing CapEx vs. Controls, Automation, and Engineering Workforce",
+  "meta_title": "Manufacturing CapEx vs. Automation Workforce | NexQuest",
+  "meta_description": "Census C30 factory spending, BEA 2025 real manufacturing GDP, QCEW plant counts, and May 2023-2025 BLS OEWS pay across 7 engineering and controls roles.",
+  "dek": "U.S. manufacturing construction spending surged +162.8% nominal (+105.8% real, PPI-deflated) from 2021 to 2025, peaking at $244.1B in 2024 before easing to $215.4B in 2025 and $174.5B in 2026 YTD. Over May 2023 to May 2025, mechatronics and controls technicians (SOC 17-3024) grew just +1.04% while leading all seven tracked roles in real median wage growth at +7.43%.",
+  "sector": "Manufacturing",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "Census C30 (2021-Oct 2026) + BEA GDP (2021-2025) + BLS QCEW/OEWS (2023-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "census-fred-c30",
+      "name": "U.S. Census C30 / FRED (TLMFGCONS, PRMFGCONS, TLPBLCONS)",
+      "url": "https://fred.stlouisfed.org/series/TLMFGCONS",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Monthly SAAR through October 2026"
+    },
+    {
+      "id": "bea-sagdp-naics-31-33",
+      "name": "BEA Regional GDP by State (SAGDP2 & SAGDP9, NAICS 31-33)",
+      "url": "https://www.bea.gov/data/gdp/gdp-state",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Annual 1997-2025 (2021-2025 analyzed; chained 2017 dollars)"
+    },
+    {
+      "id": "bls-qcew-31-33",
+      "name": "BLS QCEW Private NAICS 31-33 (2023-2025 Annual)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023, 2024, and 2025 annual state averages"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023 & May 2025, 7 Manufacturing & Controls SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 and May 2025 state and national releases"
+    },
+    {
+      "id": "bls-cpi-ppi",
+      "name": "BLS CPI-U (CUUR0000SA0) & PPI (WPUFD432, PCUOMFGOMFG)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 to November 2026"
+    }
+  ],
+  "citation_allowlist": [
+    "https://fred.stlouisfed.org/series/TLMFGCONS",
+    "https://www.bea.gov/data/gdp/gdp-state",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 40,
+  "exclusion_ledger": [
+    {
+      "reason": "below_1000_ie_floor",
+      "label": "Small-Workforce Jurisdictions (<1,000 BLS IEs)",
+      "dropped_count": 11,
+      "scope": "headline_cohort",
+      "notes": "11 jurisdictions (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY) fall below the 1,000 May 2025 BLS Industrial Engineer headline cohort floor and are excluded from the 40-state ranking while remaining published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+  "additional_csv_files": [
+    {
+      "path": "macro_c30_reconciliation.csv",
+      "sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "label": "Download C30 CapEx, BEA GDP, PPI/CPI & 7-SOC Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-mfg-gdp-per-ie.png",
+      "path": "chart-mfg-gdp-per-ie.png",
+      "sha256": "43d246ff728958287c04c59af43c5fa49e7c0fd6f444c307813cb43ecf7c7876",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of 2025 BEA real manufacturing GDP per May 2025 BLS Industrial Engineer across 40 eligible states, led by Louisiana at $29.19M, Nebraska at $13.56M, and Arkansas at $11.89M.",
+      "caption": "Figure 1. Top 10 eligible U.S. states (>=1,000 May 2025 BLS Industrial Engineers, EMP_PRSE <=30%; n=40 eligible states) ranked by 2025 BEA real manufacturing GDP (NAICS 31-33, chained 2017 dollars) per May 2025 all-industry BLS Industrial Engineer (SOC 17-2112), compared against the $6.6M/IE 40-state cohort baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "real_mfg_gdp_per_ie_usd",
+        "secondary_value_column": "soc_17_2112_emp",
+        "series": [
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 29191813.0,
+            "secondary_value": 1710
+          },
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 13561638.0,
+            "secondary_value": 1160
+          },
+          {
+            "label": "Arkansas",
+            "row_key": "Arkansas",
+            "value": 11888012.0,
+            "secondary_value": 1710
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 10123430.0,
+            "secondary_value": 32680
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 10039500.0,
+            "secondary_value": 3600
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 9758784.0,
+            "secondary_value": 11680
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 9113159.0,
+            "secondary_value": 6870
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 9059332.0,
+            "secondary_value": 30980
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 8994608.0,
+            "secondary_value": 2170
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 8538996.0,
+            "secondary_value": 5580
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-c30-capex-vs-eng-growth.png",
+      "path": "chart-c30-capex-vs-eng-growth.png",
+      "sha256": "389123b1ccff2e40026221d53580bf57a8249bf8bd4e164795986857c378acd5",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of nominal and constant-2021 U.S. manufacturing construction spending from 2021 ($81.9B) to the 2024 peak ($244.1B nominal), easing to $215.4B in 2025 and $174.5B in 2026 YTD (Jan-Oct).",
+      "caption": "Figure 2. U.S. Census C30 / FRED Total Manufacturing Construction Spending (TLMFGCONS, SAAR) from 2021 through 2026 YTD (Jan-Oct), comparing nominal dollars against constant-2021 dollars deflated by BLS PPI Final Demand Construction (WPUFD432).",
+      "chart_data_spec": {
+        "csv_file": "macro_c30_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "amount_usd",
+        "secondary_value_column": "real_2021_usd",
+        "series": [
+          {
+            "label": "2021 Annual Avg (SAAR)",
+            "row_key": "2021 Annual Avg (SAAR)",
+            "value": 81948500000.0,
+            "secondary_value": 81948500000.0
+          },
+          {
+            "label": "2022 Annual Avg (SAAR)",
+            "row_key": "2022 Annual Avg (SAAR)",
+            "value": 124581916667.0,
+            "secondary_value": 107341819718.0
+          },
+          {
+            "label": "2023 Annual Avg (SAAR)",
+            "row_key": "2023 Annual Avg (SAAR)",
+            "value": 202151250000.0,
+            "secondary_value": 162936860056.0
+          },
+          {
+            "label": "2024 Annual Avg (SAAR)",
+            "row_key": "2024 Annual Avg (SAAR)",
+            "value": 244092916667.0,
+            "secondary_value": 195420019017.0
+          },
+          {
+            "label": "2025 Annual Avg (SAAR)",
+            "row_key": "2025 Annual Avg (SAAR)",
+            "value": 215364833333.0,
+            "secondary_value": 168687442142.0
+          },
+          {
+            "label": "2026 YTD (Jan-Oct)",
+            "row_key": "2026 YTD (Jan-Oct)",
+            "value": 174529800000.0,
+            "secondary_value": 131217178477.0
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-controls-pay-spread.png",
+      "path": "chart-controls-pay-spread.png",
+      "sha256": "85611fb90c64c880a30a9a9a78baf05905a5d1b469420841043fd7a7ccddf887",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and 90th percentile annual wages for 7 BLS manufacturing and controls occupations, from Industrial Production Managers ($126,060 / $205,520) to Industrial Machinery Mechanics ($64,520 / $95,170).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across all 7 manufacturing, engineering, production leadership, and mechatronics/controls occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_c30_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Industrial Production Managers",
+            "row_key": "Industrial Production Managers",
+            "value": 126060.0,
+            "secondary_value": 205520.0
+          },
+          {
+            "label": "Electrical Engineers",
+            "row_key": "Electrical Engineers",
+            "value": 120630.0,
+            "secondary_value": 184300.0
+          },
+          {
+            "label": "Mechanical Engineers",
+            "row_key": "Mechanical Engineers",
+            "value": 104110.0,
+            "secondary_value": 164340.0
+          },
+          {
+            "label": "Industrial Engineers",
+            "row_key": "Industrial Engineers",
+            "value": 102440.0,
+            "secondary_value": 159860.0
+          },
+          {
+            "label": "Electro-Mech & Mechatronics",
+            "row_key": "Electro-Mech & Mechatronics",
+            "value": 73900.0,
+            "secondary_value": 109890.0
+          },
+          {
+            "label": "Industrial Engineering Techs",
+            "row_key": "Industrial Engineering Techs",
+            "value": 66120.0,
+            "secondary_value": 99150.0
+          },
+          {
+            "label": "Industrial Machinery Mechanics",
+            "row_key": "Industrial Machinery Mechanics",
+            "value": 64520.0,
+            "secondary_value": 95170.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "c30_2024_peak_annual_usd",
+      "label": "C30 Peak Year (2024 SAAR)",
+      "value": 244092916667.0,
+      "formatted": "$244.1B",
+      "format_spec": "usd_b",
+      "numerator": 244092916667.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 2024 12-mo avg (nominal USD)",
+      "formula": "TLMFGCONS_2024 avg",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "c30_2025_annual_usd",
+      "label": "C30 2025 Annual Avg (SAAR)",
+      "value": 215364833333.0,
+      "formatted": "$215.4B",
+      "format_spec": "usd_b",
+      "numerator": 215364833333.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 2025 12-mo avg (nominal USD)",
+      "formula": "TLMFGCONS_2025 avg",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-c30-capex-vs-eng-growth.png"
+      ]
+    },
+    {
+      "id": "c30_2026_ytd_usd",
+      "label": "C30 2026 YTD (Jan-Oct SAAR)",
+      "value": 174529800000.0,
+      "formatted": "$174.5B",
+      "format_spec": "usd_b",
+      "numerator": 174529800000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Jan-Oct 2026 avg (nominal USD)",
+      "formula": "TLMFGCONS_2026 YTD avg",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-c30-capex-vs-eng-growth.png"
+      ]
+    },
+    {
+      "id": "c30_21_25_nom_pct",
+      "label": "C30 Nominal Growth (2021-25)",
+      "value": 162.8051,
+      "formatted": "+162.8%",
+      "format_spec": "signed_pct",
+      "numerator": 133416333333.0,
+      "denominator": 81948500000.0,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "TLMFGCONS nominal SAAR 2021 to 2025",
+      "formula": "(2025 - 2021) / 2021",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-c30-capex-vs-eng-growth.png"
+      ]
+    },
+    {
+      "id": "c30_21_25_real_pct",
+      "label": "C30 Real Growth (2021-25 PPI)",
+      "value": 105.8457,
+      "formatted": "+105.8%",
+      "format_spec": "signed_pct",
+      "numerator": 86738942142.0,
+      "denominator": 81948500000.0,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Constant-2021 $ via BLS PPI WPUFD432",
+      "formula": "deflate_real (WPUFD432)",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-c30-capex-vs-eng-growth.png"
+      ]
+    },
+    {
+      "id": "c30_24_25_nom_pct",
+      "label": "C30 YoY (2024 Peak to 2025)",
+      "value": -11.7693,
+      "formatted": "-11.8%",
+      "format_spec": "signed_pct",
+      "numerator": -28728083334.0,
+      "denominator": 244092916667.0,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2024 peak ($244.1B) to 2025 ($215.4B)",
+      "formula": "(2025 - 2024) / 2024",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "c30_25_26_nom_pct",
+      "label": "C30 (2025 to 2026 YTD)",
+      "value": -18.9609,
+      "formatted": "-19.0%",
+      "format_spec": "signed_pct",
+      "numerator": -40835033333.0,
+      "denominator": 215364833333.0,
+      "sample_n": 22,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "10-mo Jan-Oct 2026 vs. 2025 avg",
+      "formula": "(2026 YTD - 2025) / 2025",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "bea_us_real_gdp_2025_usd",
+      "label": "U.S. Real Mfg GDP (2025)",
+      "value": 2415261000000.0,
+      "formatted": "$2415.3B",
+      "format_spec": "usd_b",
+      "numerator": 2415261000000.0,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BEA SAGDP9 chained 2017 $ (U.S. row)",
+      "formula": "BEA_NAICS_31_33_2025",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "bea_us_real_gdp_chg_21_25_pct",
+      "label": "U.S. Real Manufacturing GDP Growth (2021 to 2025)",
+      "value": 4.3393,
+      "formatted": "+4.34%",
+      "format_spec": "signed_pct_2",
+      "numerator": 100447000000.0,
+      "denominator": 2314814000000.0,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BEA SAGDP9 chained 2017 dollar U.S. NAICS 31-33 GDP change 2021 to 2025",
+      "formula": "100 * (BEA_US_REAL_2025 - BEA_US_REAL_2021) / BEA_US_REAL_2021",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "us51_estabs_2025",
+      "label": "Private Manufacturing Establishments (2025, 50 States + DC)",
+      "value": 399937,
+      "formatted": "399,937",
+      "format_spec": "int",
+      "numerator": 399937,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW 2025 annual private NAICS 31-33 establishments across 51 jurisdictions",
+      "formula": "sum(naics_31_33_estabs) across 50 states + DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible Major-Workforce States (>=1,000 IEs, RSE <=30%)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Industrial Engineers (17-2112) and EMP_PRSE <=30%",
+      "formula": "count(eligibility_flag == 'true') across 51 jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": [
+        "chart-mfg-gdp-per-ie.png"
+      ]
+    },
+    {
+      "id": "major_cohort_gdp_per_ie_usd",
+      "label": "40-State Cohort Real Mfg GDP per IE",
+      "value": 6593655.0,
+      "formatted": "$6.6M",
+      "format_spec": "usd_m",
+      "numerator": 2374572800000,
+      "denominator": 360130,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "40 eligible states chained 2017 real NAICS 31-33 GDP divided by 360,130 May 2025 BLS IEs",
+      "formula": "sum(real_mfg_gdp_usd) / sum(soc_17_2112_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": [
+        "chart-mfg-gdp-per-ie.png"
+      ]
+    },
+    {
+      "id": "us51_gdp_per_ie_usd",
+      "label": "All-51 Real Mfg GDP per IE",
+      "value": 6607861.0,
+      "formatted": "$6.6M",
+      "format_spec": "usd_m",
+      "numerator": 2416627100000,
+      "denominator": 365720,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "All-51 summed chained 2017 real NAICS 31-33 GDP divided by 365,720 May 2025 BLS IEs",
+      "formula": "sum(real_mfg_gdp_usd) / sum(soc_17_2112_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": []
+    },
+    {
+      "id": "us51_estabs_per_controls_eng",
+      "label": "Manufacturing Establishments per Electrical Engineer (Proxy)",
+      "value": 2.0121,
+      "formatted": "2.01",
+      "format_spec": "float2",
+      "numerator": 399937,
+      "denominator": 198770,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 QCEW private NAICS 31-33 establishments divided by May 2025 all-industry SOC 17-2071 EEs",
+      "formula": "sum(naics_31_33_estabs) / sum(soc_17_2071_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3024_emp_chg_pct",
+      "label": "Mechatronics/Controls Tech Employment Growth (May 2023-2025)",
+      "value": 1.0417,
+      "formatted": "+1.04%",
+      "format_spec": "signed_pct_2",
+      "numerator": 160,
+      "denominator": 15360,
+      "sample_n": 15520,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-3024 employment: 15,360 to 15,520",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3024",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3024_real_wage_chg_pct",
+      "label": "Mechatronics/Controls Tech Real Median Wage Growth (2023-2025)",
+      "value": 7.4282,
+      "formatted": "+7.43%",
+      "format_spec": "signed_pct_2",
+      "numerator": 4834.25,
+      "denominator": 65080,
+      "sample_n": 15520,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-3024 real median wage change deflated by CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 17-3024 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-controls-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_3024_nom_wage_chg_pct",
+      "label": "Mechatronics/Controls Tech Nominal Median Wage Growth (2023-2025)",
+      "value": 13.5526,
+      "formatted": "+13.55%",
+      "format_spec": "signed_pct_2",
+      "numerator": 8820,
+      "denominator": 65080,
+      "sample_n": 15520,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-3024 nominal median annual wage change May 2023 to May 2025",
+      "formula": "100 * (median_2025 - median_2023) / median_2023 for SOC 17-3024",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3024_med_2025",
+      "label": "Mechatronics/Controls Tech National Median Wage (May 2025)",
+      "value": 73900,
+      "formatted": "$73,900",
+      "format_spec": "usd",
+      "numerator": 73900,
+      "denominator": 1,
+      "sample_n": 15520,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross annual median wage (SOC 17-3024)",
+      "formula": "sum_filter(median_2025) for SOC_17_3024",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": [
+        "chart-controls-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "label": "Industrial Engineer Employment Growth (May 2023-2025)",
+      "value": 9.8747,
+      "formatted": "+9.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": 32870,
+      "denominator": 332870,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2112 employment: 332,870 to 365,740",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2112",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2112_real_wage_chg_pct",
+      "label": "Industrial Engineer Real Median Wage Change (2023-2025)",
+      "value": -2.4804,
+      "formatted": "-2.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2465.03,
+      "denominator": 99380,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2112 real median wage change deflated by CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 17-2112 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_11_3051_emp_chg_pct",
+      "label": "Industrial Production Manager Employment Growth (May 2023-2025)",
+      "value": 10.4805,
+      "formatted": "+10.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": 23360,
+      "denominator": 222890,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 11-3051 employment: 222,890 to 246,250",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 11-3051",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2071_real_wage_chg_pct",
+      "label": "Electrical Engineer Real Median Wage Growth (2023-2025)",
+      "value": 6.7077,
+      "formatted": "+6.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7173.9,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2071 real median wage change deflated by CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 17-2071 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "label": "Mechanical Engineer Employment Growth (May 2023-2025)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2141 employment: 281,290 to 296,810",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2141",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3026_emp_chg_pct",
+      "label": "Industrial Eng Tech Employment Growth (May 2023-2025)",
+      "value": 3.4922,
+      "formatted": "+3.49%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2550,
+      "denominator": 73020,
+      "sample_n": 75570,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-3026 employment: 73,020 to 75,570",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3026",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "soc_49_9041_emp_chg_pct",
+      "label": "Industrial Machinery Mechanics Employment Growth (May 2023-2025)",
+      "value": 6.5407,
+      "formatted": "+6.54%",
+      "format_spec": "signed_pct_2",
+      "numerator": 26990,
+      "denominator": 412650,
+      "sample_n": 439640,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 49-9041 employment: 412,650 to 439,640",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 49-9041",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS CPI-U (CUUR0000SA0, NSA) May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "csv_sha256": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+      "chart_files": []
+    },
+    {
+      "id": "la_gdp_per_ie_usd",
+      "label": "Louisiana Real Mfg GDP per IE (#1 Eligible)",
+      "value": 29191813.0,
+      "formatted": "$29.2M",
+      "format_spec": "usd_m",
+      "numerator": 49918000000.0,
+      "denominator": 1710,
+      "sample_n": 1710,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Louisiana chained 2017 real NAICS 31-33 GDP divided by 1,710 May 2025 BLS IEs (petrochemical/refining mix)",
+      "formula": "rank_order(#1 eligible by real_mfg_gdp_per_ie_usd)",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": [
+        "chart-mfg-gdp-per-ie.png"
+      ]
+    },
+    {
+      "id": "tx_real_gdp_growth_21_25_pct",
+      "label": "Texas Real Manufacturing GDP Growth (2021 to 2025)",
+      "value": 22.72,
+      "formatted": "+22.7%",
+      "format_spec": "signed_pct",
+      "numerator": 51968800000.0,
+      "denominator": 228689300000.0,
+      "sample_n": 30980,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas BEA SAGDP9 chained 2017 real NAICS 31-33 GDP change from 2021 to 2025",
+      "formula": "100 * (real_mfg_gdp_usd[TX] - real_mfg_gdp_2021_usd[TX]) / real_mfg_gdp_2021_usd[TX]",
+      "csv_file": "data.csv",
+      "csv_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "manufacturing construction spending",
+    "Census C30 TLMFGCONS",
+    "BEA real manufacturing GDP SAGDP9",
+    "industrial engineers SOC 17-2112",
+    "mechatronics technicians SOC 17-3024",
+    "controls automation workforce",
+    "BLS QCEW NAICS 31-33",
+    "BLS OEWS May 2025"
+  ],
+  "measurement_technique": "Public-record cross-join of Census C30 / FRED TLMFGCONS construction spending (deflated via BLS PPI WPUFD432), BEA SAGDP2/SAGDP9 state NAICS 31-33 GDP, BLS QCEW private manufacturing establishments, and May 2023-2025 BLS OEWS employment and CPI-U deflated straight-time gross annual wages across 7 manufacturing and controls SOC codes.",
+  "variable_measured": [
+    "Manufacturing Construction Spending (TLMFGCONS, nominal and PPI-deflated constant 2021 USD)",
+    "BEA Real and Nominal Manufacturing GDP by State (NAICS 31-33, 2021-2025)",
+    "BLS QCEW Private NAICS 31-33 Establishments and Employment (2023-2025)",
+    "May 2023 to May 2025 BLS OEWS Employment and Real Median Wages (7 SOCs)",
+    "Real Manufacturing GDP per Industrial Engineer (40-state eligible cohort)",
+    "Manufacturing Establishments per Electrical Engineer (SOC 17-2071 proxy)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "c30_2024_peak_annual_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "column": "amount_usd",
+      "where": {
+        "key": "TLMFGCONS_2024"
+      }
+    },
+    {
+      "id": "c30_2025_annual_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "column": "amount_usd",
+      "where": {
+        "key": "TLMFGCONS_2025"
+      }
+    },
+    {
+      "id": "c30_2026_ytd_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "column": "amount_usd",
+      "where": {
+        "key": "TLMFGCONS_2026"
+      }
+    },
+    {
+      "id": "c30_21_25_nom_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2021"
+        }
+      }
+    },
+    {
+      "id": "c30_21_25_real_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2025"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "index_value",
+        "where": {
+          "key": "TLMFGCONS_2021"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "index_value",
+        "where": {
+          "key": "TLMFGCONS_2025"
+        }
+      }
+    },
+    {
+      "id": "c30_24_25_nom_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2024"
+        }
+      }
+    },
+    {
+      "id": "c30_25_26_nom_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2026"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "TLMFGCONS_2025"
+        }
+      }
+    },
+    {
+      "id": "bea_us_real_gdp_2025_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "column": "amount_usd",
+      "where": {
+        "key": "BEA_NAICS_31_33_2025"
+      }
+    },
+    {
+      "id": "bea_us_real_gdp_chg_21_25_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "BEA_NAICS_31_33_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "amount_usd",
+        "where": {
+          "key": "BEA_NAICS_31_33_2021"
+        }
+      }
+    },
+    {
+      "id": "us51_estabs_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "naics_31_33_estabs"
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "major_cohort_gdp_per_ie_usd",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "real_mfg_gdp_usd",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "soc_17_2112_emp",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "us51_gdp_per_ie_usd",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "real_mfg_gdp_usd"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "soc_17_2112_emp"
+      }
+    },
+    {
+      "id": "us51_estabs_per_controls_eng",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "naics_31_33_estabs"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "soc_17_2071_emp"
+      }
+    },
+    {
+      "id": "soc_17_3024_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3024_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3024_nom_wage_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_3024"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3024_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_c30_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_3024"
+      }
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2112_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_11_3051_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_11_3051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_11_3051"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2071_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3026_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3026"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3026"
+        }
+      }
+    },
+    {
+      "id": "soc_49_9041_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_49_9041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_49_9041"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_c30_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "la_gdp_per_ie_usd",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "real_mfg_gdp_per_ie_usd",
+      "target_entity": "Louisiana",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "tx_real_gdp_growth_21_25_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "real_mfg_gdp_usd",
+        "where": {
+          "state_code": "TX"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "real_mfg_gdp_2021_usd",
+        "where": {
+          "state_code": "TX"
+        }
+      }
+    },
+    {
+      "id": "cohort_reconcile_51",
+      "op": "exclusion_reconcile",
+      "scope": "headline_cohort",
+      "total_raw_rows": 51,
+      "included_rows": 40,
+      "target_value": 40
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us51_real_mfg_gdp",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "real_mfg_gdp_usd"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_mfg_estabs",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "naics_31_33_estabs"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_ie_workforce",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "soc_17_2112_emp"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "no_controls_soc",
+      "entity": "BLS OEWS Occupation Proxy Scope",
+      "note": "BLS OEWS has no dedicated Controls Engineer or PLC Programmer SOC code. This study tracks all-industry employment across 7 adjacent occupations: 17-2112 (Industrial Engineers), 17-2141 (Mechanical Engineers), 17-2071 (Electrical Engineers, used as the establishment-per-engineer proxy), 17-3024 (Electro-Mechanical and Mechatronics Techs), 17-3026 (Industrial Eng Techs), 11-3051 (Industrial Production Managers), and 49-9041 (Industrial Machinery Mechanics)."
+    },
+    {
+      "dimension": "capex_cycle_and_chips",
+      "entity": "C30 Peak Cycle & NIST CHIPS Separation",
+      "note": "Census C30 TLMFGCONS (99.44% private manufacturing in 2025) peaked at $250.23B SAAR in September 2024 ($244.1B 2024 annual avg), eased to $215.4B in 2025, and averaged $174.5B in Jan-Oct 2026 YTD. NIST CHIPS announcements reflect multi-year federal incentives rather than realized annual state CapEx and are not merged into C30 or BEA totals."
+    },
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW 2025 Disclosure Code N",
+      "note": "All 51 jurisdictions publish BLS QCEW 2025 private NAICS 31-33 establishment counts (399,937 total). Six jurisdictions (AK, DC, HI, LA, MD, WY) carry disclosure_code='N' for employment and pay; those cells remain blank in data.csv rather than imputed as zero. All 51 jurisdictions were disclosed in the 2023 baseline release."
+    },
+    {
+      "dimension": "bea_non_additivity",
+      "entity": "BEA SAGDP9 Chained-Dollar Non-Additivity",
+      "note": "Per BEA methodology, chained 2017 dollar estimates are not strictly additive across states. In 2025, summed 51-jurisdiction real manufacturing GDP ($2416.63B) differs from the official BEA U.S. row ($2415.26B) by $1,366.1M (0.0566%)."
+    },
+    {
+      "dimension": "state_industry_mix",
+      "entity": "Louisiana Capital-Intensity Mix",
+      "note": "Louisiana leads the 40-state cohort at $29.19M real manufacturing GDP per Industrial Engineer primarily because petrochemical, refining, and chemical-processing plants carry much higher output per engineer than discrete assembly plants. Ratios reflect output structure, not individual productivity."
+    },
+    {
+      "dimension": "panel_overlap_and_17_3024",
+      "entity": "BLS Rolling Panels, relative standard error & SOC 17-3024 Volatility",
+      "note": "May 2023 and May 2025 BLS OEWS state releases share 2 of 6 rolling semi-annual panels, and elevated relative standard error (EMP_PRSE above 30%) appears in Mississippi (17-3024: 35.0%), Maryland (17-3024: 32.3%), Illinois (17-3024: 31.4%), and Rhode Island (17-2071: 33.7%). SOC 17-3024 (15,520 jobs nationally) is unpublished in 11 jurisdictions in May 2025 (AR, DC, DE, HI, KS, RI, SD, UT, VT, WV, WY), has suppressed employment in ME, and records two-year swings exceeding one-third in 23 states; headline analysis uses national 17-3024 totals only."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:03:15Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "f220e3330add1715b66de23ed376b018e056d776245f1b6e6579d3357a3bf063",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "manufacturing-capex-vs-controls-automation-workforce_verification_brief.pdf",
+    "path": "manufacturing-capex-vs-controls-automation-workforce_verification_brief.pdf",
+    "sha256": "81193e2e031a58190b32289828640b173ab473bfdaf9f84d286e87bbbee4f060",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS PPI Final Demand Construction (WPUFD432) for CapEx; BLS CPI-U (CUUR0000SA0) for wages",
+    "base_period": "2021 avg (CapEx) / May 2023 (wages)",
+    "comparison_period": "2025 avg (CapEx) / May 2025 (wages)",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Two matched deflators: construction PPI WPUFD432 for factory construction spending, CPI-U CUUR0000SA0 for straight-time annual wages."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 and May 2025 state estimates share two overlapping panels; two-year employment shifts exceeding one-third (33.33%) or exact carryovers are flagged explicitly. SOC 17-3024 (15,520 jobs nationally) is unpublished in 11 jurisdictions in May 2025 and shows >33.33% swings in 23 states, so headline trends use national totals only."
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.02,
+      "detail": "MD tot_emp: 2910->3900 (+34.02%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.33,
+      "detail": "ME tot_emp: 750->1030 (+37.33%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.5,
+      "detail": "NM tot_emp: 800->1140 (+42.50%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.2,
+      "detail": "NV tot_emp: 980->1570 (+60.20%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.1,
+      "detail": "OR tot_emp: 4060->5810 (+43.10%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "17-2112",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "WY tot_emp=240 unchanged 2023->2025"
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.74,
+      "detail": "DC tot_emp: 530->330 (-37.74%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.41,
+      "detail": "FL tot_emp: 6710->9220 (+37.41%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.91,
+      "detail": "GA tot_emp: 4050->5950 (+46.91%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2071",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MO tot_emp=2410 unchanged 2023->2025"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.6,
+      "detail": "MT tot_emp: 570->790 (+38.60%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.79,
+      "detail": "NC tot_emp: 5260->7090 (+34.79%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.84,
+      "detail": "NM tot_emp: 1720->2560 (+48.84%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.87,
+      "detail": "SC tot_emp: 2460->3490 (+41.87%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.43,
+      "detail": "SD tot_emp: 350->530 (+51.43%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.93,
+      "detail": "TN tot_emp: 1980->2830 (+42.93%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.54,
+      "detail": "TX tot_emp: 14540->20870 (+43.54%)"
+    },
+    {
+      "state": "AK",
+      "state_name": "Alaska",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.33,
+      "detail": "AK tot_emp: 30->40 (+33.33%)"
+    },
+    {
+      "state": "AL",
+      "state_name": "Alabama",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 40.0,
+      "detail": "AL tot_emp: 50->70 (+40.00%)"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 338.46,
+      "detail": "CO tot_emp: 130->570 (+338.46%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.5,
+      "detail": "FL tot_emp: 800->500 (-37.50%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -41.38,
+      "detail": "GA tot_emp: 290->170 (-41.38%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 125.0,
+      "detail": "IA tot_emp: 80->180 (+125.00%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -33.33,
+      "detail": "ID tot_emp: 180->120 (-33.33%)"
+    },
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 78.57,
+      "detail": "IL tot_emp: 140->250 (+78.57%)"
+    },
+    {
+      "state": "IN",
+      "state_name": "Indiana",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 93.33,
+      "detail": "IN tot_emp: 150->290 (+93.33%)"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -41.67,
+      "detail": "KY tot_emp: 120->70 (-41.67%)"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -57.14,
+      "detail": "MD tot_emp: 210->90 (-57.14%)"
+    },
+    {
+      "state": "MI",
+      "state_name": "Michigan",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 129.73,
+      "detail": "MI tot_emp: 370->850 (+129.73%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 475.0,
+      "detail": "MO tot_emp: 40->230 (+475.00%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 40.0,
+      "detail": "MS tot_emp: 50->70 (+40.00%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 62.5,
+      "detail": "NE tot_emp: 80->130 (+62.50%)"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 100.0,
+      "detail": "NH tot_emp: 40->80 (+100.00%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.14,
+      "detail": "NV tot_emp: 350->220 (-37.14%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -62.37,
+      "detail": "OH tot_emp: 930->350 (-62.37%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -46.67,
+      "detail": "OR tot_emp: 300->160 (-46.67%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 50.0,
+      "detail": "SC tot_emp: 180->270 (+50.00%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -79.35,
+      "detail": "TN tot_emp: 920->190 (-79.35%)"
+    },
+    {
+      "state": "VA",
+      "state_name": "Virginia",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 72.73,
+      "detail": "VA tot_emp: 330->570 (+72.73%)"
+    },
+    {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "soc_code": "17-3024",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 81.25,
+      "detail": "WI tot_emp: 320->580 (+81.25%)"
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "11-3051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 66.67,
+      "detail": "DC tot_emp: 30->50 (+66.67%)"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "11-3051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 45.8,
+      "detail": "KY tot_emp: 4410->6430 (+45.80%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "11-3051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.7,
+      "detail": "MS tot_emp: 1540->2290 (+48.70%)"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "soc_code": "11-3051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 36.11,
+      "detail": "ND tot_emp: 360->490 (+36.11%)"
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "soc_code": "11-3051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.61,
+      "detail": "RI tot_emp: 620->940 (+51.61%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

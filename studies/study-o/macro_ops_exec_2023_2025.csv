@@ -1,0 +1,10 @@
+metric_id,record_type,label,series_or_soc,emp_2023,emp_2025,emp_chg_pct,val_2023,val_2024,val_2025,val_2026,val_2023_usd,val_2025_usd,nominal_chg_pct,real_chg_pct,p75_2025,p90_2025,note
+SOC_11_3071,bls_national_oews,"Transportation, Storage & Distribution Managers",11-3071,198780,221180,11.27,99200,,107230,,99200,107230,8.09,2.26,146770,194900,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_11_3051,bls_national_oews,Industrial Production Managers,11-3051,222890,246250,10.48,116970,,126060,,116970,126060,7.77,1.96,161880,205520,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_13_1081,bls_national_oews,Logisticians,13-1081,228470,251040,9.88,79400,,82320,,79400,82320,3.68,-1.91,106190,133160,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_11_1021,bls_national_oews,General and Operations Managers,11-1021,3507810,3503020,-0.14,101280,,105770,,101280,105770,4.43,-1.2,167280,253390,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+SOC_11_1011,bls_national_oews,Chief Executives,11-1011,211230,204350,-3.26,206680,,213990,,206680,213990,3.54,-2.05,356200,507730,May 2023-May 2025 BLS OEWS all-industry straight-time base wages; deflated via CUUR0000SA0
+CPI_U_MAY,bls_cpi_u,BLS CPI-U All Urban Consumers (May 2023-May 2025 baseline),CUUR0000SA0,,,,304.127,,321.465,336.04,,,5.7,0.0,,,May 2023 (304.127) to May 2025 (321.465) NSA; Nov 2026 = 336.04; 2025 M10 absent
+FRED_TSIFRGHT,bts_freight_tsi,DOT BTS Freight Transportation Services Index (SA),TSIFRGHT,,,,137.6167,137.2083,137.4917,136.7,,,-0.09,,,,Annual avg of monthly SA index; 2026 avg covers 9 months; latest 2026-09-01 = 135.80
+QCEW_493_US51,bls_qcew_macro,"Warehousing & Storage Estabs (NAICS 493, 51 juris.)",493,,1901978,,22055,,23343,,,,5.84,,,,0 suppressed in 2025; DC and HI suppressed 'N' in 2023
+QCEW_484_US51,bls_qcew_macro,"Truck Transportation (NAICS 484, 51 juris.)",484,1552767,1478703,-4.77,,,171702,,,,,,,,0 suppressed in 2023 and 2025

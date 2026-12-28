@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce",
+  "topic_title": "U.S. Semiconductor Manufacturing Output vs. Cleanroom and Electronics Engineering Workforce by State",
+  "sector": "Semiconductors",
+  "checked_utc": "2026-12-24T00:39:38Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+    "NAICS 3344 semiconductor manufacturing employment state wages",
+    "electronics engineer semiconductor processing technician pay BLS OEWS"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "BLS QCEW NAICS 3344 334413 semiconductor manufacturing",
+    "FRED IPG3344S semiconductor industrial production index",
+    "May 2025 BLS OEWS 17-2072 17-2131 51-9141",
+    "Census C30 TLMFGCONS manufacturing construction spending"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 27,
+  "max_overlap_score": 0.0909,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "U.S. Manufacturing Reaches Record $2.91 Trillion as Workforce Gap Threatens Next Decade of Growth - Automation.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemhDa293bXZvRHYyNkFfYWxmMDlKZVRnLUFCaE01WE1kLU9WQ3pROFdKY2N5ZVBpelg4dDllUWI1b0gtUGJiOEtQYmo5dW85ektQbUNacXhQWUZnZGJnYkE1aDJfaFZvV25JVk54d3BEVWZzNWN5SGluT2V4bVhzMm5KTjhmcWh4a2RxV3hpMmJqTGFTdWNZdlY4S3pKdjlNeTB4STc3R1JIY0l6QWhvZU0wQVM4UQ?oc=5",
+      "source": "Automation.com",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "2027 Manufacturing Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "51-9141 Semiconductor Processing Technicians - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RbVFEQ3E4SGVZOUJsd3Fqa1ZRVklCRGp0QnVLdm9ndDNrRjhQVnNwNWFTaVkyYXhtc1l5QUEzZVY4TkdqX2RiVk9ySFRrT0RPTFBrN1NQd3FRdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 15:46:55 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "Incorporating AI impacts in BLS employment projections: occupational case studies - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa19kd3hMSTBHN1dXQjZlbWt1bGtMUHVTNEJGS1llU3VJTGtyWVg3aDJYMjl4N0owSEwxb0Y1QjRvZmQtWHZHdGNXRDZyc1p3UWl4TUFrVDlSd3I1ZHhYUGlCVDJ6eV9pTTh0MDNiaVJjSmd4LWpteklDU05WYWlubUpqYXo1ejdfZENtTjNha2xIS2hVZk55eWpvUVoxcVdEc3c?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 10 Feb 2025 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "Manufacturing jobs keep going down. Is AI responsible? - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEZCbW93WUNrVVZjeDhkd0liZ2RVcktjNGczbnUxbS1saGp0UVVjN0FSZDlTRzV2TGNnTnhlWmtPZ3RDZldBc0F5Y1Vzd3RvSWVoa3FzTklpNUFZWXN5UGZBUHU1MXRhWlJCei1TejRnODAyMlE4Qk5KNW4zSGYtcmh0NVQtSm1PMVJpc1NlTWZjMUV4RTZzMWU0Um1tWUprSzA1R0U1OVl0NGJ1UWVB?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Wed, 15 Oct 2025 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "NAICS 3344 semiconductor manufacturing employment state wages",
+      "title": "Reimagining labor to close the expanding US semiconductor talent gap - McKinsey & Company",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVNNUmpfTEkxS1NOUHYzZ2VxMXpUeUNTOGlwM3BlZmVkUHZXUXZNbEJSbm5nTmhVY01YVDlGQXBpR3EzWWpSd0FaSE5YNWF1ME12cUd0VmJGN0xnQWFfVEdwbEVHd3BPQ09iM0Nycy0zbWpJWkc3UVZoclNvMjU0YkJBazd0MFFaLVl0NmZpcHQzNXozUDNIcHFmQk9TQXRxcy1XSEZBVFZNcGFYVk5TRUtUOXhtaXR0TlFjMEtPWUt0WnNfQXRxd3h4dGo?oc=5",
+      "source": "McKinsey & Company",
+      "published": "Fri, 02 Aug 2024 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US semiconductor fab engineering workforce shortage BLS 2025 2026",
+      "title": "US manufacturing adds 16,000 jobs as Labor Day celebrates American workers - The Manufacturer",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY01fUTU3REZOMUxaS2t0Y3JYeUtrdGJkTlgwSEc3b2I2VWkwMnNRajJRa2s2SWIwMnJINnFaV2dOSUVXOEhxdXFpTG5MYU5uQ2VEZUZ6eFJhLXRoMGFwMm51VmRZVVdXQVZRNXFheU1IdGp1cFBUQ0wtNEstcmhTX1BmTExUc1FTRy1fbjhrcjVXT1FLODYxZENGeWhhdUFtQ3hjNHU0VE1ORDRtdmVXejVGMmV6QQ?oc=5",
+      "source": "The Manufacturer",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "51-0000 Production Occupations (Major Group) - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyeUp6S0FlZGFwSmpmakNQV1hES1NwcWV2MndHS0QyUGJxR2hNTGJNYmdZc05DTmd2MldycXlHbkFxaGwtcUxMNEFqWVV4Q3hYay1TS2t3Ylh2Zw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 25 Apr 2023 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-0000 Architecture and Engineering Occupations (Major Group) - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SnJuMXFOV1ZTc2tMNHhZTVZPajllMXYybUVBZnZDWmtzUGJMdXpPaVpqaDUwd1p2UEwwelhBZHdpakpfNXp1QzRkQlM4Y2Rqd2hDeVhTTHJfdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 10 Jul 2023 09:51:55 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-0000 Architecture and Engineering Occupations (Major Group) - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51QVVzMWNPZjlOYm9aaEVHY1VUMHRtTEtuWTZic0ZHX3VoZERHNkR2WFMyYmhJRUVGTVQzbVRMdHJRaGlHNkY0XzY1M0NvNTRwaEVxbDg1eXRiUQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 30 Apr 2021 10:51:33 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-0000 Architecture and Engineering Occupations (Major Group) - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53SWFwRHVFVUZJUVdqdmJBYmY5RGxlOVFUcWRTWTB5eHZVNmY5ZFZpdEdTODhsZjY2b3l0b1VlbndyNzRkVVc0cjJ3S2RPeEFhUmpKNVI4Z0RLdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Wed, 01 Apr 2020 12:22:58 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-3021 Aerospace Engineering and Operations Technologists and Technicians - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RZHhKVFRnZGthRlpiSVYwMW5mQlJTYVpJakJaYkt4bkd0bmc5cXM1ajB0ZGlMWUdLbnphQWFpdS1ibWx1cWp6a0lrQklmTG5MdEYtamU2anlmQQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 16 Apr 2021 18:11:27 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-3023 Electrical and Electronic Engineering Technologists and Technicians - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02YVRnRENPQmxMUDhEaHM1WHhvWUJNdE1JYWdXWUExR2JkODZnM1ZMc2R4SXhHRkRQcWMtSEtERXRtUWJQMFZvOUFFZzc1ZXlWWmFvZS12VHE2QQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 05 Apr 2024 06:00:11 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electronics engineer semiconductor processing technician pay BLS OEWS",
+      "title": "17-3023 Electrical and Electronic Engineering Technologists and Technicians - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82MHdqelJYU0xPWUdNcFBVVWlXQ0JUbE8xcEN1WDFMUnI5OC16cjBpcXRCOWVleHI4ODNObk5CWDFwdzlwYzhCUFY5dmNWbHVTcUYyT0V1aXotdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 18:00:56 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins BLS QCEW private NAICS 3344 and 334413 semiconductor establishments and employment (2023 baseline and 2025), FRED IPG3344S semiconductor industrial production and Census C30 TLMFGCONS construction context, and May 2023 to May 2025 BLS OEWS employment and CPI-U deflated straight-time wages across SOC 17-2072, 17-2071, 17-2131, 17-2041, 17-3023, and 51-9141.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "acb0d24eef88afec1e5bc04ffe6bb00cee5ff8dcee6a299ead2d00b3d786e35e"
+}

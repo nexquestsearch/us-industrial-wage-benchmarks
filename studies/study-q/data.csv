@@ -1,0 +1,52 @@
+state,state_name,eia_crude_2023_mbbl,eia_crude_2025_mbbl,eia_crude_chg_pct,qcew_211_estabs,qcew_211_emp,qcew_211_wages_usd,qcew_211_suppressed,qcew_213111_estabs,qcew_213111_emp,qcew_213111_wages_usd,qcew_213111_suppressed,qcew_213112_estabs,qcew_213112_emp,qcew_213112_wages_usd,qcew_213112_suppressed,pet_eng_emp_2025,pet_eng_emp_prse_pct,pet_eng_median_usd,geosci_emp_2025,geosci_emp_prse_pct,geosci_median_usd,svc_unit_emp_2025,svc_unit_emp_prse_pct,svc_unit_median_usd,rotary_emp_2025,rotary_emp_prse_pct,rotary_median_usd,roustabout_emp_2025,roustabout_emp_prse_pct,roustabout_median_usd,data_flag
+TX,Texas,2007963,2102613,4.71,2394,65524,16903340571,false,641,21290,3060421910,false,5116,108747,13409813124,false,9140,8.6,164860,4900,9.1,145220,16820,6.4,49820,5980,8.5,77840,24430,7.1,45950,standard
+NM,New Mexico,672246,804950,19.74,172,5004,732746756,false,39,3072,319026203,false,766,13212,1181495592,false,260,19.0,99900,160,23.7,88530,2600,17.4,64990,580,23.9,82780,2220,14.7,50000,standard
+ND,North Dakota,435295,427561,-1.78,96,2629,481962169,false,42,,,true,468,10569,1311867217,false,130,25.7,132120,100,44.1,84070,3000,19.6,60810,230,36.1,71280,2460,20.1,60480,qcew_213111_suppressed_N;high_rotary_rse
+CO,Colorado,167762,173306,3.3,247,6111,1386185887,false,80,917,121861269,false,670,9361,1151680240,false,1390,15.5,172190,1480,10.5,114410,2930,11.4,60290,110,29.1,79830,1620,15.3,49050,standard
+AK,Alaska,155819,154033,-1.15,27,3306,850151196,false,11,555,74585398,false,82,4998,724475936,false,280,6.0,206290,430,6.1,107410,1090,8.6,106480,130,16.4,85470,430,12.1,60810,standard
+OK,Oklahoma,157057,147467,-6.11,869,9972,1939444429,false,96,2183,238723099,false,1536,13620,1260789819,false,1450,8.0,153020,770,8.5,119990,2980,12.1,56680,1700,11.5,55160,2730,10.1,47260,standard
+WY,Wyoming,96743,105315,8.86,174,2296,335491645,false,50,938,108381882,false,495,5020,464440403,false,280,15.2,,220,22.1,74910,820,17.2,62560,200,21.5,61000,1180,16.4,46660,standard
+CA,California,123186,105172,-14.62,117,2744,962062155,false,98,1460,198344148,false,260,5740,720087441,false,1060,45.5,143590,3350,13.5,106500,2820,11.4,62580,460,25.3,65520,660,24.9,48880,high_pet_eng_rse
+UT,Utah,56486,67902,20.21,60,1292,161053148,false,56,543,52480762,false,287,2768,247989331,false,280,22.3,172840,300,25.5,89990,1060,23.1,56290,,,70400,740,23.7,48270,standard
+OH,Ohio,30356,50118,65.1,139,1224,119424307,false,61,369,30769126,false,270,2949,281703681,false,200,16.9,99260,410,18.2,81220,930,12.4,61260,290,30.5,63600,450,20.2,51230,high_rotary_rse
+MT,Montana,22650,28774,27.04,70,400,47972942,false,36,90,9377534,false,255,921,77427758,false,,,104060,210,18.6,75520,310,20.3,77750,,,,200,34.1,58800,standard
+LA,Louisiana,34200,26934,-21.25,336,5102,914829795,false,124,2020,216021347,false,946,18216,1962454995,false,710,16.9,139640,440,11.6,91560,3130,12.6,60760,910,34.6,49410,3460,23.0,44850,high_rotary_rse
+KS,Kansas,27698,25398,-8.3,300,1685,139888989,false,62,,,true,352,2031,130657770,false,110,25.7,115640,190,9.3,80080,370,37.2,46230,130,38.9,60600,570,20.9,46220,qcew_213111_suppressed_N;high_rotary_rse
+WV,West Virginia,18653,15042,-19.36,154,2134,250792727,false,33,907,93302796,false,194,1778,144478075,false,380,39.4,93360,90,15.3,76060,580,23.9,56250,240,27.7,57020,,,,high_pet_eng_rse
+MS,Mississippi,12576,10059,-20.01,60,405,57007605,false,48,,,true,239,1299,108596290,false,,,,250,6.9,112400,250,16.3,49610,130,17.0,67290,420,14.7,49240,qcew_213111_suppressed_N
+IL,Illinois,6891,6560,-4.8,134,725,68659310,false,37,146,8731895,false,147,829,65346617,false,,,,410,18.2,96950,220,16.9,41680,,,,290,20.9,46500,standard
+PA,Pennsylvania,4854,4313,-11.15,207,3312,536839346,false,46,990,110012294,false,372,6352,679614192,false,600,11.2,101880,910,19.2,84180,1520,11.3,54780,390,37.9,61780,1610,18.6,47520,high_rotary_rse
+MI,Michigan,4811,4017,-16.5,58,583,58248440,false,37,263,20078214,false,170,898,81629828,false,580,23.6,,320,26.5,80990,230,21.2,52000,70,36.6,54020,290,16.2,51720,high_rotary_rse
+AR,Arkansas,4453,3959,-11.09,59,,,true,33,120,8384645,false,188,912,69449995,false,,,,70,13.9,67880,220,13.9,48120,70,30.4,37700,120,17.3,44960,qcew_211_suppressed_N;high_rotary_rse
+AL,Alabama,3591,3071,-14.48,34,400,59292560,false,21,,,true,105,644,60836575,false,50,38.6,,110,11.6,88610,170,31.0,49490,40,36.8,67400,70,44.4,49400,qcew_213111_suppressed_N;high_pet_eng_rse;high_rotary_rse
+KY,Kentucky,1876,1734,-7.57,76,395,30913114,false,32,157,10377368,false,54,157,11322639,false,,,,170,14.2,77510,210,12.5,28280,30,15.6,38520,,,,standard
+NE,Nebraska,1543,1374,-10.95,13,,,true,7,,,true,38,91,6756557,false,150,43.7,100800,110,24.3,85550,30,41.6,62990,40,19.3,79140,40,35.2,53340,qcew_211_suppressed_N;qcew_213111_suppressed_N;high_pet_eng_rse
+IN,Indiana,1532,1315,-14.16,24,,,true,17,206,15204616,false,40,,,true,,,,270,24.3,68240,,,56980,,,,100,19.4,51740,qcew_211_suppressed_N;qcew_213112_suppressed_N
+SD,South Dakota,923,817,-11.48,2,,,true,4,,,true,18,60,5662343,false,,,,80,21.2,71150,40,34.4,49920,,,,40,20.7,50370,qcew_211_suppressed_N;qcew_213111_suppressed_N
+FL,Florida,1022,783,-23.39,52,84,11093556,false,61,249,16468516,false,108,450,40632533,false,40,47.3,,660,17.2,95140,200,13.9,62050,180,24.7,61970,40,39.0,57080,high_pet_eng_rse
+NV,Nevada,207,172,-16.91,4,10,730212,false,6,,,true,12,64,6355166,false,,,,520,11.2,99890,,,,,,,,,,qcew_213111_suppressed_N
+TN,Tennessee,165,165,0.0,23,57,6240616,false,21,48,2781936,false,37,191,21546513,false,70,33.6,,230,22.4,77870,,,,40,46.6,58780,,,,high_pet_eng_rse;high_rotary_rse
+NY,New York,252,153,-39.29,28,195,27911956,false,25,98,10026303,false,38,246,43878909,false,,,,600,14.6,86410,100,14.5,45750,50,30.3,67000,,,,high_rotary_rse
+MO,Missouri,63,48,-23.81,27,,,true,20,27,2238377,false,32,85,10208899,false,,,,260,19.8,83390,80,28.8,90580,,,,,,,qcew_211_suppressed_N
+ID,Idaho,36,27,-25.0,17,27,3222751,false,18,,,true,43,97,11075940,false,,,,130,17.4,91170,,,,,,,,,,qcew_213111_suppressed_N
+VA,Virginia,6,8,33.33,15,170,23236777,false,22,209,14792619,false,56,248,25648784,false,,,,300,13.1,88390,,,,110,39.3,61410,,,,high_rotary_rse
+AZ,Arizona,5,3,-40.0,20,61,6304097,false,17,33,2620584,false,39,97,11238851,false,,,,550,19.5,85190,,,,30,27.6,62920,,,,standard
+NJ,New Jersey,,,,6,,,true,11,86,7047111,false,22,124,14652990,false,,,,300,16.0,88500,,,,,,,,,,qcew_211_suppressed_N
+NC,North Carolina,,,,8,,,true,20,256,20540918,false,32,118,11450922,false,,,,570,20.6,95260,,,,50,29.2,57760,,,,qcew_211_suppressed_N
+GA,Georgia,,,,14,91,6432410,false,25,116,7620388,false,33,88,8631983,false,,,,340,17.3,73920,,,,,,,,,,standard
+SC,South Carolina,,,,26,,,true,12,28,2421044,false,25,41,7240046,false,,,,230,30.0,86070,,,,,,,,,,qcew_211_suppressed_N
+MA,Massachusetts,,,,2,,,true,5,,,true,15,22,3319595,false,,,,420,11.2,108210,,,,,,,,,,qcew_211_suppressed_N;qcew_213111_suppressed_N
+CT,Connecticut,,,,,,,absent,,,,absent,2,,,true,,,,,,61810,,,,,,,,,,qcew_213112_suppressed_N
+DC,District of Columbia,,,,,,,absent,,,,absent,,,,absent,,,,,,,,,,,,,,,,standard
+DE,Delaware,,,,,,,absent,,,,absent,2,,,true,,,,110,47.1,93640,,,,,,,,,,qcew_213112_suppressed_N
+HI,Hawaii,,,,,,,absent,,,,absent,2,,,true,,,,110,32.6,106270,,,,,,,,,,qcew_213112_suppressed_N
+IA,Iowa,,,,2,,,true,3,,,true,3,,,true,,,,40,29.7,74460,,,,,,,,,,qcew_211_suppressed_N;qcew_213111_suppressed_N;qcew_213112_suppressed_N
+MD,Maryland,,,,18,,,true,12,76,4016391,false,20,,,true,,,,390,14.0,110510,,,,,,,,,,qcew_211_suppressed_N;qcew_213112_suppressed_N
+ME,Maine,,,,,,,absent,1,,,true,,,,absent,,,,70,38.9,86840,,,,,,,,,,qcew_213111_suppressed_N
+MN,Minnesota,,,,26,114,29483387,false,8,,,true,20,,,true,40,37.5,,240,25.1,80540,,,,,,,,,,qcew_213111_suppressed_N;qcew_213112_suppressed_N;high_pet_eng_rse
+NH,New Hampshire,,,,,,,absent,4,,,true,1,,,true,,,,,,101150,,,,,,,,,,qcew_213111_suppressed_N;qcew_213112_suppressed_N
+OR,Oregon,,,,,,,absent,4,,,true,12,,,true,,,,380,20.0,98110,,,,,,,,,,qcew_213111_suppressed_N;qcew_213112_suppressed_N
+RI,Rhode Island,,,,,,,absent,,,,absent,,,,absent,,,,,,121010,,,,,,,,,,standard
+VT,Vermont,,,,,,,absent,,,,absent,,,,absent,,,,,,87070,,,,,,,,,,standard
+WA,Washington,,,,3,,,true,7,12,1184168,false,9,,,true,190,8.9,134800,840,13.6,105020,,,,,,,,,,qcew_211_suppressed_N;qcew_213112_suppressed_N
+WI,Wisconsin,,,,,,,absent,2,,,true,7,,,true,,,,110,22.5,78610,,,,,,,,,,qcew_213111_suppressed_N;qcew_213112_suppressed_N

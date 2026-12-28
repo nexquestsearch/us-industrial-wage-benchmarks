@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "biotech-food-cgmp-plant-quality-engineering-scarcity",
+  "topic_title": "Biotech Pharma Food Medical-Device cGMP Plant and Quality Engineering Scarcity",
+  "sector": "Biotech & Manufacturing",
+  "checked_utc": "2026-12-24T00:03:46Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "biotech pharmaceutical manufacturing workforce shortage 2025 2026",
+    "medical device quality engineer shortage FDA",
+    "food manufacturing quality assurance engineer talent"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 3254 311 3391",
+    "BLS OEWS 17-2031 17-2112 19-1021",
+    "openFDA device registration listing",
+    "biochemists CPI-U real wage growth"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 36,
+  "max_overlap_score": 0.1364,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Medical Device Regulation in the U.S. - Quality Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjRfZVNDOHBDdjdsc1piWF9Meko3V3FGWVpkVEdpMUJlbUtISGVfSnB6X3g2Wkp6WmxxT05LbHhqeUtwS0w1NXdsUXhkcnBNenptZDBCdldKaHFNVGpaZExMcDJtRVZnc3pEdjNzdU0wbXZNTnBrUWVWSE5DVDZmcXVJbw?oc=5",
+      "source": "Quality Magazine",
+      "published": "Mon, 19 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.1364,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Cognita Tests AI-Powered Method to Evaluate Radiology Reports Under FDA Contract - Medical Device and Diagnostic industry",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGxiUDFwNUtWMWlYMld5SjhJRlVuUXowMlhaUzRFODBncHk4c1ZGYUVmSnIyUlZ6X3NuZ1J5d01jNy1LelBWNVJlYzJ0NzBMUWNyV1RBOHVZWnVUVkRydmZHTmMtQjEyZXpvV2ZYcndMdXZFOWlOdDNpeGxKaDB3ZVRiY3NCVFB5bG54RUhabFh2QUhYVHZvMjhUUkgxZ2VwMF9yRm5KMzdLSC1weDBZYnJzY1prMDFwVXlyMw?oc=5",
+      "source": "Medical Device and Diagnostic industry",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Conflicting Ideas from FDA & EU on PFAS Leaves Medtech Confused - Medical Device and Diagnostic industry",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTQ5SzgxYmF0SURRLWtiWGlfTkx0dkZDM2lpcUUweV8yMHdZalU1M0sxbVQ5c3Vyc1hCai1mMWFNX1lLM3VWYmpEbzMtajdxZ1NIbTJEM3dWcEJrY01VUlZMYnBjOW1SaEZ6Y1AyVHQ1bjZjVHhTbm5pZmJfODVzTVRPVzQ5cVhnZ0daR1M3SzJZZURWREJ0SDFET19oeWtNZGdyYlY4QQ?oc=5",
+      "source": "Medical Device and Diagnostic industry",
+      "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Crisis, Innovation, and Professionalism: Reflecting on 30 Years of Progress in Medical Device Reprocessing - Infection Control Today",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2xnVTV3cWpjNVkxblh6NHdjZWk3Vmp1ZEJTYU5lb3hjY29ubENWSUZpX0RNeHlSYW4za3pWNXJSa1FISVJJdG53eTc1VmkyZGxHekxNMUtWdEJ1VXZmQmRESkFzTzRHVjFsbmJWOFh3RFhaaEtiel9ReW55N0RaR2V2c0RiT1ROendiTEl0VUFjXy0wUl9UMk1tREFWeFZ1M2toNGM2ZmlGYVlXc0l2NmQ4OEJ4Sk82Y3V2N2h6bkRMampYM1V2RWRvb3BBUQ?oc=5",
+      "source": "Infection Control Today",
+      "published": "Sun, 31 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "How Closed Systems Amplify Medical Device Recalls - Medical Device and Diagnostic industry",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHliNmpCd2U4OTZPWG9QSHlPeTNyU3FYWWpjVU5pMzR3VS1nVEpYLWNzb2RiWGJidU1tMmhLYzNxbVBPcGtEWjREaWswbVpqMWdlbXVUZndZd2o3ZUlpY1JFM1kxSXBHVEVObGVTZmJSdFJFczZKbGYyWWl5OUNuSUxQNVFMWkZLWGVxMVJ4RUFCck9EY0ZKRTdVcUpUSlh5cFowb1ZscnpQbURUS2JuM0Zn?oc=5",
+      "source": "Medical Device and Diagnostic industry",
+      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "IVD & Medical Device Risk Management in the QMSR Era - Medical Device and Diagnostic industry",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN3RUazdpbkhWYmtxRHNNUUdoZzZmM25xcGIweS1hLTg3V01pRE10aVVsZkxRSG9nWDhBeTh0bUwyMi10YzFTNnpWQXAxeDlDeEYwZjlkU3ZEUGNlSU8talowd1JaU2dwbHljLS02SjJ6NTE3cnNBdWlyak5CTWNpWXo0dEpPQlhTeGNzSVM2TEJ5NXZYWThVTXliTXo2NUgtckpCck0wZTNoY243M09WMF9KVXVkVmtrVEFhRV9PY2M0SmVQY0xtbXZNYmdzalo0NFpqaE1hMnowUGhUUFRLT2h0M256Zw?oc=5",
+      "source": "Medical Device and Diagnostic industry",
+      "published": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Trump Reveals Dr. Heidi Overton as FDA Commissioner Pick - Medical Device and Diagnostic industry",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2ZhMDlFVl9Ma09GYloyekoyTk8yV09xZExvdVRockNLcHV6aUhsaG0yempDVGJwT01xdHo3aEZYM3BhTFBOcmRGZk1HNjNLVmtucDFoeEtrQnJWTHZNemx6SmJoWXN2bTNQVnZ0MlE2NXdha09sVGhNR2NaZV85d3ZMZllqNG1HNXZBRFhzdVZvczF6MnNqbGFYQUVBSVUyMEtPTWdrY2g?oc=5",
+      "source": "Medical Device and Diagnostic industry",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "biotech pharmaceutical manufacturing workforce shortage 2025 2026",
+      "title": "\u2018I wouldn\u2019t call it a blip\u2019: Biotech IPOs here to stay after another record-breaking listing - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3BuU3lsU05qSUJpU1J2UVZQVXBLZUprXzE5Ul9kVC1VMEJZMFMyUUc4WE9LMnJ5ekRxTTlMelp5R0l6OFJMVC0zU09Wd0VqX3RuX1Y5NUVFVXJ1bVlYemdidUU2ZjVXRldrMDlpMVdJb1pRUU1jSzNwbkxQbVVuV09yMk5xU1RrbnVGRGd2ZkhBRzV0UU5fbXQ3VTZYOGh3?oc=5",
+      "source": "Fierce Biotech",
+      "published": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "B. Braun Medical Lobbies FDA and Drug Quality Security Act - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40T3BMcmIycEdWLW95MkYtTmRaSVZhQWVoNG9hYkdLMFRyamJXcnZCbWplMDhGdXMxY1VyQVV0UXBoZ0tJQU8xVFhSQWxnbkw5VTVvR08wMFdVR0VBY21TeXNtLU9QNHZQa3gzZU9xWTJEei1lWHFrZA?oc=5",
+      "source": "Legis1",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "food manufacturing quality assurance engineer talent",
+      "title": "Life Lessons with Tia Glave, President and Co-Founder of Catalyst Food Leaders - Quality Assurance & Food Safety",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR2FORWN6dFdiZ2lHMDJZQXo2OE95WWF1aDE4STBMM1Vib010QXVkbTdENURTU0NYN05lRDJBWDRBUlpQUFdzWG95cW5tVGE4RjRMVEFYZjB0di16aWlpUlYwUkhJY1RfTEdtXzY0TE40UUVQY3BTdGctUUdXTVJCbXFvUzFOekw3c2w5UEZ0S2RSb0k0YmRuOXRHYzRuMG9uT0NYcHltTENXejRJdkEtN1JRRU5LdndDRi1XSlV0MA?oc=5",
+      "source": "Quality Assurance & Food Safety",
+      "published": "Mon, 31 Mar 2025 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "medical device quality engineer shortage FDA",
+      "title": "Medical Imaging and Diagnostics Program: Research on Imaging Devices - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcUs5MTQ0b0VBU2d1U29Ba1dTZEptWk5sZldhZVRWM3VlbGVBei04YXVYU0VZNHdTcXE4bC02UmpfSkFvQ29ZR0Rsekxjd3p3WWxyaEhUcE5ZVEpPM1pYS1lUbEM5UmcxWWJ5bUN2R0pQNmEwVVppMlZLRkdhc2F1R256S2Q5YXg5OURFdE54dXBVRW10MUJSSEdjUlNFNHI4aXZxMW9LOFg2NzMzT1llWkExcWNRY2RNNGozajZRWGVmX243cElvdFA5X1VpYVAyQk5OdlRqaG1QcWlyNEFNUy1pbXVISXNPaEp4MUhKTVdqUzJfNkpIOFFwOWtkYmliZUZBbVhkTUJ6Tk9uSGh6clpTQ0ZmRUQybkE?oc=5",
+      "source": "U.S. Food and Drug Administration (.gov)",
+      "published": "Mon, 06 Nov 2023 08:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "biotech pharmaceutical manufacturing workforce shortage 2025 2026",
+      "title": "CRDMO Market Size, Share & Trends | Growth Forecast [2034] - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3BSRWVWanJCSDdYOC00YjNvcndVem9NSk02Z2FqbUZyRjZ2aW5uWEdMcjBnN2xQdUM2TGJ3dEhCRmlaaldCLVVxSHNMLWN3UktySm8zZ0lmWjIyaTJPV2xOMDBMLXlESVkyOGtwYW1VZmJVOFN3MXd6VEtWWVE5QngxdXNUcDBkN2VLSk5CUjBXRDRyajdabXFqa2ZvREU4Z3AtLTJhMFRxd05WSE5YR3h2QzU?oc=5",
+      "source": "Fortune Business Insights",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "food manufacturing quality assurance engineer talent",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "biotech pharmaceutical manufacturing workforce shortage 2025 2026",
+      "title": "Back-to-School at USP - Genetic Engineering and Biotechnology News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GOFFQSnJHVDA4U29xX3FlcEpiUXA0TUFWak44dEpLbm14SEZ5SEk2UEJqZTBjdkZaZWQ5dlV3emdyOGtsZk1yS0RNUThSNUdpZWxfZURjRWxWeE1lRGRUbjR1TE52OTV3SzF6cFBWT2k2U2NjbXVJVzBIaw?oc=5",
+      "source": "Genetic Engineering and Biotechnology News",
+      "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "biotech pharmaceutical manufacturing workforce shortage 2025 2026",
+      "title": "Biotech Hubs and Point-of-Care Diagnostics Anchor MedTech Shift in Middle East and South Africa - geneonline.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzduZEZ1T3FxTzQxeEtMR29ENW5MdldtQ1hieHRpUFBwR0pIdUNtcUh5ZXVVTVRuSnhyYThCNlE2LTI2Q1J4a2p0enVna3VyTHdhY2U1a0t3amNNY0VOSm5hUEp2cTUtVG54V0RuRnJ4a0dqVTU1a0tnXzU3VnNKbVgwRWNvZlYxbWd5R0ZYcGVESHNFOXhwTXpQUVR4VWNHbmJYeXNhLUJGQnh0bjlGSy14UjNpS0RBSldUYzJOckk?oc=5",
+      "source": "geneonline.com",
+      "published": "Mon, 14 Dec 2026 01:28:05 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2025 BLS QCEW private state establishments/employment across NAICS 3254, 311, and 3391 with May 2023-May 2025 BLS OEWS bioengineers (17-2031), industrial engineers (17-2112), chemical technicians (19-4031), industrial production managers (11-3051), and biochemists (19-1021), plus live openFDA device registration-listing and 2023-2026 enforcement report records.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "3d08b187b4d4f6d7601bc41d2569f24f80e9dd041d10224316f53ea37df9bbd5"
+}

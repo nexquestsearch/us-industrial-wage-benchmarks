@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-industrial-technical-workforce-outlook-50-state-index",
+  "topic_title": "U.S. 50-State Industrial and Technical Workforce Pressure Index Across Construction, Engineering, Manufacturing, and Energy",
+  "sector": "Engineering",
+  "checked_utc": "2026-12-24T01:02:29Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "50 state engineering workforce ranking BLS",
+    "state manufacturing construction labor tightness index",
+    "technical talent pay compression state index"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "equal-weighted percentile rank 50 state DC technical workforce index",
+    "BLS OEWS QCEW EIA-923 USAspending Census C30 cross-sector join",
+    "Construction Engineering Manufacturing Energy four pillar index",
+    "pay compression inversion 11-9041 17-2071 ratio"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 16,
+  "max_overlap_score": 0.0667,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Global Construction Costs Index 2026 - JLL",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycHRQVEozeWZFYUhPQ2ZVVEJEVjZjUW9FSVV6UmdPVnVfVzhFNHVKNVRvcWg1YUlNTURKQkpzXzBYMUVtcnIwZXVnS1lYQUVwdkxLaWRSYk1XMHFYQmg1TXZVUmVDa2NsSEE0QS1lWEZJQl9Q?oc=5",
+      "source": "JLL",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0667,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0667,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Industrial Construction Cost Guide | US - Cushman & Wakefield",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGN4WlgtT2xQLWw0MFdPS2tIMU15SEFUQ0JWZTRKTl9lSTJLNGhuUXVCYVNIRndTa3M2TUtBS21HR2ZEdWt5OXVCc3RJNzllYzNTcGlBODI2bld0NTBIaWVrdGViTlJldnNRWjhweU5tTldOOWNfbUJjbGdIY1JwN2phTUZmckJUeV9XTEMxUnA5LTlPcEREaA?oc=5",
+      "source": "Cushman & Wakefield",
+      "published": "Fri, 20 Jan 2023 04:02:46 GMT",
+      "overlap_score": 0.0667,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "US manufacturing revival gathers pace despite tariff and energy headwinds - ING Think",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWHViUG1NZ1ViNjdsZXJHTDVQZjNXRFQxenl6cXVmUkdHUTVVR1FJQlRaNXFwbk12ZmtUQWVlbWd3U01FQ2xMcjZFQ1JJaC1yZ2t4S0I2OXBsaGhKcXdSU2VWdHdGbzVm?oc=5",
+      "source": "ING Think",
+      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0667,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "2024 manufacturing industry outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3A1ZUp2a0ZYb3BSc1Z0S1kxXzhhdXNvclpoTEIwY0hQLVZpdllnbmhlcDU5Ymh2TW9kQ0hDOFhSaEZEd3FCaWU0eHB5bkVXdVpKbHVNTEV6MU9CVkdoRTVlT0VLeWp2XzhfMFEtR3RZb1FYMzEyZ1VFb2pyal8xVXJxOWdJUkJpTkl3bTBLVWVwaGpnZ1NnUlh3UlNHeFBpc0xkbHhCY2FBc2Ytb3RUMkc2VzlRRE1WYkk0bGE5aHg?oc=5",
+      "source": "Deloitte",
+      "published": "Mon, 30 Oct 2023 07:00:00 GMT",
+      "overlap_score": 0.0333,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "2026 Construction Industry Forecast - Glass Magazine - NGA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02a1FUVGdGOWdvUEI3YWNBR2RnZ040eGpFXzRDdEhBQXFJS1hTRC1ONnBXRG5yTWVSeXp5RERhek5GbGFnSDJrZ09LcWZCS0xCTDBuXzA2azYxVmpOLWNST3FFaVdpcmZONi1jWUFjc3ZoMkNLVm5CdUpSaE9iUQ?oc=5",
+      "source": "Glass Magazine - NGA",
+      "published": "Wed, 03 Dec 2025 08:00:00 GMT",
+      "overlap_score": 0.0333,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "50 state engineering workforce ranking BLS",
+      "title": "These States Pay Aerospace Engineers the Most - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVIclpzN2s4VDY1b0dnRXN4ZDJwYV8zaURCVHZrUmVwRHpzTmhJUlhiSHh4TGx4MU03WXhRODM0QWEya2NKeXotRkwwQkcwcUdEZm9HT0dOdlRldU1tbXEyTlhDRm1fY2ZJajhNWVlZdmpUSTByZjdCc210eF9talNGZUZHZjhoRW5LcTE1dw?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Thu, 22 Feb 2024 08:00:00 GMT",
+      "overlap_score": 0.0333,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Where Workforce Capacity Is Being Built \u2014 and Where It\u2019s Being Deployed - Area Development",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdmlXYWVPN2xwU3dwNUVqWUF1S0I0RG96RlFvVjVLNGdEaUJHTVFFNFVhMU51RVFzcWdjMkxqbEVNQjJ0WmxXaGFPTW9GcmNJX3hvSDBjbFlkVnJlM01fcVVaX0NVOGFLUU56MkRPU01YZ1ZWQVRNcHMzbEd4OHFZeWY3cmQxMnRCQlNQSmc3ckw5UWthanBtdmRyalN5N0hVWWszSEJmbmVFeUJVZUx0NjR2ZjVld0ZUa1NpbFhVa0stcWpTdmtuMFJPZ1RPTlB6eGhSdw?oc=5",
+      "source": "Area Development",
+      "published": "Sat, 28 Mar 2026 13:29:44 GMT",
+      "overlap_score": 0.0333,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "50 state engineering workforce ranking BLS",
+      "title": "17-2051 Civil Engineers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PTE5wU2pFd3pSOVpfTk9yUTlfaG9fVzNBbmNQREhIVUlScm5OUktvell5ZEEzMHlmMG1BcUw5am1uaDJxWEtEZ0JXN0NlMFpiUnlwNVgyVVNUdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 17:27:42 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "50 state engineering workforce ranking BLS",
+      "title": "17-2199 Engineers, All Other - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4LXA4eGZVVDlXLWF4bDFFZXhXbFYtcG9ZbGNtVUltMVZhRTAzdjYzOWRvb00tdWo3bmNwYjdwSDBhUVF5bTRsSHN1QURoZzRKWExsNGNFeFcxUQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 18:17:25 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Charts of the Week: The Turn Towards Tightening - Haver Analytics",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaXdTcjBGZ0hNTUpfZGVIenVCbnhIWGh2V08zNWhyNnVGSEVOWU1CVkVuZ2pOZXJfNkdkakRqRUsteE5iWU9QRzdWdW1CRDM0bFBKeXV1RXVTekNPWHYyLU9IeTIwc0lRZGVEekxvQzZ2OHZGalNSRV9OTFpQaVJTWU52dw?oc=5",
+      "source": "Haver Analytics",
+      "published": "Thu, 03 Sep 2026 12:26:32 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Colorado\u2019s Current Employment Situation Driven by Key Industries - Kansas City Fed",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2N4Yy16dlN3ZWFGY1UxZ2M0THE5cE1qTE9XblpILWNJQzZtc1lmVGp5OUVjdmxTOFQ4djIwR2xFclQxck51blJrMTJXdzFpY0hXVzlkMzhlR2hLSG4wd3d2WU9ycF90M3Nrc2JWcHlDNFZvZnRBTHBSRHNDOGhJZDJJREREbXdzWTNSY0Z6bWNwYVhZU0VYNk13ZVRBZTVaZUo2eGFqRjZBZm5aY2FwTGJLeE1JV3N6TWJlampuLUZTS2Qz?oc=5",
+      "source": "Kansas City Fed",
+      "published": "Wed, 08 Oct 2025 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "state manufacturing construction labor tightness index",
+      "title": "Companies in the U.S. added just 42,000 jobs in October, ADP says - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpSEwwR3JTNU5EcGlldEQ5UlJ0c1RBU0dXN19TRkRSQmdlY0VIQ3h1UDB2T1h3UHZpVXpGNnc1YUs4MGRjbFJpQ3dPQml3ZXliMnZueTZYUHFxMTFrU01udFhlMEdBRHowXzU0eFYxTjJYWHQ2dks0enlxenJuSTg?oc=5",
+      "source": "NBC News",
+      "published": "Wed, 05 Nov 2025 08:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "technical talent pay compression state index",
+      "title": "McKinsey Technology Trends Outlook 2026 - McKinsey & Company",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0wzb1RmNmZPeVB4QjdSZTVmcmxMVUwyT2pSYVliQVQwZ25mUFpoWlFXdGFpWnNJLVdmMncwc0twU2pxSmplU2k0WGFuRWlIT1BFQ1FzWVlCbWc2MWpzamF0LU51NVBSNURBeWhUN0VxYlA1VjMzUk16eHlBQlJ2R3F2TXAzaW9SczJId2hn?oc=5",
+      "source": "McKinsey & Company",
+      "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "50 state engineering workforce ranking BLS",
+      "title": "Ranked: America\u2019s Top-Paying Jobs by Median Salary - Visual Capitalist",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjBpb1lBMWNfZWxhYjl5RGNyS1NvbWNQTlBWam5pMXhESlkzazhDUm9qRmdXUmkyMkh1SnBSTUpGWmt0WW1xd1pBMlRQZnhzRExib0lzSnpzUVZKY2k1SktNd2NPS3A2bVdMX1ktMDNmcUpDWHZqa3RfRndXUHFXaWhRSEhYZkdqcFVF?oc=5",
+      "source": "Visual Capitalist",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Synthesizes 8 verified public-record .gov sub-indicators across Construction, Engineering, Manufacturing, and Energy into a transparent equal-weighted percentile-rank 50-state plus DC workforce pressure index with every raw sub-indicator, missing/suppressed cell handling, and explicit non-causal caveats published in data.csv.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "6c9b1d4346da930cc57d6a56aea031f0d79db59fb41a2209c87f2f566fe47e91"
+}

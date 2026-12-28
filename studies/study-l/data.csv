@@ -1,0 +1,52 @@
+state,state_name,qcew_212_estabs,qcew_212_emp,qcew_212_wages_usd,qcew_212_suppressed,qcew_221113_estabs,qcew_221113_emp,qcew_221113_wages_usd,qcew_221113_suppressed,eia_nuc_gen_2023_mwh_k,eia_nuc_gen_2025_mwh_k,eia_nuc_gen_chg_pct,nuc_eng_emp_2025,nuc_eng_emp_prse_pct,nuc_eng_median_usd,mining_eng_emp_2025,mining_eng_emp_prse_pct,mining_eng_median_usd,mech_eng_emp_2025,mech_eng_median_usd,nuc_tech_emp_2025,nuc_tech_emp_prse_pct,nuc_tech_median_usd,reactor_op_emp_2025,reactor_op_median_usd,headline_mining_eligible,data_flag
+IL,Illinois,253,4824,493672076,false,20,,,true,97559.46,97670.262,0.11,1040,1.4,134510,,,107690,11790,102680,780,5.0,110390,410,123980,true,qcew_221113_suppressed_N
+PA,Pennsylvania,405,8959,914180129,false,4,2889,609273352,false,75304.581,75049.21,-0.34,340,6.0,133250,,,87020,13550,97920,310,1.7,124070,,,true,standard
+SC,South Carolina,138,2458,236444607,false,24,2769,427925501,false,55622.34,56670.524,1.88,1440,2.4,126570,40,45.0,98790,5780,104580,750,5.0,108490,320,118620,true,high_mining_eng_rse
+GA,Georgia,194,5352,479230347,false,12,,,true,37376.836,51224.793,37.05,200,11.2,132440,,,,5290,100620,,,,,,true,qcew_221113_suppressed_N
+NC,North Carolina,174,3471,319386486,false,5,,,true,42335.726,43046.739,1.68,460,13.7,131850,,,70310,9560,100720,420,10.5,110430,,,true,qcew_221113_suppressed_N
+AL,Alabama,184,4722,511531143,false,6,,,true,45579.039,42672.668,-6.38,290,1.2,132570,90,30.1,102530,,100230,280,6.4,110240,360,119000,true,qcew_221113_suppressed_N;high_mining_eng_rse
+TX,Texas,579,13860,1287483396,false,8,,,true,40679.87,41840.814,2.85,190,45.2,128340,160,18.8,100580,22080,112410,110,2.6,124060,,,true,qcew_221113_suppressed_N;high_nuc_eng_rse
+AZ,Arizona,172,14701,1599947378,false,,,,none,31522.59,31321.808,-0.64,,,,690,19.7,102130,5050,100270,,,,,,true,standard
+FL,Florida,263,3383,331844567,false,11,,,true,29940.194,30587.612,2.16,120,24.0,135400,50,34.1,117500,10740,99980,60,10.8,135550,,,true,qcew_221113_suppressed_N;high_mining_eng_rse
+TN,Tennessee,166,3393,347472765,false,1,,,true,37937.437,29333.225,-22.68,720,33.9,,,,100390,3930,99550,110,3.2,91980,,,true,qcew_221113_suppressed_N;high_nuc_eng_rse
+NY,New York,281,4212,394296240,false,15,,,true,27524.923,28407.58,3.21,150,3.9,141200,50,15.9,82200,8590,102440,260,8.2,129780,230,129580,true,qcew_221113_suppressed_N
+VA,Virginia,203,4424,409136205,false,10,,,true,29662.935,28214.205,-4.88,,,128890,150,45.2,104960,7470,104180,680,4.9,98930,,,true,qcew_221113_suppressed_N;high_mining_eng_rse
+NJ,New Jersey,88,1236,134690750,false,8,,,true,28335.474,27917.718,-1.47,,,,,,,4180,112300,,,,,,true,qcew_221113_suppressed_N
+MI,Michigan,209,3543,351658876,false,18,,,true,27996.108,27533.963,-1.65,330,2.6,129940,140,39.2,97310,34630,104890,,,,,,true,qcew_221113_suppressed_N;high_mining_eng_rse
+CA,California,281,6068,669942800,false,7,,,true,17718.368,17558.394,-0.9,1070,13.9,172400,520,16.2,158130,30530,130900,,,99270,,,true,qcew_221113_suppressed_N
+OH,Ohio,238,3836,327804872,false,4,,,true,16206.64,17141.858,5.77,190,32.6,,70,21.3,86210,14390,99100,,,,,,true,qcew_221113_suppressed_N;high_nuc_eng_rse
+CT,Connecticut,72,470,40991133,false,3,,,true,13669.458,16708.717,22.23,,,,,,,4600,105090,,,,,,false,qcew_221113_suppressed_N
+LA,Louisiana,82,,,true,6,,,true,12211.457,15254.572,24.92,,,,,,,1890,119540,,,,,,false,qcew_212_suppressed_N;qcew_221113_suppressed_N
+AR,Arkansas,100,1760,131851494,false,2,,,true,14972.481,15193.05,1.47,,,,,,,1410,80180,,,,,,true,qcew_221113_suppressed_N
+MD,Maryland,59,1032,87964289,false,16,1087,187337875,false,14983.751,14795.15,-1.26,180,14.2,157960,,,,6550,122870,,,,,,true,standard
+MN,Minnesota,176,5323,589100594,false,2,,,true,11923.652,13213.321,10.82,,,,70,15.7,91610,5890,99140,,,,,,true,qcew_221113_suppressed_N
+MS,Mississippi,53,904,70348773,false,2,,,true,11749.621,11807.221,0.49,,,,,,,1570,98000,,,,,,false,qcew_221113_suppressed_N
+NH,New Hampshire,53,452,38669400,false,1,,,true,9534.781,10910.165,14.42,,,,,,,2760,103660,,,,,,false,qcew_221113_suppressed_N
+WI,Wisconsin,181,3271,293041151,false,3,,,true,9682.767,10175.529,5.09,,,,40,32.8,95950,7470,95870,,,,,,true,qcew_221113_suppressed_N;high_mining_eng_rse
+KS,Kansas,102,1721,130787463,false,1,,,true,10301.865,9269.04,-10.03,,,,,,,4630,86260,,,,,,true,qcew_221113_suppressed_N
+WA,Washington,117,1858,173623621,false,,,,none,8435.018,7748.114,-8.14,1380,8.3,129480,,,,8240,110430,90,11.8,108200,,,true,standard
+MO,Missouri,232,4057,408556311,false,3,,,true,9179.744,7116.161,-22.48,,,,40,7.4,,4870,99330,150,3.8,104580,,,true,qcew_221113_suppressed_N
+NE,Nebraska,68,768,63138513,false,,,,none,6926.053,6921.979,-0.06,,,,,,,950,88060,,,,50,108650,false,standard
+WV,West Virginia,188,13823,1517633965,false,,,,none,,,,,,,440,5.5,97960,760,97390,,,,,,true,standard
+NV,Nevada,120,12110,1539773125,false,,,,none,,,,,,,470,7.1,107500,1410,102680,,,,,,true,standard
+WY,Wyoming,91,6786,753481323,false,,,,none,,,,,,,210,13.4,119010,230,117750,,,,,,true,standard
+UT,Utah,128,5477,531874616,false,,,,none,,,,,,,230,20.3,125520,3370,102500,,,,,,true,standard
+KY,Kentucky,209,5113,474737867,false,0,,,true,,,,,,,230,45.8,103300,4170,101050,,,,,,true,qcew_221113_suppressed_N;high_mining_eng_rse
+IN,Indiana,203,4421,391518946,false,,,,none,,,,,,,60,29.3,113640,8690,99590,,,,,,true,standard
+CO,Colorado,140,4082,468616879,false,,,,none,,,,,,,670,38.2,96820,7190,124430,,,,,,true,high_mining_eng_rse
+AK,Alaska,89,3950,532099454,false,,,,none,,,,,,,300,7.8,124630,380,124340,,,,,,true,standard
+MT,Montana,106,3672,402234477,false,,,,none,,,,,,,110,16.4,105410,500,94190,,,,,,true,standard
+NM,New Mexico,70,3151,305616204,false,,,,none,,,,500,11.9,164300,270,24.8,,2710,157710,,,,,,true,standard
+ID,Idaho,126,2892,279161311,false,0,,,true,,,,,,133970,110,22.1,123680,1070,93190,,,,,,true,qcew_221113_suppressed_N
+OK,Oklahoma,146,2311,166302933,false,,,,none,,,,,,,90,21.6,131660,2270,101850,,,,,,true,standard
+IA,Iowa,180,2109,157977729,false,1,,,true,,,,,,,,,,3470,97700,,,,,,true,qcew_221113_suppressed_N
+ND,North Dakota,54,2072,244640114,false,,,,none,,,,,,,,,,790,86330,,,,,,true,standard
+OR,Oregon,133,1736,146521246,false,,,,none,,,,,,,90,30.6,96210,2920,103470,,,,,,true,high_mining_eng_rse
+SD,South Dakota,55,957,80907179,false,,,,none,,,,,,,,,,560,88380,,,,,,false,standard
+MA,Massachusetts,74,893,79985774,false,,,,none,,,,210,18.4,145760,,,,7680,119300,50,47.8,113390,,,false,high_nuc_tech_rse
+DC,District of Columbia,,,,absent,,,,none,,,,230,3.7,195190,,,,510,133300,,,,,,false,qcew_212_absent
+DE,Delaware,8,,,true,,,,none,,,,,,,,,,610,125130,,,,,,false,qcew_212_suppressed_N
+HI,Hawaii,12,,,true,,,,none,,,,,,,,,,530,98740,,,,,,false,qcew_212_suppressed_N
+ME,Maine,36,,,true,,,,none,,,,420,8.7,123780,,,,890,102430,,,,,,false,qcew_212_suppressed_N
+RI,Rhode Island,15,,,true,,,,none,,,,,,,,,,1560,116230,,,,,,false,qcew_212_suppressed_N
+VT,Vermont,46,,,true,,,,none,,,,,,,,,,530,107330,,,,,,false,qcew_212_suppressed_N

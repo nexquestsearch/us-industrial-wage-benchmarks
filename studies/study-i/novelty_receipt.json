@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-water-infrastructure-funding-vs-environmental-civil-engineers",
+  "topic_title": "U.S. Water Infrastructure Federal Funding vs. Environmental Engineers, Civil Engineers, and Water Operators by State",
+  "sector": "Engineering",
+  "checked_utc": "2026-12-24T00:27:25Z",
+  "search_backend": "custom_search_fn",
+  "queries": [
+    "EPA water infrastructure SRF funding engineering workforce 2025",
+    "environmental engineer water operator shortage wages BLS",
+    "US drinking water clean water IIJA spending state"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "USAspending EPA CWSRF DWSRF 66.458 66.468",
+    "BLS QCEW NAICS 2213 237110 water utilities",
+    "May 2025 BLS OEWS 17-2081 environmental engineers",
+    "51-8031 water wastewater operators wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 21,
+  "max_overlap_score": 0.2,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "Federal Water Infrastructure Funding Faces Steep Proposed Cuts - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSQVIwLWVMN05hMFNGTG1Lcm1rcEY4S2VNVHE3N2VJalMtSWRWV0hPQ2VnRDdubUMzbTg5QzY2VXpSYS1NUHF3NUdUYUZQOUN6SDB4NjhZbHU2ZV9FQWFGS281RVg1aTJXYV9EcGx0MVhzOU4tVlRocHZDZUdBQQ?oc=5",
+      "source": "Legis1",
+      "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.2,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "Amidst Climate Impacts, Rural Water Systems Rely on Federal Programs | Article - Environmental and Energy Study Institute (EESI)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1J5OTZjbHFVVlJidExIV09PdWpPdkFHR0NwcGo2NmZrSGsxdm9KcjhFa0JNUjRSMW91MWlPd0s4enZ6R2dEMXpMTVJNeXgzT1hiSWl5NVZlTDZMYUpPbnhadEdxenhtOGhZbXNsR2ZvbFpRWVZfY28ya0VqRHhSSkluaU5ZWTktNzhENktZSnA2MUVFYmVmdFZXRzZiLVQy?oc=5",
+      "source": "Environmental and Energy Study Institute (EESI)",
+      "published": "Fri, 02 May 2025 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "Policies and Financing Solutions to Modernize U.S. Water Infrastructure - Environmental and Energy Study Institute (EESI)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhYk1sX0NTOWdtODhSMWlrVjgzTGNnUEt6OG8zQ2x3bGlQMzhNakRtdmt4SXRNN3JiaXV6Nm54d1RoNVZwS1NvSE1OazZpNlhpMmF1RERoMEluWXM?oc=5",
+      "source": "Environmental and Energy Study Institute (EESI)",
+      "published": "Thu, 07 May 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "Cities push Congress to avert water infrastructure funding cliff - Smart Cities Dive",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDk1X3pzQk9TNVlxUlN4ZUFGVzVhZVUycy1sVzZ4NzhvbWRVVWZENy1YZC1YN1ozNUFXc1VxVEM5RE9NTl9rbEhMX1dvemZ2ZDR4bERqVllDYkpMR1NyaVZ2TWxyWjVmbkJ6M1c4Q21kZTNtVGNvc1RQQ1EzWS1BNXVrX2Z2VUZzdWtnb0hBLUlxWldTaFhBeGo5amtMc1BCV01XSDJwTTIzSFlfbWJZ?oc=5",
+      "source": "Smart Cities Dive",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "EPA OIG Infrastructure Investment and Jobs Act Oversight - U.S. Environmental Protection Agency (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVYtM1pIWGVhbGxJaFpLaHEtRzNkTkExWk9HVkpLMVVWVThQNkotTWpackFwQmVndVAtNFNMa1lfQUZRMUgteFFiYzhnbEVGRUxtM093NkRnU3VpQWZ6elNTZTFDUnpLVGFUeDgwOUMyczNHMHhjTXVLaDhDTGhhTVBrMTU0MDJ1ZThtUjVMaDZheFlxMDJmR2h1elU1YTN5dUhub05B?oc=5",
+      "source": "U.S. Environmental Protection Agency (.gov)",
+      "published": "Fri, 24 Oct 2025 11:25:21 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "Federal water program reauthorization urged after funding lapsed Sept. 30 - Water Finance & Management",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1RHlKamJUa1NnX09Lbjg2T3dldUI3aGFEQ3Z1SmM2TVlObkJYT1B3dkRhNHI5cnNEbldZMlA5aFlrNFdydHdoQ095NW5Ba3VvWTJaOHFTNjhCdlVTdV92ckpDVVFNTk5vRFVfMnNlWEJBTEk?oc=5",
+      "source": "Water Finance & Management",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "environmental engineer water operator shortage wages BLS",
+      "title": "Retiring Water Operators Leave Utilities Short on Experience - Environment+Energy Leader",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjlQeEpXVTI1Q1o4a3Z1UmlnZXp5RHRUYXhtWVhCcHFiTmFqQ1NKeG5wQnBoQ2w3R04tSnJMcmJsRDNkSVB1UEIyREthdXBFMTBxY0hoT1hJNDlSV1RlaXRBM3VSaVZWT2dYZGNWcnNhcTdkaHFGVzNSakhVdTlCdU85X0locDFWVVNHVDFyazl0XzVMQ1hzT2g3Z043eU1XX2M3dHBVZWlfeE9KZ2tQSm94VVNTUQ?oc=5",
+      "source": "Environment+Energy Leader",
+      "published": "Sun, 30 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "The End of Supplemental Federal Water Funding Puts New Pressure on State and Local Governments - The Pew Charitable Trusts",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc2JrTHhWZHgyNUxqMkFvdENjSUtBRnFyaXlQTFRURUdVTEkteGh5ODIzdjIxU3V1SDZrQU9yWktoeGVISnlIYWxWVXhTZTZ5a3J4bmV1S1Fsb0dqTG9XUnlBWktNbHBMOFY0TEhCbFYxNklnMlJOTk1FSWpQLWtrUl9SM3FEcHJYOVAxalNqb1EybjdWR2g2OHR3Q1g5djd3QlpTY2JxVXdXOWNFUld3NkI2MVJLOWI2VmhSMUpVc2h5SktZRHhES2JWRjZBMGxaTm45ZXJ2U3hFbnpmM0Rna1BCOWFvWThJRlJoWDE3aE8?oc=5",
+      "source": "The Pew Charitable Trusts",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "AWWA Report Finds Rising Drinking Water Infrastructure Costs and Other Needs Put Affordability at Risk - American Water Works Association",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFZfdE1TUzcxQUgyUHZZVlNkRW82MkZyMU1aU0oyeEpLNXJVTmFJbGxfeW1UcGZTVmhUNHhqbTg4T1IzLWpwWGVMMlZSUDVOb3h3Zy04d2dmWExUQVVRWUpvdEp0UlRCb1FZb1hCbk1wYjlNUzZVTWZPQlNpWUdCdGczMDZQMDZXcU53YXRYV3dKMzg2NjFRZVBib1NZYkZQRHBCXzdHWndta29lZEZOQmU3R3NBazFaV3dYemI0RWpDSUNvdHMwNmxIbHhodFAyQXFLXw?oc=5",
+      "source": "American Water Works Association",
+      "published": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "Federal Loan Programs Can\u2019t Keep Pace with Growing Clean-Water Needs - Engineering News-Record",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFBoWTRucDNSNXRuTzl3cVBuSHhKWG9VQjNObkZCV01rN2p2UVU2QldreWpuYnBZZlVIZFFTc0pydWlfRU9MbFcxTGxXRzBXTV9VazB4OG43TVNxMzhGaTdBaDZ0TjR1ZDRpVTIyU20wdzhLb0c0Q3JuYUd5NVhVQ3pJbk9YckYzVFZLUmlRaEM3MGhaYzdmU05NdWtjZDY2ZDdsOQ?oc=5",
+      "source": "Engineering News-Record",
+      "published": "Wed, 05 Nov 2025 08:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "Water and Wastewater Treatment Equipment Market - Market.us",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbG5URmV0cDcxQXYyaS1lb2Z4MUR5WW1WaWdqdTFOUUhQZ242cHZPaG0yMEpsa3VhRFVjUTJLVUxiUm85bTk2YURFeUp2aFZfZXhtV3F4WkdJSU5xb3pad3VmNmZDSXN2TmFBeTlUbkhZZjVucThwQnNIaHpxUQ?oc=5",
+      "source": "Market.us",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "What Congress Needs to Advance on Water Infrastructure for America\u2019s Communities - National League of Cities",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWI1U3phcmYwelkxaG5DeF9veDB4eW1iSk5WM1FucGJ2X1VBbzdRN0FBOXg3bWZQb25vS1UzVXZQTzI0SGFZMzhtOHBuWE10TXFkRWc1VF9Bd2lTNFN5WkVMcS0tOG9sNko3ZnN0OVF6cDIzUkgwTU9mMzFNRC0xZFVPTjkwUGhyd09wejRzUjNUWHJfaWNwajRCd0dQUmNyNkZWOG1qdkQ4SC1QTTZoc0FUR2VzWFJXS19V?oc=5",
+      "source": "National League of Cities",
+      "published": "Fri, 15 May 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US drinking water clean water IIJA spending state",
+      "title": "NACo sends letter urging reauthorization of Clean Water and Drinking Water State Revolving Funds - National Association of Counties",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkk0MHN0eXEwc3NIcGZmWEpQM3oxeWlwMkE5emJ5dDMwM3REU0pHNGVTb0ZoMk1YRllkOFVNcHo3Vk1sMFNzQTdRZXpIeDRBT2Nac0JxZHZJLTgwejhtTWU3eXF6M0gxUUxWZ19nd2tEaThwZU5aUFI3aVNNa2VWOXB2TGFrQ0V5ajJtOUYtQ3J4QTA5WmFabHdkbDlSWGxRbDZleC1MQkdCWmdSd2R0RjVUa3U5S01GNXFz?oc=5",
+      "source": "National Association of Counties",
+      "published": "Thu, 12 Feb 2026 15:18:38 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "The Water Radar: 2026 review, 2027 outlook - Smart Water Magazine",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUkRQRl81eHlrdFJiTV9lLVBad2VwQWhfLXBKS1NqMXZrZWFOcE10WEgxRThyR05PX3JjdFB6YVdUTXVnQjRTb2kwbnZ4b3F0eUZrRWMzUmVnaDA1a1dKSldTN19SWWJ3LXpxXzJOVkc?oc=5",
+      "source": "Smart Water Magazine",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EPA water infrastructure SRF funding engineering workforce 2025",
+      "title": "EPA Redirects $4.1B to States for Lead Pipe Removal - Engineering News-Record",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGNfR1h5T1ZZRWdZWnp3XzAtazFFUXdMYVJiQnExd1gtVDNEUVdZTFF4Zno2LW8wNVlxdXRmXzZiQ1hBYlk5VFozYVp3bDNrckFaM3FCUWpHVVhhcV95enNsVnN6VXQxRzZsV04xRzV2OXJ5Q25zZUs2ekUzbnE0eHphM1U3bDhWdHUzbA?oc=5",
+      "source": "Engineering News-Record",
+      "published": "Tue, 25 Nov 2025 08:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins USAspending.gov FY2021-FY2026 EPA Clean Water SRF (66.458), Drinking Water SRF (66.468), and Reclamation WaterSMART (15.507) federal grant obligations, BLS QCEW private NAICS 2213 and 237110 establishments and employment, FHWA NHCCI/CPI-U deflators, and May 2023 to May 2025 BLS OEWS counts and real wages across SOC 17-2081, 17-2051, and 51-8031.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "2c9622e6f4399641a6466b376ee4ac3ea10316af477445a5118b52b7cfe04eed"
+}

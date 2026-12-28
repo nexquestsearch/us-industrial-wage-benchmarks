@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-metro-construction-activity-vs-pm-superintendent-supply",
+  "verified_utc": "2026-12-24T00:04:33Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-estimator-scarcity-top-metros.png": "815d47193e8c2a23d8100b23d385f8810ddaf043a1c63419c1736abb193f1c58",
+    "chart-metro-nonres-per-cm.png": "3213a505e07432a39b8ebb50a81f814126bf4941b95e589dbb455766de7a4429",
+    "chart-metro-super-span-vs-pay.png": "693e88bf3e3ac14ad9a9a937894ead5f3d1c5528c65be82de3192e5d85cfeac3",
+    "data.csv": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+    "index.html": "910da54bdd07dec7afe6d90f24e88bafcb238bf79575c5d0bfbd11dd29fa7f74",
+    "macro_construction_deflators.csv": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+    "novelty_receipt.json": "5d8cd10b96b80fd4f01602d41af1eb4ce3e6348c92da9fcb4f021d2b35882968",
+    "reproducible_queries.json": "3f692a149b33482f036213c51127a47781a36728c8a8b7d37bf1ace3031a9959",
+    "research_manifest.json": "d9d592cac67b422487db14a054ddffe840361050e21cd6f0a679ef60d3e5df6a",
+    "study.md": "734a2c7f51a692c14b123ca90dc999a575a7abe648d13fd88ae495bc05f886a8",
+    "us-metro-construction-activity-vs-pm-superintendent-supply_verification_brief.pdf": "c26dff8cf7c81945ef77c1676902e6acdfa530c202735d98226ef4df7e36ecc6"
+  },
+  "bundle_sha256": "e3c7310cb8390e5ad22d4bc293d3895f9c8fd2c8c6cfff759476eac03a96a22d",
+  "passed": true,
+  "receipt_sha256": "8c4be734021b6cd7aeeb2e10c5b7198b16635f8cda11870b7f6eb781ec8ba4d4"
+}

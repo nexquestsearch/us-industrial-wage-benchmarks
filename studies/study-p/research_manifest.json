@@ -1,0 +1,1047 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-p-us-renewable-solar-wind-workforce-vs-clean-generation",
+  "slug": "us-renewable-solar-wind-workforce-vs-clean-generation",
+  "route_path": "/resources/us-renewable-solar-wind-workforce-vs-clean-generation/",
+  "title": "U.S. Utility-Scale Solar & Wind Generation vs. Renewable Workforce",
+  "meta_title": "Solar & Wind Growth vs. Workforce | NexQuest",
+  "meta_description": "EIA-923 state solar and wind generation joined with BLS QCEW NAICS 221114 and 221115 plus May 2023-2025 OEWS pay across 5 clean-energy roles.",
+  "dek": "U.S. utility-scale solar generation (EIA-923, US51) surged +81.42% from the 2023 baseline to 2025 while wind rose +9.60%, pushing combined wind and solar to 17.22% of total U.S. electricity. Over May 2023 baseline to May 2025, Solar PV Installers (47-2231) jumped +27.91% nationally while Wind Turbine Technicians (49-9081) moved +1.84%.",
+  "sector": "Energy",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "EIA-923 (2023 baseline-2025) + BLS QCEW 221114/221115 + OEWS/CPI-U (May 2023 baseline-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "eia-923-renewables",
+      "name": "EIA-923 Wind, Solar & Hydro Generation (2023 baseline & 2025)",
+      "url": "https://www.eia.gov/electricity/data/eia923/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual operational data"
+    },
+    {
+      "id": "bls-qcew-renewables",
+      "name": "BLS QCEW Private NAICS 221114 & 221115 (2023 baseline & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 baseline & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.eia.gov/electricity/data/eia923/",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 39,
+  "exclusion_ledger": [
+    {
+      "reason": "below_ee_floor",
+      "label": "Small-Workforce Jurisdictions (<1,000 BLS EEs)",
+      "dropped_count": 12,
+      "scope": "headline_cohort",
+      "notes": "12 jurisdictions (AK, AR, DC, DE, LA, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS Electrical Engineers (17-2071) and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+  "additional_csv_files": [
+    {
+      "path": "macro_renewables_reconciliation.csv",
+      "sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "label": "Download EIA-923 Fuel Mix, QCEW 221114/221115 & 5-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-wind-solar-top10-states.png",
+      "path": "chart-wind-solar-top10-states.png",
+      "sha256": "599defbac0158a8e358131f54f3459b93dd9dc3f3450b7b7b901ecdd49dad43f",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by 2025 EIA-923 wind and solar net generation, led by Texas (196,194,090 MWh), California (69,982,695 MWh), and Iowa (44,858,649 MWh).",
+      "caption": "Figure 1. Top 10 of 39 eligible states (>=1,000 May 2025 BLS Electrical Engineers, EMP_PRSE <=30) by 2025 combined Wind + Utility-Scale Solar net generation (MWh), led by Texas (25.75% of US51 total).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "wnd_sun_mwh_2025",
+        "secondary_value_column": "wnd_sun_share_pct_2025",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 196194090,
+            "secondary_value": 32.65
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 69982695,
+            "secondary_value": 34.12
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 44858649,
+            "secondary_value": 60.21
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 37985464,
+            "secondary_value": 42.26
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 31789156,
+            "secondary_value": 16.57
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 29651149,
+            "secondary_value": 47.84
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 24915797,
+            "secondary_value": 9.29
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 22628883,
+            "secondary_value": 39.95
+          },
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 20653959,
+            "secondary_value": 52.37
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 18654324,
+            "secondary_value": 16.02
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-clean-gen-fuel-growth.png",
+      "path": "chart-clean-gen-fuel-growth.png",
+      "sha256": "f7a8a55847775777bad584b7c8536514d25dd6470d8dc0d7e49c6d68b60f4386",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing 2023 baseline and 2025 EIA-923 U.S. net electricity generation across Utility-Scale Solar, Wind, and Conventional Hydro in MWh.",
+      "caption": "Figure 2. U.S. (US51) EIA-923 net electricity generation by renewable fuel (2023 baseline vs. 2025, MWh): Utility-scale Solar surged +81.42%, Wind rose +9.60%, while Hydro eased.",
+      "chart_data_spec": {
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "mwh_2023",
+        "secondary_value_column": "mwh_2025",
+        "series": [
+          {
+            "label": "Utility-Scale Solar (SUN, MWh)",
+            "row_key": "Utility-Scale Solar (SUN, MWh)",
+            "value": 165530346,
+            "secondary_value": 300302855
+          },
+          {
+            "label": "Wind (WND, MWh)",
+            "row_key": "Wind (WND, MWh)",
+            "value": 421141336,
+            "secondary_value": 461576631
+          },
+          {
+            "label": "Conventional Hydro (HYC, MWh)",
+            "row_key": "Conventional Hydro (HYC, MWh)",
+            "value": 245002338,
+            "secondary_value": 241292252
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-renewables-pay-spread.png",
+      "path": "chart-renewables-pay-spread.png",
+      "sha256": "47290a70cd16b26ace88586834f5121e0d28a87f994e55550714bb565af34d27",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Electrical Engineers ($120,630 / $184,300), Construction Managers ($114,990 / $189,440), Mechanical Engineers ($104,110 / $164,340), Wind Turbine Techs ($64,120 / $92,460), and Solar PV Installers ($53,140 / $79,970).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 5 solar, wind, construction, and engineering occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Electrical Engineers",
+            "row_key": "Electrical Engineers",
+            "value": 120630.0,
+            "secondary_value": 184300.0
+          },
+          {
+            "label": "Construction Managers",
+            "row_key": "Construction Managers",
+            "value": 114990.0,
+            "secondary_value": 189440.0
+          },
+          {
+            "label": "Mechanical Engineers",
+            "row_key": "Mechanical Engineers",
+            "value": 104110.0,
+            "secondary_value": 164340.0
+          },
+          {
+            "label": "Wind Turbine Techs",
+            "row_key": "Wind Turbine Techs",
+            "value": 64120.0,
+            "secondary_value": 92460.0
+          },
+          {
+            "label": "Solar PV Installers",
+            "row_key": "Solar PV Installers",
+            "value": 53140.0,
+            "secondary_value": 79970.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "solar_gen_chg_pct",
+      "label": "Utility-Scale Solar MWh Growth (2023 baseline to 2025)",
+      "value": 81.4186,
+      "formatted": "+81.42%",
+      "format_spec": "signed_pct_2",
+      "numerator": 134772509,
+      "denominator": 165530346,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA-923 solar MWh generation 2023-2025",
+      "formula": "(SUN_2025 - SUN_2023) / SUN_2023",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": [
+        "chart-clean-gen-fuel-growth.png"
+      ]
+    },
+    {
+      "id": "wind_gen_chg_pct",
+      "label": "Wind MWh Growth (2023 baseline to 2025)",
+      "value": 9.6014,
+      "formatted": "+9.60%",
+      "format_spec": "signed_pct_2",
+      "numerator": 40435295,
+      "denominator": 421141336,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA-923 wind MWh generation 2023-2025",
+      "formula": "(WND_2025 - WND_2023) / WND_2023",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": [
+        "chart-clean-gen-fuel-growth.png"
+      ]
+    },
+    {
+      "id": "wnd_sun_share_us51_pct",
+      "label": "Wind + Solar Share of Total US51 Generation (2025)",
+      "value": 17.2175,
+      "formatted": "17.22%",
+      "format_spec": "pct_2",
+      "numerator": 761879486,
+      "denominator": 4425028524,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Combined renewable share of total US51 generation MWh",
+      "formula": "sum(wnd_sun_mwh_2025) / sum(eia_total_mwh_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": []
+    },
+    {
+      "id": "tx_wnd_sun_share_pct",
+      "label": "Texas Share of US51 Wind + Solar MWh (2025)",
+      "value": 25.7513,
+      "formatted": "25.75%",
+      "format_spec": "pct_2",
+      "numerator": 196194090,
+      "denominator": 761879486,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas share of US51 wind solar MWh",
+      "formula": "TX / sum(wnd_sun_mwh_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": [
+        "chart-wind-solar-top10-states.png"
+      ]
+    },
+    {
+      "id": "soc_47_2231_emp_chg_pct",
+      "label": "Solar PV Installers Emp (May 2023 baseline to 2025)",
+      "value": 27.907,
+      "formatted": "+27.91%",
+      "format_spec": "signed_pct_2",
+      "numerator": 6840,
+      "denominator": 24510,
+      "sample_n": 31350,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Solar installers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 47-2231",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_47_2231_real_wage_chg_pct",
+      "label": "Solar PV Installers Real Wage (May 2023 baseline to 2025)",
+      "value": 3.0203,
+      "formatted": "+3.02%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1473.93,
+      "denominator": 48800,
+      "sample_n": 31350,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Solar installers median wage real CPI-U change",
+      "formula": "deflate_real(SOC 47-2231 via CPI-U)",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_49_9081_emp_chg_pct",
+      "label": "Wind Turbine Techs Emp (May 2023 baseline to 2025)",
+      "value": 1.8367,
+      "formatted": "+1.84%",
+      "format_spec": "signed_pct_2",
+      "numerator": 180,
+      "denominator": 9800,
+      "sample_n": 9980,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Wind technicians OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 49-9081",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_49_9081_real_wage_chg_pct",
+      "label": "Wind Turbine Techs Real Wage (May 2023 baseline to 2025)",
+      "value": -1.7942,
+      "formatted": "-1.79%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1108.27,
+      "denominator": 61770,
+      "sample_n": 9980,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Wind technicians median wage real CPI-U change",
+      "formula": "deflate_real(SOC 49-9081 via CPI-U)",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_11_9021_emp_chg_pct",
+      "label": "Construction Managers Emp (May 2023 baseline to 2025)",
+      "value": 15.5442,
+      "formatted": "+15.54%",
+      "format_spec": "signed_pct_2",
+      "numerator": 51170,
+      "denominator": 329190,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Construction Managers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 11-9021",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "label": "Electrical Engineers Emp (May 2023 baseline to 2025)",
+      "value": 7.1833,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13320,
+      "denominator": 185430,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Electrical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2071",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "label": "Mechanical Engineers Emp (May 2023 baseline to 2025)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Mechanical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2141",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_221114_emp_2025",
+      "label": "QCEW 221114 Solar Disclosed Emp (2025)",
+      "value": 16640,
+      "formatted": "16,640",
+      "format_spec": "int",
+      "numerator": 16640,
+      "denominator": 1,
+      "sample_n": 42,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private solar generation disclosed employment",
+      "formula": "sum(qcew_221114_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_221115_emp_2025",
+      "label": "QCEW 221115 Wind Disclosed Emp (2025)",
+      "value": 13296,
+      "formatted": "13,296",
+      "format_spec": "int",
+      "numerator": 13296,
+      "denominator": 1,
+      "sample_n": 36,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private wind generation disclosed employment",
+      "formula": "sum(qcew_221115_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 baseline to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_renewables_reconciliation.csv",
+      "csv_sha256": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 EEs, EMP_PRSE <=30)",
+      "value": 39,
+      "formatted": "39",
+      "format_spec": "int",
+      "numerator": 39,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Electrical Engineers (17-2071)",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "renewable energy workforce",
+    "EIA-923 solar wind generation",
+    "solar PV installers 47-2231",
+    "wind turbine technicians 49-9081",
+    "BLS QCEW NAICS 221114 221115",
+    "construction managers 11-9021"
+  ],
+  "measurement_technique": "Public-record cross-join of EIA-923 state wind, utility-scale solar, and hydro net generation, BLS QCEW private NAICS 221114 and 221115 establishments and employment, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated wages across 5 SOCs.",
+  "variable_measured": [
+    "EIA-923 Wind, Utility-Scale Solar & Hydro Net Generation (MWh)",
+    "BLS QCEW Private NAICS 221114 & 221115 Establishments and Employment",
+    "May 2023 baseline to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "solar_gen_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "eia_sun_mwh_2025"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "eia_sun_mwh_2023"
+      }
+    },
+    {
+      "id": "wind_gen_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "eia_wnd_mwh_2025"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "eia_wnd_mwh_2023"
+      }
+    },
+    {
+      "id": "wnd_sun_share_us51_pct",
+      "op": "pct_share",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "wnd_sun_mwh_2025"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "eia_total_mwh_2025"
+      }
+    },
+    {
+      "id": "tx_wnd_sun_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "wnd_sun_mwh_2025",
+      "where": {
+        "state_code": "TX"
+      }
+    },
+    {
+      "id": "qcew_221114_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_221114_emp_2025"
+    },
+    {
+      "id": "qcew_221115_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_221115_emp_2025"
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "soc_47_2231_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_47_2231"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_47_2231"
+        }
+      }
+    },
+    {
+      "id": "soc_47_2231_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_47_2231"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_47_2231"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_49_9081_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_49_9081"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_49_9081"
+        }
+      }
+    },
+    {
+      "id": "soc_49_9081_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_49_9081"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_49_9081"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_11_9021_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_11_9021"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_11_9021"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_renewables_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "wnd_sun_mwh_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "wnd_sun_mwh_2025"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_221114_estabs_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_221114_estabs_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 221114 & 221115 Suppression",
+      "note": "Private NAICS 221114 (Solar) suppresses employment ('N') in 9 states; NAICS 221115 (Wind) suppresses 15 states. All suppressed cells stay blank in data.csv rather than zero."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures all-industry occupation employment and straight-time gross annual wages (excluding overtime, bonuses, equity, per diem, relocation, and benefits). Solar PV Installers (47-2231) and Wind Turbine Techs (49-9081) are national-only for headlines due to unpublication and EMP_PRSE above 30 relative standard error: 47-2231 has 19 unpublished, 8 suppressed, and 10 high-RSE states (MA (35.5%), MD (39.9%), ME (39.7%), MI (40.3%), NC (30.5%), NY (35.2%), OH (30.1%), SD (49.9%), VT (39.9%), WI (32.3%)); 49-9081 has 26 unpublished and 4 high-RSE states (AZ (46.8%), KS (38.5%), MS (45.2%), ND (34.5%))."
+    },
+    {
+      "dimension": "rolling_panels",
+      "entity": "BLS Rolling Semi-Annual Panels",
+      "note": "May 2023 baseline and May 2025 BLS state releases share 2 of 6 rolling semi-annual panels; shifts exceeding one-third or exact carryovers are flagged in rolling_panel_flag."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:50:36Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "ccc2b4485396c9153540f0ae63cbfcf7777b0754abf38356d01a32a6783aa005",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-renewable-solar-wind-workforce-vs-clean-generation_verification_brief.pdf",
+    "path": "us-renewable-solar-wind-workforce-vs-clean-generation_verification_brief.pdf",
+    "sha256": "fb0f368d278f38c86c9f9f78dbfedbf1f73b45d94044d6309a063e7f74995f02",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied exclusively to May 2023 baseline to May 2025 BLS OEWS straight-time gross median wages across 5 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 baseline to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 baseline and May 2025 state estimates share two overlapping panels; two-year shifts exceeding one-third or exact carryovers are flagged. SOC 47-2231 (Solar PV Installers) and SOC 49-9081 (Wind Turbine Techs) are reported nationally only for headlines due to high state unpublication and EMP_PRSE above 30 relative standard error."
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.74,
+      "detail": "DC tot_emp: 530->330 (-37.74%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.41,
+      "detail": "FL tot_emp: 6710->9220 (+37.41%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.91,
+      "detail": "GA tot_emp: 4050->5950 (+46.91%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2071",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MO tot_emp=2410 unchanged 2023->2025"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.6,
+      "detail": "MT tot_emp: 570->790 (+38.60%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.79,
+      "detail": "NC tot_emp: 5260->7090 (+34.79%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.84,
+      "detail": "NM tot_emp: 1720->2560 (+48.84%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.87,
+      "detail": "SC tot_emp: 2460->3490 (+41.87%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.43,
+      "detail": "SD tot_emp: 350->530 (+51.43%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.93,
+      "detail": "TN tot_emp: 1980->2830 (+42.93%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.54,
+      "detail": "TX tot_emp: 14540->20870 (+43.54%)"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.18,
+      "detail": "CT tot_emp: 2260->3620 (+60.18%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 56.79,
+      "detail": "GA tot_emp: 6850->10740 (+56.79%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 54.27,
+      "detail": "IA tot_emp: 1990->3070 (+54.27%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.18,
+      "detail": "ID tot_emp: 1650->2280 (+38.18%)"
+    },
+    {
+      "state": "IN",
+      "state_name": "Indiana",
+      "soc_code": "11-9021",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "IN tot_emp=5450 unchanged 2023->2025"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 133.59,
+      "detail": "KY tot_emp: 1280->2990 (+133.59%)"
+    },
+    {
+      "state": "MI",
+      "state_name": "Michigan",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.74,
+      "detail": "MI tot_emp: 6340->9620 (+51.74%)"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 52.63,
+      "detail": "ND tot_emp: 950->1450 (+52.63%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 95.28,
+      "detail": "NM tot_emp: 1270->2480 (+95.28%)"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.99,
+      "detail": "NY tot_emp: 7240->10280 (+41.99%)"
+    },
+    {
+      "state": "PA",
+      "state_name": "Pennsylvania",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 92.68,
+      "detail": "PA tot_emp: 3550->6840 (+92.68%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "11-9021",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 55.07,
+      "detail": "SD tot_emp: 690->1070 (+55.07%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

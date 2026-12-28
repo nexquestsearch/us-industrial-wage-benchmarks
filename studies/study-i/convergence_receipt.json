@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-water-infrastructure-funding-vs-environmental-civil-engineers",
+  "verified_utc": "2026-12-24T00:37:46Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-water-grants-fy21-26.png": "7c8560e9927d7446c5e3cea8da6b163b423b0e123c7170879877b0a2893df507",
+    "chart-water-pay-spread.png": "7c36e897b2906bf917ca221c4c73f055c856bd91d4158c413191c9dfb2498b49",
+    "chart-water-top10-states.png": "02540ebad9638652c2efc39e0ade44fed5c93243fd7d224bd4a98a1fd02f0879",
+    "data.csv": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+    "index.html": "19f30376bbb1df036d9ddd33473c0009dbfd46621e7cc4d76cb1db776f4dbc60",
+    "macro_water_reconciliation.csv": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+    "novelty_receipt.json": "3d8c0a5a04720c3a1febce412ea0958d6f4432178dd0341714935b53362ee8b9",
+    "reproducible_queries.json": "4b8af219e7d95942f5bd7e5ee570734abde94da1f4d38d557ea24bbdaa0e9cd0",
+    "research_manifest.json": "f1d7b8858b5e074b79087ccfa701ea0b81e372cddc463e20d9846d4891219ad0",
+    "study.md": "39b47d9c990c0d92861eed49cd3945e5744b2487b4c7f868fe3a919b8ee8385e",
+    "us-water-infrastructure-funding-vs-environmental-civil-engineers_verification_brief.pdf": "361eda9910bd27daa4eaa55ef05e1f1d954b06a340fa46258a4e34f6f89c4b20"
+  },
+  "bundle_sha256": "7115209c6b8d1002caa47d6c1b0562b237f374473546fcbd929233526ecc0399",
+  "passed": true,
+  "receipt_sha256": "9ba0006925b97b2df7d417ed89affab4db94d50e0443857f4226d20a8671b79b"
+}

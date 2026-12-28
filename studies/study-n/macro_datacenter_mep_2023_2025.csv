@@ -1,0 +1,14 @@
+metric_id,record_type,label,series_or_soc,emp_2023,emp_2025,emp_chg_pct,val_2023,val_2024,val_2025,val_2026,val_2023_usd,val_2025_usd,value_usd,nominal_chg_pct,real_chg_pct,p75_2025,p90_2025,note
+SOC_17_2071,bls_national_oews,Electrical Engineers,17-2071,185430,198750,7.18,106950,,120630,,106950,120630,,12.79,6.71,152950,184300,May 2023-May 2025 BLS OEWS straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_17_2141,bls_national_oews,Mechanical Engineers,17-2141,281290,296810,5.52,99510,,104110,,99510,104110,,4.62,-1.02,132590,164340,May 2023-May 2025 BLS OEWS straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_49_9021,bls_national_oews,HVAC and Refrigeration Mechanics and Installers,49-9021,397450,409670,3.07,57300,,61010,,57300,61010,,6.47,0.73,77060,95210,May 2023-May 2025 BLS OEWS straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_47_2111,bls_national_oews,Electricians,47-2111,712580,757220,6.26,61590,,63190,,61590,63190,,2.6,-2.94,83940,108510,May 2023-May 2025 BLS OEWS straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_47_2152,bls_national_oews,"Plumbers, Pipefitters, and Steamfitters",47-2152,436160,465840,6.8,61550,,63800,,61550,63800,,3.66,-1.94,85110,108420,May 2023-May 2025 BLS OEWS straight-time gross annual wages; real change deflated via CUUR0000SA0
+CPI_U_MAY,bls_cpi_u,BLS CPI-U All Urban Consumers (May 2023-May 2025 baseline),CUUR0000SA0,,,,304.127,,321.465,336.04,,,,5.7,0.0,,,May 2023 (304.127) to May 2025 (321.465) NSA; Nov 2026 = 336.04; 2025 M10 absent in BLS feed
+C30_OFFICE,census_c30_saar,Census C30 Office incl. Data Centers (SAAR),C30_office,,,,103129.0,108388.6,121437.7,140470.1,,,121437700000.0,17.75,,,,"Annual avg of monthly SAAR $M; latest Oct-26p = $170,901.0M"
+C30_OFFICE_2023_USD,macro_usd,Census C30 Office incl. Data Centers (2023 Baseline Avg USD),C30_office_2023,,,,103129.0,,,,,,103129000000.0,,,,,Exact USD equivalent of 2023 baseline avg SAAR
+C30_OFFICE_2026_USD,macro_usd,Census C30 Office incl. Data Centers (2026 Jan-Oct Avg USD),C30_office_2026,,,,,,,140470.1,,,140470100000.0,,,,,Exact USD equivalent of 2026 Jan-Oct avg SAAR
+C30_OFFICE_LATEST_USD,macro_usd,Census C30 Office incl. Data Centers (Oct-26p SAAR USD),C30_office_latest,,,,,,,170901.0,,,170901000000.0,,,,,Exact USD equivalent of Oct-26p SAAR
+QCEW_23821_US51,bls_qcew_macro,"Electrical Contractors (NAICS 23821, 51 juris.)",23821,1055987,1123057,6.35,,,100285,,,,,,,,,0 suppressed across 51 U.S. jurisdictions
+QCEW_23822_US51,bls_qcew_macro,"Plumbing & HVAC Contractors (NAICS 23822, 51 juris.)",23822,1252061,1315569,5.07,,,123866,,,,,,,,,0 suppressed across 51 U.S. jurisdictions
+QCEW_518210_US51,bls_qcew_macro,Computing Infrastructure & Data Processing (NAICS 518210),518210,486212,482901,,52770,,55396,,,,,4.98,,,,"2025 suppressed 'N': AK, ND, SD, WY; val columns show establishment counts"

@@ -1,0 +1,14 @@
+record_type,key,label,soc_or_series,year,value_primary,value_secondary,count_2023,count_2025,median_2023,median_2025,p75_2025,p90_2025,emp_prse_2025,mean_prse_2025,emp_chg_pct,nominal_chg_pct,real_chg_pct,note
+eia_national,EIA_923_GEN_US,EIA-923 U.S. Net Electricity Generation (MWh),EIA_923_ALL,2025,4425028526.0,4183270479.0,,51,,,,,,,,5.78,,"2024=4,308,634,297 MWh; all sectors, all fuels, 51/51 U.S. jurisdictions"
+eia_national,EIA_REFINERY_8D0_2026,EIA 2026 Operable Atmospheric Crude Distillation Capacity (B/CD),PNP_CAP1_8D0,2026,18160493,130,,30,,,,,,,,,,130 operable U.S. refineries across 30 states (exact 51-state sum)
+eia_national,EIA_SEDS_2024,EIA SEDS 2024 Total Energy Production & Industrial Consumption (BBtu),TEPRB/TEICB,2024,103447522,31356630,,51,,,,,,,,,,value_primary=TEPRB production; value_secondary=TEICB industrial consumption (Billion Btu)
+bls_national_soc,SOC_17_2171,Petroleum Engineers,17-2171,2025,,,20390,18060,135690,144910,197920,253200,5.7,2.3,-11.43,6.79,1.03,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2041,Chemical Engineers,17-2041,2025,,,21140,21070,112100,125040,157190,182880,3.6,2.2,-0.33,11.54,5.53,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2071,Electrical Engineers,17-2071,2025,,,185430,198750,106950,120630,152950,184300,1.7,0.8,7.18,12.79,6.71,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2141,Mechanical Engineers,17-2141,2025,,,281290,296810,99510,104110,132590,164340,1.3,0.4,5.52,4.62,-1.02,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2112,Industrial Engineers,17-2112,2025,,,332870,365740,99380,102440,129250,159860,0.7,0.3,9.87,3.08,-2.48,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 to May 2025),CUUR0000SA0,2025,,,,,304.127,321.465,,,,,,5.7,0.0,Exact May 2023 (304.127) and May 2025 (321.465) NSA CPI-U observations
+qcew_sector,QCEW_211_2025,NAICS 211 (Oil & Gas Extraction),NAICS_211,2025,6113,6402,115429,116052,,,,,,,,-4.51,,"suppressed N (2025)=AR,IA,IN,MA,MD,MO,NC,NE,NJ,SC,SD,WA; absent=CT,DC,DE,HI,ME,NH,OR,RI,VT,WI"
+qcew_sector,QCEW_324_2025,NAICS 324 (Petroleum & Coal Products Mfg),NAICS_324,2025,2688,2527,105822,107760,,,,,,,,6.37,,"suppressed N (2025)=HI,ND,NM,SD; absent=DC"
+qcew_sector,QCEW_325_2025,NAICS 325 (Chemical Mfg),NAICS_325,2025,25804,24471,894849,892429,,,,,,,-0.27,5.45,,suppressed N (2025)=none; absent=none
+qcew_sector,QCEW_2211_2025,NAICS 2211 (Electric Power Gen/T&D),NAICS_2211,2025,14746,13687,402778,421553,,,,,,,4.66,7.74,,suppressed N (2025)=none; absent=none

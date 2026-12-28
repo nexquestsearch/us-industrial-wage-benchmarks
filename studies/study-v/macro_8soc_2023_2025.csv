@@ -1,0 +1,10 @@
+metric_id,record_type,label,series_or_soc,emp_2023,emp_2025,emp_chg_pct,val_2023,val_2025,val_2023_usd,val_2025_usd,p75_2025_usd,p90_2025_usd,nominal_chg_pct,real_chg_pct,note
+NAT_11_9041,bls_national_oews,Arch & Eng Mgrs,11-9041,207800,220260,6.0,165370,171270,165370,171270,212500,262760,3.57,-2.02,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_11_9021,bls_national_oews,Construction Mgrs,11-9021,329190,380360,15.54,104900,114990,104900,114990,151640,189440,9.62,3.71,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_11_3051,bls_national_oews,Ind. Production Mgrs,11-3051,222890,246250,10.48,116970,126060,116970,126060,161880,205520,7.77,1.96,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_17_2051,bls_national_oews,Civil Engineers,17-2051,327950,367840,12.16,95890,100840,95890,100840,129680,163220,5.16,-0.51,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_17_2071,bls_national_oews,Electrical Engineers,17-2071,185430,198750,7.18,106950,120630,106950,120630,152950,184300,12.79,6.71,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_17_2141,bls_national_oews,Mechanical Engineers,17-2141,281290,296810,5.52,99510,104110,99510,104110,132590,164340,4.62,-1.02,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_17_2112,bls_national_oews,Industrial Engineers,17-2112,332870,365740,9.87,99380,102440,99380,102440,129250,159860,3.08,-2.48,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_17_2041,bls_national_oews,Chemical Engineers,17-2041,21140,21070,-0.33,112100,125040,112100,125040,157190,182880,11.54,5.53,May 2023-May 2025 BLS OEWS national all-industry base pay
+NAT_CPI_U,bls_cpi_u,BLS CPI-U (CUUR0000SA0),CUUR0000SA0,,,,304.127,321.465,,,,,5.7,0.0,2025 M10 missing ('-') in raw BLS feed

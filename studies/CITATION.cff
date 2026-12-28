@@ -1,0 +1,63 @@
+cff-version: "2.1.0"
+message: "If you use these datasets, charts, or methodology files, please cite them using the metadata below."
+type: dataset
+title: "NexQuest Open Workforce & Infrastructure Datasets"
+authors:
+  - name: "NexQuest Search"
+    website: "https://nexquestsearch.com/"
+    email: "research@nexquestsearch.com"
+abstract: "Open CC BY 4.0 cross-record public-data studies published by NexQuest Search covering federal infrastructure capital obligations vs. licensed engineers, U.S. grid interconnection queues vs. electrical workforce capacity, U.S. manufacturing CapEx vs. controls/automation engineering, U.S. metro construction activity vs. PM/superintendent/estimator supply, energy and refining process engineering bottlenecks, and biotech, pharma, food, and medical-device cGMP plant quality engineering scarcity."
+keywords:
+  - "infrastructure workforce"
+  - "licensed professional engineers"
+  - "USAspending"
+  - "NCEES"
+  - "LBNL Queued Up"
+  - "grid interconnection queue"
+  - "manufacturing construction spending"
+  - "controls engineering"
+  - "construction workforce"
+  - "energy process engineering"
+  - "refining capacity"
+  - "biotech cGMP manufacturing"
+  - "BLS OEWS"
+  - "BLS QCEW"
+  - "electrical engineers"
+  - "civil engineers"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+repository-code: "https://github.com/nexquestsearch/data"
+url: "https://nexquestsearch.com/resources/"
+date-released: "2026-12-23"
+version: "1.3"
+references:
+  - type: dataset
+    title: "Federal Infrastructure Dollars vs. Licensed Engineers by State (v1.1)"
+    url: "https://nexquestsearch.com/resources/federal-infrastructure-dollars-vs-licensed-engineers/"
+    date-released: 2026-12-16
+    license: CC-BY-4.0
+  - type: dataset
+    title: "U.S. Grid Interconnection Queue vs. Electrical Workforce by State (v1.0)"
+    url: "https://nexquestsearch.com/resources/us-grid-queue-megawatts-vs-electrical-workforce/"
+    date-released: 2026-12-17
+    license: CC-BY-4.0
+  - type: dataset
+    title: "U.S. Manufacturing CapEx vs. Controls, Automation, and Engineering Workforce (v1.0)"
+    url: "https://nexquestsearch.com/resources/manufacturing-capex-vs-controls-automation-workforce/"
+    date-released: 2026-12-23
+    license: CC-BY-4.0
+  - type: dataset
+    title: "U.S. Metro Construction Activity vs. PM, Superintendent & Estimator Supply (v1.0)"
+    url: "https://nexquestsearch.com/resources/us-metro-construction-activity-vs-pm-superintendent-supply/"
+    date-released: 2026-12-23
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Energy & Industrial Process Engineering Workforce Bottlenecks (v1.0)"
+    url: "https://nexquestsearch.com/resources/energy-industrial-process-engineering-workforce-bottlenecks/"
+    date-released: 2026-12-23
+    license: CC-BY-4.0
+  - type: dataset
+    title: "Biotech, Pharma & Food cGMP Plant Quality Engineering Scarcity (v1.0)"
+    url: "https://nexquestsearch.com/resources/biotech-food-cgmp-plant-quality-engineering-scarcity/"
+    date-released: 2026-12-23
+    license: CC-BY-4.0

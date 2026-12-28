@@ -1,0 +1,150 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-grid-queue-megawatts-vs-electrical-workforce",
+  "pinned_utc": "2026-12-18T00:09:32Z",
+  "public_record_only": true,
+  "cpi_u_deflator": {
+    "series_id": "CUUR0000SA0",
+    "series_name": "BLS CPI-U All Urban Consumers, U.S. City Average, All Items (NSA)",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "workbook_reconciliation": {
+    "total_nonempty_rows": 38201,
+    "active_rows": 8513,
+    "suspended_rows": 668,
+    "suspended_us51_rows": 667,
+    "suspended_us51_mw": 135550.1,
+    "suspended_null_rows": 1,
+    "suspended_null_mw": 750.0,
+    "resolved_rows": 29010,
+    "unknown_rows": 10,
+    "ny_state_active_by_region": {
+      "ISO-NE": 3,
+      "NYISO": 184
+    },
+    "nyiso_region_active_by_state": {
+      "NY": 184,
+      "PA": 6
+    },
+    "post_ia_2000_2022_sheet27": {
+      "operational": {
+        "count": 2149,
+        "count_pct": 51.4,
+        "gw": 309,
+        "capacity_pct": 43.0
+      },
+      "active": {
+        "count": 543,
+        "count_pct": 13.0,
+        "gw": 105,
+        "capacity_pct": 15.0
+      },
+      "suspended": {
+        "count": 36,
+        "count_pct": 0.9,
+        "gw": 6,
+        "capacity_pct": 1.0
+      },
+      "withdrawn": {
+        "count": 1453,
+        "count_pct": 34.8,
+        "gw": 296,
+        "capacity_pct": 41.0
+      }
+    }
+  },
+  "snapshots": [
+    {
+      "source_id": "lbnl-queued-up-2026",
+      "provider": "lbnl",
+      "url": "https://emp.lbl.gov/queues",
+      "retrieved_utc": "2026-12-16T00:07:52Z",
+      "calendar_type": "POINT_IN_TIME",
+      "seasonality": "NA",
+      "archive_path": "lbnl_queued_up_thru2025.xlsx",
+      "archive_sha256": "794582d3281c6a305e9615fcfec3fae9dc85be2165216d33760b677e976a08b6",
+      "row_count": 8513,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "LBNL Queued Up 2026 Edition (through Dec 31, 2025). POI-deduped via mw_1; MX isolated from US51."
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 153,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 152,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 3,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 3,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    }
+  ],
+  "verification_counts": {
+    "bls_may_2025_suppressed_star_ee_states": [
+      "GA",
+      "RI"
+    ],
+    "bls_may_2023_unpublished_ee_states": [
+      "VT"
+    ],
+    "bls_may_2025_top_coded_hash_count": 0,
+    "major_workforce_eligible_states": 38,
+    "excluded_or_non_covered_jurisdictions": 13,
+    "panel_jump_threshold_pct": 33.33,
+    "panel_anomaly_count": 24
+  }
+}

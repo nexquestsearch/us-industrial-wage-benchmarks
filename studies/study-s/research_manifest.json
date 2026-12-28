@@ -1,0 +1,957 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-s-exec-leadership-pay-compression",
+  "slug": "us-executive-search-technical-leadership-pay-compression",
+  "route_path": "/resources/us-executive-search-technical-leadership-pay-compression/",
+  "title": "U.S. Executive Search & Technical Leadership Base-Pay Compression",
+  "meta_title": "Technical Leadership Pay Compression | NexQuest",
+  "meta_description": "May 2023-2025 BLS OEWS comparison of leadership median base pay vs. senior engineering P90 pay and real wage drift across 51 U.S. jurisdictions.",
+  "dek": "In May 2025 BLS OEWS base-pay data, the national Architectural and Engineering Manager median ($171,270) sits at 0.929 of Electrical Engineer P90 base pay ($184,300). It sits at 0.937 of Chemical Engineer P90 base pay ($182,880). Across 49 low-RSE jurisdictions, 24 states record Electrical Engineer P90 base pay above the Engineering Manager median.",
+  "sector": "Executive Search & Engineering Leadership",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "May 2023-May 2025 BLS OEWS + CPI-U",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, 10 Leadership & Engineering SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions stay in data.csv. Georgia (suppressed 17-2071 P90) and Rhode Island (17-2071 EMP_PRSE 33.7 and suppressed P90) are flagged headline_eligible='false' for ratio ranking (49 eligible states). Suppressed CEO (11-1011) and Chemical Engineer (17-2041) state cells stay blank."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "6b71122c014eca158eb46b5360c500470b3ed2379ccba4df1dec3761a42c221b",
+  "additional_csv_files": [
+    {
+      "path": "macro_exec_compression_2023_2025.csv",
+      "sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "label": "Download National Leadership vs. IC Base-Pay CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-eng-mgr-vs-ee-p90-inverted.png",
+      "path": "chart-eng-mgr-vs-ee-p90-inverted.png",
+      "sha256": "d4638cdbf135650fbf6d7dbe0211a07c250626881000f78e7b55c49a48b7d073",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of the 10 U.S. states with the lowest ratio of Engineering Manager median base pay to Electrical Engineer P90 base pay, led by Texas at 0.815.",
+      "caption": "Figure 1. Top 10 most compressed eligible U.S. jurisdictions (49 low-RSE states; RI excluded due to 17-2071 EMP_PRSE 33.7) ranked by May 2025 Engineering Manager median base pay divided by Electrical Engineer P90 base pay. Ratios below 1.00 mark inversion.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "eng_mgr_med_to_ee_p90_ratio",
+        "secondary_value_column": "eng_mgr_med_usd",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 0.815,
+            "secondary_value": 171370
+          },
+          {
+            "label": "North Carolina",
+            "row_key": "North Carolina",
+            "value": 0.825,
+            "secondary_value": 167840
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 0.841,
+            "secondary_value": 157330
+          },
+          {
+            "label": "New Hampshire",
+            "row_key": "New Hampshire",
+            "value": 0.849,
+            "secondary_value": 172240
+          },
+          {
+            "label": "Maryland",
+            "row_key": "Maryland",
+            "value": 0.886,
+            "secondary_value": 172670
+          },
+          {
+            "label": "Vermont",
+            "row_key": "Vermont",
+            "value": 0.898,
+            "secondary_value": 157710
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 0.901,
+            "secondary_value": 162350
+          },
+          {
+            "label": "Maine",
+            "row_key": "Maine",
+            "value": 0.904,
+            "secondary_value": 145720
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 0.913,
+            "secondary_value": 162850
+          },
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 0.914,
+            "secondary_value": 142790
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-leadership-vs-ic-real-pay.png",
+      "path": "chart-leadership-vs-ic-real-pay.png",
+      "sha256": "771243f55e64e1555ad700d1805c30f333547ff6d7ff54148d54584e2d0e9f4e",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 real median base-pay changes across senior engineering roles and technical management occupations.",
+      "caption": "Figure 2. CPI-U deflated real median base-pay change across eight BLS OEWS leadership and senior individual-contributor engineering occupations over the May 2023-May 2025 baseline window.",
+      "chart_data_spec": {
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "real_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "17-2071",
+            "row_key": "17-2071",
+            "value": 6.71,
+            "secondary_value": 198750
+          },
+          {
+            "label": "17-2041",
+            "row_key": "17-2041",
+            "value": 5.53,
+            "secondary_value": 21070
+          },
+          {
+            "label": "11-9021",
+            "row_key": "11-9021",
+            "value": 3.71,
+            "secondary_value": 380360
+          },
+          {
+            "label": "11-3051",
+            "row_key": "11-3051",
+            "value": 1.96,
+            "secondary_value": 246250
+          },
+          {
+            "label": "11-1021",
+            "row_key": "11-1021",
+            "value": -1.2,
+            "secondary_value": 3503020
+          },
+          {
+            "label": "11-9041",
+            "row_key": "11-9041",
+            "value": -2.02,
+            "secondary_value": 220260
+          },
+          {
+            "label": "11-1011",
+            "row_key": "11-1011",
+            "value": -2.05,
+            "secondary_value": 204350
+          },
+          {
+            "label": "17-2112",
+            "row_key": "17-2112",
+            "value": -2.48,
+            "secondary_value": 365740
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-eng-mgr-med-vs-ic-p90-nat.png",
+      "path": "chart-eng-mgr-med-vs-ic-p90-nat.png",
+      "sha256": "5056eb7eed9d0293067f99e577a9560935f18cd34d7b1fa805566299aa9605c3",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing May 2025 Engineering Manager median base pay against P90 base pay for Electrical, Chemical, Mechanical, Civil, and Industrial Engineers.",
+      "caption": "Figure 3. May 2025 national BLS OEWS comparison of Architectural and Engineering Manager median base pay ($171,270) against 90th-percentile base pay across five core engineering IC disciplines.",
+      "chart_data_spec": {
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "p90_2025_usd",
+        "secondary_value_column": "val_2025",
+        "series": [
+          {
+            "label": "17-2071",
+            "row_key": "17-2071",
+            "value": 184300,
+            "secondary_value": 120630
+          },
+          {
+            "label": "17-2041",
+            "row_key": "17-2041",
+            "value": 182880,
+            "secondary_value": 125040
+          },
+          {
+            "label": "17-2141",
+            "row_key": "17-2141",
+            "value": 164340,
+            "secondary_value": 104110
+          },
+          {
+            "label": "17-2051",
+            "row_key": "17-2051",
+            "value": 163220,
+            "secondary_value": 100840
+          },
+          {
+            "label": "17-2112",
+            "row_key": "17-2112",
+            "value": 159860,
+            "secondary_value": 102440
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "nat_mgr_to_ee_p90",
+      "label": "National Eng Mgr Median / Elec Eng P90 Ratio",
+      "value": 0.929,
+      "formatted": "0.929",
+      "format_spec": "float3",
+      "numerator": 171270,
+      "denominator": 184300,
+      "sample_n": 220260,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 national $171,270 Eng Mgr med / $184,300 EE P90",
+      "formula": "ratio(SOC_11_9041.val_2025 / SOC_17_2071.p90_2025_usd)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-eng-mgr-med-vs-ic-p90-nat.png"
+      ]
+    },
+    {
+      "id": "nat_mgr_to_ch_p90",
+      "label": "National Eng Mgr Median / Chem Eng P90 Ratio",
+      "value": 0.937,
+      "formatted": "0.937",
+      "format_spec": "float3",
+      "numerator": 171270,
+      "denominator": 182880,
+      "sample_n": 220260,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 national $171,270 Eng Mgr med / $182,880 Chem P90",
+      "formula": "ratio(SOC_11_9041.val_2025 / SOC_17_2041.p90_2025_usd)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-eng-mgr-med-vs-ic-p90-nat.png"
+      ]
+    },
+    {
+      "id": "inverted_elig_count",
+      "label": "Eligible States Where EE P90 > Eng Mgr Median (of 49)",
+      "value": 24,
+      "formatted": "24",
+      "format_spec": "int",
+      "numerator": 24,
+      "denominator": 49,
+      "sample_n": 49,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "24 of 49 low-RSE jurisdictions (excl. RI EMP_PRSE 33.7)",
+      "formula": "count(ee_p90_exceeds_eng_mgr_med == 'true' & headline_eligible == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "6b71122c014eca158eb46b5360c500470b3ed2379ccba4df1dec3761a42c221b",
+      "chart_files": [
+        "chart-eng-mgr-vs-ee-p90-inverted.png"
+      ]
+    },
+    {
+      "id": "r1_compression_ratio",
+      "label": "Most Compressed State (Texas)",
+      "value": 0.815,
+      "formatted": "0.815",
+      "format_spec": "float3",
+      "numerator": 171370,
+      "denominator": 210160,
+      "sample_n": 19030,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas: $171,370 Eng Mgr med / $210,160 EE P90",
+      "formula": "rank_order(#1 ascending eligible by eng_mgr_med_to_ee_p90_ratio)",
+      "csv_file": "data.csv",
+      "csv_sha256": "6b71122c014eca158eb46b5360c500470b3ed2379ccba4df1dec3761a42c221b",
+      "chart_files": [
+        "chart-eng-mgr-vs-ee-p90-inverted.png"
+      ]
+    },
+    {
+      "id": "nat_ee_real_chg_pct",
+      "label": "Electrical Engineer Real Median Chg (2023-2025)",
+      "value": 6.7077,
+      "formatted": "+6.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7173.9,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2071 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2071 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_chem_real_chg_pct",
+      "label": "Chemical Engineer Real Median Chg (2023-2025)",
+      "value": 5.5273,
+      "formatted": "+5.53%",
+      "format_spec": "signed_pct_2",
+      "numerator": 6196.05,
+      "denominator": 112100,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2041 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2041 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_cm_real_chg_pct",
+      "label": "Construction Manager Real Median Chg (2023-2025)",
+      "value": 3.7065,
+      "formatted": "+3.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3888.09,
+      "denominator": 104900,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-9021 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-9021 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_pm_real_chg_pct",
+      "label": "Industrial Production Mgr Real Median Chg (2023-2025)",
+      "value": 1.9587,
+      "formatted": "+1.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2291.04,
+      "denominator": 116970,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3051 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-3051 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_eng_mgr_real_chg_pct",
+      "label": "Arch & Eng Manager Real Median Chg (2023-2025)",
+      "value": -2.0181,
+      "formatted": "-2.02%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3337.33,
+      "denominator": 165370,
+      "sample_n": 220260,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-9041 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-9041 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_ceo_real_chg_pct",
+      "label": "Chief Executive Real Median Chg (2023-2025)",
+      "value": -2.0473,
+      "formatted": "-2.05%",
+      "format_spec": "signed_pct_2",
+      "numerator": -4231.41,
+      "denominator": 206680,
+      "sample_n": 204350,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-1011 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-1011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_ops_mgr_real_chg_pct",
+      "label": "General & Ops Mgr Real Median Chg (2023-2025)",
+      "value": -1.1993,
+      "formatted": "-1.20%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1214.63,
+      "denominator": 101280,
+      "sample_n": 3503020,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-1021 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-1021 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "nat_ie_real_chg_pct",
+      "label": "Industrial Engineer Real Median Chg (2023-2025)",
+      "value": -2.4804,
+      "formatted": "-2.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2465.03,
+      "denominator": 99380,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2112 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2112 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": [
+        "chart-leadership-vs-ic-real-pay.png"
+      ]
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_exec_compression_2023_2025.csv",
+      "csv_sha256": "2aa105d2989a96c29789652fc9c349ed82ba9270c7a77c439cec7f02b0270b98",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "engineering manager pay compression",
+    "SOC 11-9041",
+    "SOC 17-2071 P90",
+    "SOC 11-1011 executive base pay",
+    "BLS OEWS pay inversion",
+    "technical leadership compensation"
+  ],
+  "measurement_technique": "Public-record cross-join of May 2023-May 2025 BLS OEWS state and national straight-time base-pay distributions across five leadership and five senior IC engineering SOCs, deflated via BLS CPI-U.",
+  "variable_measured": [
+    "Engineering Manager Median to Electrical Engineer P90 Ratio",
+    "State-Level Base-Pay Inversion Count",
+    "May 2023-May 2025 CPI-U Deflated Real Base-Pay Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "nat_mgr_to_ee_p90",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_9041"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "p90_2025_usd",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "nat_mgr_to_ch_p90",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_9041"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "p90_2025_usd",
+        "where": {
+          "metric_id": "SOC_17_2041"
+        }
+      }
+    },
+    {
+      "id": "inverted_elig_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "ee_p90_exceeds_eng_mgr_med": "true",
+        "headline_eligible": "true"
+      }
+    },
+    {
+      "id": "r1_compression_ratio",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "eng_mgr_med_to_ee_p90_ratio",
+      "target_entity": "Texas",
+      "expected_rank": 1,
+      "descending": false
+    },
+    {
+      "id": "nat_ee_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_chem_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2041"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2041"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_cm_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_pm_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_eng_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_9041"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_9041"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ceo_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ops_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_1021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_1021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ie_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2112"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2112"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_exec_compression_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us51_eng_mgr_emp",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "eng_mgr_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "oews_excludes_incentives",
+      "entity": "Base Salary Only (Excludes Equity, Bonuses & RSUs)",
+      "note": "BLS OEWS measures straight-time base pay exclusively and omits annual performance bonuses, long-term equity, RSUs, profit-sharing, and retention awards. Executive total compensation typically widens the gap over individual contributors beyond these base-pay ratios."
+    },
+    {
+      "dimension": "oews_all_industry_scope",
+      "entity": "All-Industry BLS OEWS Scope & Sampling Error (> 30.0)",
+      "note": "All ten SOCs reflect all-industry national and state estimates. Rhode Island carries EMP_PRSE 33.7 for Electrical Engineers (17-2071); Delaware (34.8) and New Mexico (38.5) exceed 30.0 for Chief Executives (11-1011); five states exceed 30.0 for Chemical Engineers (17-2041)."
+    },
+    {
+      "dimension": "cpi_missing_month",
+      "entity": "BLS CPI-U Missing October 2025 Observation",
+      "note": "The raw BLS CUUR0000SA0 JSON feed reports '-' for 2025 M10. Real wage deflation uses published May 2023 (304.127) and May 2025 (321.465) observations aligned strictly with OEWS survey months."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:58:49Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "5fe7d9322bad1ae969aa251c21d48630937d1e3057c36314d54b4182ab3f0f66",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-executive-search-technical-leadership-pay-compression_verification_brief.pdf",
+    "path": "us-executive-search-technical-leadership-pay-compression_verification_brief.pdf",
+    "sha256": "013f3b18ce9336cd14cc4596023c50e26e6428959f420a183266db888374305e",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

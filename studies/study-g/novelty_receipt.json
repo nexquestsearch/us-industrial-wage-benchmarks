@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "aerospace-defense-federal-awards-vs-engineering-workforce",
+  "topic_title": "U.S. Aerospace and Defense Federal Contract Awards vs. Aerospace, Mechanical, and Industrial Engineering Workforce by State",
+  "sector": "Aerospace",
+  "checked_utc": "2026-12-24T00:26:57Z",
+  "search_backend": "custom_search_fn",
+  "queries": [
+    "US aerospace defense engineering workforce shortage 2025 2026",
+    "DoD NASA aerospace contracts state workforce",
+    "aerospace engineer BLS wages machinists defense manufacturing"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "USAspending DoD NASA NAICS 3364 541715",
+    "BLS QCEW NAICS 3364 aerospace manufacturing",
+    "May 2025 BLS OEWS 17-2011 aerospace engineers",
+    "51-9061 51-4041 defense manufacturing wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 24,
+  "max_overlap_score": 0.15,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "Aerospace firm cuts 242 jobs after losing federal contract - Albuquerque Business First - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZHhVS2xRbU9lUzFTODk2NDZORzE3WHR1ZGNGcFpEWllOREJFZnZjQi1TUHZiNS04QjhDYWRzS0plRFBQSmxrRDI5Z0s0ZXJsMkg5U2FEbDkxUmZuMEZDLXUxYlFQTkZ4X3hVeFF1cE5OR3FrVFVJd0luWjV4TGwyQ21zVkpmXzkw?oc=5",
+      "source": "The Business Journals",
+      "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "DoD contractor to pay $13 million over alleged cyber compliance failures in Army, MDA, NASA contracts - Federal News Network",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU2YxdzRpOTdsZzJqRUZLbkdpSVZoVnlOZl9yRVFyVGZPM1NpdG5fdVdvcWt5cFhnWWdDS0dhcVdWMDVxQ3BiZmlRYnZmTjA1MjEtdzNEc2xYVXBmWjNFbThlT21YVnNVRUxoZjUzd3ZUbGJXZXEyWW1LTEUxcjJSaHZldldjUWc5eWxJdEZUWmtZMUJHbXZweS01RTJlOUxLdjdZR3VrVzRiY0tmeTgxZ19tUFdPZUFXTDdPblBqeXNQWFl4Y0xfX2h2XzhTUFd6YnhwQ0dUeFVLazQxb0Q3SWthOA?oc=5",
+      "source": "Federal News Network",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "Pentagon Makes AI Training Mandatory for Cyber Workforce and Leidos Lands Spot on $1.4 Billion NASA Contract - Clearance Jobs",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdnZhaGNrdUluMGZQMDNVZ3dleVJIRnBTV3RUclNITWV6SFlHUGFGVmV0MHc3czQyc0x0MnhWbVZ1VF9PNTZRUUw1OVVFeXJ3NlczZUR6NXhkVVI3bll1ZWdycHpIV0xOUE5Oam90a2Y5NEhOMkxielVBVzVPeXRUdVZGZUFIMkNpM1EwaTJCTmFNbC13TUVSRFd4cll6SnZZY181UTJRYk94cXh6WmUzVmVybXVCZmQ2TFE5clR2aTU4ejYtY3JRXzY0MmxSWDV4cHdKTmoxdWU0VWJGdmxOVGRRemg?oc=5",
+      "source": "Clearance Jobs",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.15,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "2027 Aerospace and Defense Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSF9TSzVIVVFMZW1NVUdGOEZLNEtNWFpCU2pONlVyNk81eUgzQ1VWOTgwWEdiOXJIb3JhYzdwZExRcVVDajdvVXVnemtIdGVzNy1XOG5sWHdzc1cwSHhENlVFRllvbExVbjVwTVJRcUVMS0U1blQtQ3V5cWxYQjJCSjZWWDAtUmIzdkJWNjNGSC0tVk9wcDFfMnU3cHZkYWU4SXBUUEtfVjd6M3Q0cHlN?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "aerospace engineer BLS wages machinists defense manufacturing",
+      "title": "How Aerospace and Defense Site Selection Criteria Are Evolving - Area Development",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzN0VUM0VjNyLVhCQy1MTnpkNmtEQ2N3SkE1SWs5clVlalBYMFNWNS1WQ3VzNHBtYWZSekFaMml6eUVSck5BNWZhR0dRSkFIcXJ0Y3N4alNPbkI0a0psaUtCWUgyQjlVbWw5d25BQVRYNkV2VXEzOWxYNGMzZkw2eDA1bGlKMFJwQTl4VGZ0ZlhDTEljek1BaF91eUtFc1JodFVPNUdNczhONkhCdDRvVXV3VXkxVlFsVmc?oc=5",
+      "source": "Area Development",
+      "published": "Thu, 05 Nov 2026 21:17:36 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "The Aerospace & Defense Industry: Sky-High Success - Business Facilities",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hNGxjbi11V2I1WVJzQm9KOFdKMHlMWDhJa00tcEtYRlpoajhRNVBlQ3lmd25WNjZfM0pjOVB3QS13TzNrbE5VWDN3N1VlbGk5eUFWRFl3?oc=5",
+      "source": "Business Facilities",
+      "published": "Wed, 29 Jan 2025 08:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "The Aerospace Workforce: A Strategic Asset Worth Sustaining - Aerospace America",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzlGaHhCLWJuTG8tTi02T0NZRFE3SWRPc051Q1p5a0s0Yk81SVB5dTZ0TFQ0am82MVFzWlRFeUtuVnhPWHRMdzNOYkw0SkpJSlVITnNPY2dvN3pwdF9Od1dNN2lvS010U3h6V2tMcWFfbVQ5YWZiUE9iUTAtNkJzdk1hZVA1ZHE3cnM1aWVjWVYycUZhemRieUQ2SHRRMHBjc3YtTm9n?oc=5",
+      "source": "Aerospace America",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "Lawmakers call for investigation into CISA workforce cuts as threats increase - Federal News Network",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd3MtMGRrcG85VEZ2RmFPSFN0R3lySkQ5N3ZhYkhXbFF6S2ZoNTNTbGNkUjJpYTRMMm8wSVVTdW5kcDVwQndkS19PVTBVSE0tUkNaTEx5b3dlbkJUZDc1V19aZTBtZkw1WmFZeW9NWXBOMktYMmNFZWgydlV0aXAzN2VFMTFIdENLMXJnT3FPdy1CWmtQU1FIaU44OEl0QkE4eElzRERHRmlIdDJVYmo5WmhlbmJKYi1RRkhPTVN1cGkyX2VEWGhYOThiYzBMT2M?oc=5",
+      "source": "Federal News Network",
+      "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "Strong Partnerships Fuel Virginia\u2019s Aerospace Ecosystem - VEDP",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVAzOHJmT1RMSktMMmMzU1VOVWt1YW1odGEyanZlQUtadHJ1ZVFhZS1OVkZLZDhRckpPTi1ONENtQVlydU5KY0dPSDhlT2JjeHo5TktDLVJvclUwcEY5MkYtN1Q3VGVoQVRoU2Vqdkg2bm1fMFg3Z3MwNGdhb0pIakNNQWdFMHc?oc=5",
+      "source": "VEDP",
+      "published": "Tue, 24 Sep 2024 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "The Conversations Aerospace Needs Right Now - Aerospace America",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmNMR2VwdGI1VXloLWRuTUFnaFM2cGMyNnotc0IyZGViWTRCNzR3cUlFOTdTNkoyX2dtOXVUMU5aUmZfRjJtRERRY1Y0U0dmZnlZTGRuekVTUmJhQ3QtTU4xWnNwcFc5T3Q2TFE4enV1b3VZRjBick5mV3o5bVNiZW10ZktOX3hyblRKVDR1NHA?oc=5",
+      "source": "Aerospace America",
+      "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "Space industry lacks workers needed to rebuild satellites lost in war, report says - Defense News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWxETENqZTZsS2VkYnkzM1lNT1hqU2JOZU9Jcjl1QThRVkRhb3BiaThvMVh4YVZrdE9lVDZIR1JXbnRNSFJuWEtJdU9zYVYtU2ZzWHJTWUs2Y2FkTGwzUnBlNEY4YUh3WW9VSlNEdlFEdUt0d1dCeXo0WTY1R0FURTNrMkV6TTdiOHNIaEhtU3g4eFNOeXF6TFVfSlIwcjVsTVBZS1QzcUd4TDlKUnJpVEU4VllFNWpEZzg2X2gwdGJ3cmwtRlBIbXpma1lUaXRiQjNBeV9TRQ?oc=5",
+      "source": "Defense News",
+      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "DoD NASA aerospace contracts state workforce",
+      "title": "The Future Defense Contractor: Margarita Howard and HX5 on Acquisition Reform and CMMC - MarylandReporter.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFR0aUpUSjlWd2dWME9zTXlWb0hNUWxUWmh0YUJsUVgyVUQwZVc0SDQ1NHNUbnNZWmRSR2ZVa1A3dFI5MURTSlBheHVfN01scHA0RTBmYlkwaGZYcDljNnVKZjQtZEZsQUhGNU5XcW50LVNWQ3htNkFUOEs1MXZ3TXBSQndUUGxwV0dYc3Awc2Y3MWdNN3Q5aWRiRFFSZk1kZG9hR3VpN2lLNXdJZlNJbldjLVI1XzlCZGh3ZUgzSGNJclU5?oc=5",
+      "source": "MarylandReporter.com",
+      "published": "Sun, 03 May 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "Alabama\u2019s skilled-trades workforce growth outpacing Southeast, most of the nation - AL.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTE5icUFuU1Z1ZzMtblMxb1c0ekFGd1o4VkEtVjhSMzQ4LWNQeV96WS16aTJpcXJlYk1WUjBOSVItYmJNYUNYRlFBTC03aEtDcy10dl9TS0wyb0RDSV9oRFZ2QWFSbE1vaWRSQ0g3Z0kyaHU0dTEtWm5KWHNyT2RoNEFYaVVieGZPajNnNE1FNWFtbmpPYnJ3aWxyajhFSjQySjl0R0t3bjZ2c0F1bFNFVmZxbWRpZ2vSAcsBQVVfeXFMTTlCWW12QTNQZWxYWTFfdVNsNDJlWmZseHpBd1Rjd1JuUWJ2S2lpZnVmckJtc0xuQmQyOGdfNmdDcFo5R0Z3aTJMRndISGQwUm1NR1RDYnZvQUFQRF9mX2FvN1NVYkpSc3FhSzRjaEUyUzNRZmw5QXR6Q3l0WThxTzhuUkgxdTRSUmNSOWdPcnNtVnRuUm5iQkpqY0xFWmtRVzJ2WWN3MmkybmFsTzkxWW44cUszUDRscjVZeWVMU2xjUGo3RjFGcHc2NkU?oc=5",
+      "source": "AL.com",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US aerospace defense engineering workforce shortage 2025 2026",
+      "title": "Aviation workforce gaps: Can your workforce move with the season? - AeroTime",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzl6a1Q1VVItek1fQi04SjAzNFdkRmN6Y3dFRUQycnhzSl8zSnllZlVoWE1IclBHOUZSUFJBUGIzdXJObTVEYXVYMjgtXzA4OW9HUWN6Yi1tUTdLMXhLcjlTY2g4dVdaeVFnUEozMjBnOUFFQlJZUUJ5Tjl1UVBhVzhSUjdQUlNoa2ppMXNjY9IBlAFBVV95cUxNT3FZcnNOeDF2MWExTUxiUUxTLTVqVXE0R3NEZWdiVTU4NnhLVEdicnlmYzBvSDhZQTRjLWd1ZFlFYURDdFUxcVl1UFBaNFJFbzE0MlJzeFhTZU03Y29pa0VwelpXTHBvQ1JVVXJIVnhqY0FnY3FjTDZDM2FXWGJ1bFJuVTU1dDhmOUdULWpzZU9OU014?oc=5",
+      "source": "AeroTime",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins USAspending.gov FY2021-FY2026 DoD and NASA prime contract awards (NAICS 3364 and 541715, place of performance reconciled across US51, territories, and non-U.S.), BLS QCEW private NAICS 3364 establishments and employment (2023 and 2025), and May 2023 to May 2025 BLS OEWS employment and CPI-U deflated wages across SOC 17-2011, 17-2141, 17-2112, 51-9061, and 51-4041.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "b28545c07ece83d5c0f19b3b2163e1aa7fe28db02f8c52925e257b3e248d32ed"
+}

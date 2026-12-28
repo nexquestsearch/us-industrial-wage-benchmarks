@@ -1,0 +1,71 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-executive-search-technical-leadership-pay-compression",
+  "topic_title": "U.S. Executive Search and Technical Leadership Base-Pay Compression",
+  "sector": "Executive Search & Engineering Leadership",
+  "checked_utc": "2026-12-24T00:57:21Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "engineering manager vs senior engineer pay compression BLS OEWS",
+    "executive compensation base salary erosion CPI-U 2025",
+    "electrical engineer 90th percentile exceeds engineering manager"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "BLS OEWS 11-9041 vs 17-2071 P90",
+    "engineering manager pay inversion 2025",
+    "executive real base pay CPI-U 2023-2025",
+    "SOC 11-1011 11-9021 11-3051"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 4,
+  "max_overlap_score": 0.0625,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "electrical engineer 90th percentile exceeds engineering manager",
+      "title": "Engineers: Employment, pay, and outlook : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZ2U4cHNjbk83SHcyUFVZdVIzWGdFRHJ0VHZpRnIyR1N6YVVfNXNIMjJTTTdJc2duVk1YeExZeU5YMlhXVmVUS29zMVpBUVk2bEJwM3lOZHQ0R1Z4c25CUTV4QzJsZFEySkNMQw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Thu, 22 Feb 2018 21:07:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "executive compensation base salary erosion CPI-U 2025",
+      "title": "The Productivity\u2013Pay Gap - Economic Policy Institute",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XOHI5QVRTVFBydkJDZFRuTzhRdG8xODZ1aHJqZ1ZnakVXWGRFblQ5TTRhS2hncEVZWVNHZTVlMHBxMUVWRTNDVU9naXBnbmxhRmtj?oc=5",
+      "source": "Economic Policy Institute",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "engineering manager vs senior engineer pay compression BLS OEWS",
+      "title": "What 25 careers actually pay \u2014 from entry level to the top - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlZkc2aWdDcjVHYXE5QzVhTXpXQzNCQWxrdjQ4Mzk5TlVfX1BTNDdNa3ByNEtqZ21aY3RaMWZHckNiUUhqSVZHamxRc19leFdjR2xzbGxFUDVPems4NGdxT05R?oc=5",
+      "source": "qz.com",
+      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "executive compensation base salary erosion CPI-U 2025",
+      "title": "Wage suppression in 10 charts - Economic Policy Institute",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yU3NqamgwRkRWV2ZPSF9YQmZEV1RYOUlTTXhRd1E4ejljVkkwVTNKamdqbHk1SDNXN1A1VXp3aUVNZElrV2thTDBldEpEYkZNLXhRS3h5UFRiX2tHSEYteVVQTkJsTm9hNnlBZ1BjOA?oc=5",
+      "source": "Economic Policy Institute",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins May 2023-May 2025 BLS OEWS all-industry straight-time base-pay distributions across five leadership SOCs (11-1011, 11-9041, 11-9021, 11-3051, 11-1021) and five senior engineering IC disciplines (17-2051, 17-2071, 17-2141, 17-2112, 17-2041) across all 51 U.S. jurisdictions.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "720feb8211e1fda102819901c5745d81bae4b2f38a4dfb0390d24832dd0727da"
+}

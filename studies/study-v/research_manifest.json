@@ -1,0 +1,687 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-v-regional-pay-premiums",
+  "slug": "us-engineering-plant-leadership-regional-pay-premiums",
+  "route_path": "/resources/us-engineering-plant-leadership-regional-pay-premiums/",
+  "title": "U.S. Engineering & Plant Leadership Regional Pay Premiums vs. Workforce Concentration",
+  "meta_title": "Regional Engineering & Plant Leadership Pay Premiums (50 States + 50 Metros)",
+  "meta_description": "May 2025 BLS OEWS analysis of Engineering Manager and Plant Manager pay premiums vs. workforce concentration across 50 states and top 50 U.S. metros.",
+  "dek": "Across the 50 largest U.S. metropolitan engineering hubs, Architectural and Engineering Manager median base pay swings sharply relative to the national benchmark, while local workforce concentration and manufacturing employment reveal where regional pay premiums persist.",
+  "sector": "Engineering, Manufacturing & Plant Leadership",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "May 2025 BLS OEWS Metro/State + QCEW 2025 + CPI-U",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-oews-may-2025-metro",
+      "name": "BLS OEWS May 2025 Metropolitan Areas (MSA_M2025_dl.xlsx)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2025 MSA/CBSA"
+    },
+    {
+      "id": "bls-oews-state-nat",
+      "name": "BLS OEWS State & National (Two-Year Baseline Ending May 2025)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Two-year baseline ending May 2025"
+    },
+    {
+      "id": "bls-qcew-2025",
+      "name": "BLS QCEW Annual Private-Sector Employment (NAICS 1013, 23, 5413)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2025 annual"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Two-year baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 386,
+  "included_rows": 50,
+  "exclusion_ledger": [
+    {
+      "reason": "non_top50_or_suppressed_msa",
+      "label": "Non-Top-50 or Suppressed BLS OEWS MSAs",
+      "dropped_count": 336,
+      "scope": "bls_oews_msa_2025",
+      "notes": "Parsed 386 U.S. MSAs (AREA_TYPE=4); 71 lacked disclosed 11-9041 or 11-3051 employment or median wage. Of 315 complete MSAs, the top 50 by combined 8-SOC employment are retained in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "d1a8414e8864a0004e8f90a8c343616763485ec88f9207e6d37fd48279b37709",
+  "additional_csv_files": [
+    {
+      "path": "state_regional_premiums.csv",
+      "sha256": "7fc4e6b2c6fc81400688a6c68d89714ebd79ee522c17fb84cf0550f27a9850ae",
+      "label": "Download 51-Jurisdiction State Premiums & QCEW CSV"
+    },
+    {
+      "path": "macro_8soc_2023_2025.csv",
+      "sha256": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+      "label": "Download National 8-SOC Reconciliation CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-metro-eng-mgr-pay-premium-top12.png",
+      "path": "chart-metro-eng-mgr-pay-premium-top12.png",
+      "sha256": "cde544dc6667d723f977ce234fbc24c6da2a7e681e91cc146173c2f65fb32f89",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart showing the top 12 U.S. metropolitan areas by Engineering Manager median base-pay premium above the May 2025 national benchmark.",
+      "caption": "Figure 1. Top 12 U.S. metros (among top 50 engineering hubs) by Architectural and Engineering Manager (SOC 11-9041) median base-pay premium vs. the May 2025 national median ($171,270).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "cbsa_short",
+        "value_column": "eng_mgr_prem_pct",
+        "secondary_value_column": "eng_mgr_med_usd",
+        "series": [
+          {
+            "label": "San Jose, CA",
+            "row_key": "San Jose, CA",
+            "value": 36.97,
+            "secondary_value": 234590
+          },
+          {
+            "label": "San Francisco, CA",
+            "row_key": "San Francisco, CA",
+            "value": 29.37,
+            "secondary_value": 221580
+          },
+          {
+            "label": "Boston, MA",
+            "row_key": "Boston, MA",
+            "value": 19.77,
+            "secondary_value": 205130
+          },
+          {
+            "label": "Seattle, WA",
+            "row_key": "Seattle, WA",
+            "value": 19.31,
+            "secondary_value": 204340
+          },
+          {
+            "label": "San Diego, CA",
+            "row_key": "San Diego, CA",
+            "value": 18.42,
+            "secondary_value": 202810
+          },
+          {
+            "label": "Sacramento, CA",
+            "row_key": "Sacramento, CA",
+            "value": 13.25,
+            "secondary_value": 193970
+          },
+          {
+            "label": "Denver, CO",
+            "row_key": "Denver, CO",
+            "value": 11.78,
+            "secondary_value": 191440
+          },
+          {
+            "label": "Los Angeles, CA",
+            "row_key": "Los Angeles, CA",
+            "value": 11.46,
+            "secondary_value": 190900
+          },
+          {
+            "label": "Washington, DC",
+            "row_key": "Washington, DC",
+            "value": 8.15,
+            "secondary_value": 185220
+          },
+          {
+            "label": "New York, NY",
+            "row_key": "New York, NY",
+            "value": 7.37,
+            "secondary_value": 183890
+          },
+          {
+            "label": "Orlando, FL",
+            "row_key": "Orlando, FL",
+            "value": 3.92,
+            "secondary_value": 177990
+          },
+          {
+            "label": "Cincinnati, OH",
+            "row_key": "Cincinnati, OH",
+            "value": 3.44,
+            "secondary_value": 177160
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-state-eng-mgr-prem-vs-lq.png",
+      "path": "chart-state-eng-mgr-prem-vs-lq.png",
+      "sha256": "a06f77e5a8e36b41ed3d08c805e1d307679075b42ce273ad4332ebd1beabdd72",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart showing the top 12 U.S. states by Engineering Manager pay premium alongside workforce concentration Location Quotient.",
+      "caption": "Figure 2. Top 12 U.S. states by Architectural and Engineering Manager (SOC 11-9041) Location Quotient paired with pay premium versus the May 2025 national median base salary.",
+      "chart_data_spec": {
+        "csv_file": "state_regional_premiums.csv",
+        "label_column": "state_name",
+        "value_column": "eng_mgr_prem_pct",
+        "secondary_value_column": "eng_mgr_lq",
+        "series": [
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 25.6,
+            "secondary_value": 1.84
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 22.78,
+            "secondary_value": 1.15
+          },
+          {
+            "label": "Massachusetts",
+            "row_key": "Massachusetts",
+            "value": 17.61,
+            "secondary_value": 1.49
+          },
+          {
+            "label": "Washington",
+            "row_key": "Washington",
+            "value": 10.75,
+            "secondary_value": 1.21
+          },
+          {
+            "label": "District of Columbia",
+            "row_key": "District of Columbia",
+            "value": 8.15,
+            "secondary_value": 1.3
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 7.32,
+            "secondary_value": 1.2
+          },
+          {
+            "label": "Delaware",
+            "row_key": "Delaware",
+            "value": 5.79,
+            "secondary_value": 0.81
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 5.47,
+            "secondary_value": 0.75
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 2.86,
+            "secondary_value": 0.75
+          },
+          {
+            "label": "Rhode Island",
+            "row_key": "Rhode Island",
+            "value": 2.71,
+            "secondary_value": 0.53
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 2.59,
+            "secondary_value": 0.6
+          },
+          {
+            "label": "Connecticut",
+            "row_key": "Connecticut",
+            "value": 2.46,
+            "secondary_value": 2.07
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-metro-plant-vs-eng-mgr-top12.png",
+      "path": "chart-metro-plant-vs-eng-mgr-top12.png",
+      "sha256": "f1e7582a96f218cdb1db9f88dbe0fa38298215d1e26fe2e241718cf02b4fe9a6",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Engineering Manager and Industrial Production Manager median base salaries across the 12 largest U.S. engineering and manufacturing metro hubs.",
+      "caption": "Figure 3. May 2025 median straight-time base pay comparison between Architectural and Engineering Managers (SOC 11-9041) and Industrial Production Managers (SOC 11-3051) in the 12 largest U.S. technical-leadership metros.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "cbsa_short",
+        "value_column": "eng_mgr_med_usd",
+        "secondary_value_column": "plant_mgr_med_usd",
+        "series": [
+          {
+            "label": "Los Angeles, CA",
+            "row_key": "Los Angeles, CA",
+            "value": 190900,
+            "secondary_value": 128540
+          },
+          {
+            "label": "Detroit, MI",
+            "row_key": "Detroit, MI",
+            "value": 168550,
+            "secondary_value": 126200
+          },
+          {
+            "label": "New York, NY",
+            "row_key": "New York, NY",
+            "value": 183890,
+            "secondary_value": 151630
+          },
+          {
+            "label": "Houston, TX",
+            "row_key": "Houston, TX",
+            "value": 172020,
+            "secondary_value": 133870
+          },
+          {
+            "label": "Chicago, IL",
+            "row_key": "Chicago, IL",
+            "value": 163430,
+            "secondary_value": 129840
+          },
+          {
+            "label": "Dallas, TX",
+            "row_key": "Dallas, TX",
+            "value": 172160,
+            "secondary_value": 132990
+          },
+          {
+            "label": "Boston, MA",
+            "row_key": "Boston, MA",
+            "value": 205130,
+            "secondary_value": 153210
+          },
+          {
+            "label": "San Francisco, CA",
+            "row_key": "San Francisco, CA",
+            "value": 221580,
+            "secondary_value": 164420
+          },
+          {
+            "label": "Minneapolis, MN",
+            "row_key": "Minneapolis, MN",
+            "value": 174510,
+            "secondary_value": 127640
+          },
+          {
+            "label": "Washington, DC",
+            "row_key": "Washington, DC",
+            "value": 185220,
+            "secondary_value": 137860
+          },
+          {
+            "label": "Philadelphia, PA",
+            "row_key": "Philadelphia, PA",
+            "value": 171140,
+            "secondary_value": 126160
+          },
+          {
+            "label": "Seattle, WA",
+            "row_key": "Seattle, WA",
+            "value": 204340,
+            "secondary_value": 151580
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "top50_total_8soc_emp",
+      "label": "Top 50 Metros Combined 8-SOC Employment",
+      "value": 1200050,
+      "formatted": "1,200,050",
+      "format_spec": "int",
+      "numerator": 1200050,
+      "denominator": null,
+      "sample_n": 50,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Top 50 U.S. CBSAs with disclosed 11-9041 and 11-3051 base pay (May 2025 BLS OEWS)",
+      "formula": "sum(total_8soc_emp across top 50 metros)",
+      "csv_file": "data.csv",
+      "csv_sha256": "d1a8414e8864a0004e8f90a8c343616763485ec88f9207e6d37fd48279b37709",
+      "chart_files": [
+        "chart-metro-plant-vs-eng-mgr-top12.png"
+      ]
+    },
+    {
+      "id": "eligible_metro_count",
+      "label": "Low-RSE Top-50 Metros",
+      "value": 50,
+      "formatted": "50",
+      "format_spec": "int",
+      "numerator": 50,
+      "denominator": 50,
+      "sample_n": 50,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Top 50 U.S. CBSAs passing EMP_PRSE <= 30.0 screen",
+      "formula": "count(headline_eligible == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "d1a8414e8864a0004e8f90a8c343616763485ec88f9207e6d37fd48279b37709",
+      "chart_files": []
+    },
+    {
+      "id": "r1_metro_eng_mgr_prem_pct",
+      "label": "Highest Metro Eng Mgr Pay Premium (San Jose, CA)",
+      "value": 36.97,
+      "formatted": "+36.97%",
+      "format_spec": "signed_pct_2",
+      "numerator": 63320,
+      "denominator": 171270,
+      "sample_n": 5130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "San Jose, CA ($234,590 vs. U.S. $171,270)",
+      "formula": "rank_order(#1 descending eligible by eng_mgr_prem_pct)",
+      "csv_file": "data.csv",
+      "csv_sha256": "d1a8414e8864a0004e8f90a8c343616763485ec88f9207e6d37fd48279b37709",
+      "chart_files": [
+        "chart-metro-eng-mgr-pay-premium-top12.png"
+      ]
+    },
+    {
+      "id": "nat_eng_mgr_med_usd",
+      "label": "U.S. Eng Mgr Median Base Pay (May 2025)",
+      "value": 171270,
+      "formatted": "$171,270",
+      "format_spec": "usd",
+      "numerator": 171270,
+      "denominator": null,
+      "sample_n": 220260,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National all-industry SOC 11-9041 straight-time base pay",
+      "formula": "lookup(NAT_11_9041.val_2025_usd)",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "csv_sha256": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+      "chart_files": [
+        "chart-metro-eng-mgr-pay-premium-top12.png"
+      ]
+    },
+    {
+      "id": "nat_plant_mgr_med_usd",
+      "label": "U.S. Plant Mgr Median Base Pay (May 2025)",
+      "value": 126060,
+      "formatted": "$126,060",
+      "format_spec": "usd",
+      "numerator": 126060,
+      "denominator": null,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National all-industry SOC 11-3051 straight-time base pay",
+      "formula": "lookup(NAT_11_3051.val_2025_usd)",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "csv_sha256": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+      "chart_files": [
+        "chart-metro-plant-vs-eng-mgr-top12.png"
+      ]
+    },
+    {
+      "id": "nat_eng_mgr_real_chg_pct",
+      "label": "Eng Mgr Real Median Base Chg (Two-Year Baseline)",
+      "value": -2.02,
+      "formatted": "-2.02%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3337.33,
+      "denominator": 165370,
+      "sample_n": 220260,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Two-year BLS OEWS baseline ending May 2025 (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-9041 median via CPI-U)",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "csv_sha256": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+      "chart_files": []
+    },
+    {
+      "id": "nat_plant_mgr_real_chg_pct",
+      "label": "Plant Mgr Real Median Base Chg (Two-Year Baseline)",
+      "value": 1.96,
+      "formatted": "+1.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2291.04,
+      "denominator": 116970,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Two-year BLS OEWS baseline ending May 2025 (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-3051 median via CPI-U)",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "csv_sha256": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "engineering manager regional pay premium",
+    "plant manager salary by metro",
+    "SOC 11-9041 location quotient",
+    "SOC 11-3051 BLS OEWS",
+    "engineering workforce concentration",
+    "U.S. metro engineering salaries"
+  ],
+  "measurement_technique": "Public-record cross-join of May 2025 BLS OEWS metro and state straight-time base pay across eight technical and leadership SOCs with QCEW private-sector employment context and CPI-U deflation.",
+  "variable_measured": [
+    "Engineering Manager Metro Base-Pay Premium vs. U.S. Median",
+    "Industrial Production Manager Metro Base-Pay Premium",
+    "State Workforce Concentration Location Quotient (SOC 11-9041)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "top50_total_8soc_emp",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "total_8soc_emp"
+    },
+    {
+      "id": "eligible_metro_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      }
+    },
+    {
+      "id": "r1_metro_eng_mgr_prem_pct",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      },
+      "entity_column": "cbsa_short",
+      "sort_column": "eng_mgr_prem_pct",
+      "target_entity": "San Jose, CA",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "nat_eng_mgr_med_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "column": "val_2025_usd",
+      "where": {
+        "metric_id": "NAT_11_9041"
+      }
+    },
+    {
+      "id": "nat_plant_mgr_med_usd",
+      "op": "sum_filter",
+      "csv_file": "macro_8soc_2023_2025.csv",
+      "column": "val_2025_usd",
+      "where": {
+        "metric_id": "NAT_11_3051"
+      }
+    },
+    {
+      "id": "nat_eng_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "NAT_11_9041"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "NAT_11_9041"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "NAT_CPI_U"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "NAT_CPI_U"
+        }
+      }
+    },
+    {
+      "id": "nat_plant_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "NAT_11_3051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "NAT_11_3051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "NAT_CPI_U"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_8soc_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "NAT_CPI_U"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "metro",
+      "scope": "top50_8soc_emp",
+      "csv_file": "data.csv",
+      "entity_column": "cbsa_short",
+      "count_column": "total_8soc_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_eng_mgr_emp",
+      "csv_file": "state_regional_premiums.csv",
+      "entity_column": "state_name",
+      "count_column": "eng_mgr_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "oews_excludes_incentives",
+      "entity": "Base Salary Only (Excludes Bonuses, RSUs & Equity)",
+      "note": "BLS OEWS measures straight-time base pay exclusively and omits annual performance bonuses, long-term equity, RSUs, profit-sharing, and relocation stipends."
+    },
+    {
+      "dimension": "oews_rse_disclosure",
+      "entity": "BLS OEWS Sampling Precision (EMP_PRSE > 30.0)",
+      "note": "Metros and states with SOC 11-9041 EMP_PRSE above 30.0 are flagged high_rse and excluded from headline premium rankings. Suppressed cells remain blank rather than zero."
+    },
+    {
+      "dimension": "oews_all_industry_scope",
+      "entity": "All-Industry OEWS Scope & Non-Causal Design",
+      "note": "Occupation totals reflect all-industry BLS OEWS estimates paired with private-sector QCEW state employment context. Results are descriptive associations, not causal wage equations."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T01:47:16Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "7866f7b4237f8182e2cebbb9e0b453b39a7ca0baf9a7bc16c36e30278887d273",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-engineering-plant-leadership-regional-pay-premiums_verification_brief.pdf",
+    "path": "us-engineering-plant-leadership-regional-pay-premiums_verification_brief.pdf",
+    "sha256": "50e1a7241c68fc6bb17c384a7718fc058055c405b1d6bb7163996919bf0a13c2",
+    "page_count": 5
+  },
+  "deflation_spec": {
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "series_id": "CUUR0000SA0",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

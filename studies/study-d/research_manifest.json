@@ -1,0 +1,1678 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-d-metro-construction-activity-vs-pm-superintendent-supply",
+  "slug": "us-metro-construction-activity-vs-pm-superintendent-supply",
+  "route_path": "/resources/us-metro-construction-activity-vs-pm-superintendent-supply/",
+  "title": "U.S. Metro Construction Activity vs. PM, Superintendent & Estimator Supply",
+  "meta_title": "Metro Construction vs. PM & Super Supply | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 2362, 237, and 2382 joined with May 2025 OEWS construction manager, supervisor, and estimator data across 100 U.S. metros.",
+  "dek": "Across the 97 eligible metros inside the 100 largest U.S. MSAs, private QCEW nonresidential building, heavy civil, and building-equipment employment averages 11.81 workers per Construction Manager, 5.95 per First-Line Supervisor, and 0.598 Cost Estimators per Construction Manager. Nationally from May 2023 to May 2025, Construction Managers grew +15.54% (329,190 to 380,360). Over the same May 2023 to May 2025 window, Cost Estimators grew +1.47% (220,970 to 224,220).",
+  "sector": "Construction",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + May 2025 OEWS + 2025-2026 BPS/C30",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual County Files (2023-2025, NAICS 2362, 237, 2382)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 annual private-sector (`own_code=5`) county releases"
+    },
+    {
+      "id": "bls-oews-may-2025-metro-and-nat",
+      "name": "BLS OEWS (May 2025 Metro + May 2023-2025 National, SOC 11-9021, 47-1011, 13-1051, 17-2051)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2025 metro release; May 2023 and May 2025 national releases"
+    },
+    {
+      "id": "census-bps-cbsa-2023-2026",
+      "name": "Census Building Permits Survey (CBSA Annual 2023-2025 & Nov 2026 YTD, Residential Only)",
+      "url": "https://www.census.gov/construction/bps/msamonthly.html",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 annual + Jan-Nov 2026 YTD privately owned housing units"
+    },
+    {
+      "id": "census-c30-construction",
+      "name": "Census C30 Value of Construction Put in Place",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Oct-26p SAAR"
+    },
+    {
+      "id": "fhwa-nhcci",
+      "name": "FHWA National Highway Construction Cost Index (Socrata r94d-n4f9)",
+      "url": "https://data.transportation.gov/resource/r94d-n4f9.json",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2003 Q1 through 2026 Q1 (highway-only)"
+    },
+    {
+      "id": "fred-tlpblcons",
+      "name": "FRED Total Public Construction Spending (TLPBLCONS)",
+      "url": "https://fred.stlouisfed.org/series/TLPBLCONS",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Through 2026-10-01 SAAR"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 (304.127) through Nov 2026 (336.04)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://www.census.gov/construction/bps/msamonthly.html",
+    "https://www.census.gov/construction/c30/c30index.html",
+    "https://data.transportation.gov/resource/r94d-n4f9.json",
+    "https://fred.stlouisfed.org/series/TLPBLCONS",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 393,
+  "included_rows": 100,
+  "exclusion_ledger": [
+    {
+      "reason": "puerto_rico_msas_isolated",
+      "label": "Puerto Rico MSAs (Isolated from U.S. Mainland)",
+      "dropped_count": 6,
+      "scope": "omb_2023_msas",
+      "notes": "6 Puerto Rico MSAs (10380, 11640, 25020, 32420, 38660, 41980) isolated from U.S. mainland CBSA comparisons."
+    },
+    {
+      "reason": "smaller_us_msas_outside_top100",
+      "label": "Smaller U.S. MSAs Outside Top-100 Employment Cutoff",
+      "dropped_count": 287,
+      "scope": "omb_2023_msas",
+      "notes": "287 U.S. MSAs ranked below Top 100 by May 2025 BLS OEWS total employment (Top-100 floor: Lakeland-Winter Haven, FL at 265,280 workers)."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+  "additional_csv_files": [
+    {
+      "path": "macro_construction_deflators.csv",
+      "sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "label": "Download National OEWS, CPI-U, NHCCI & TLPBLCONS Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-metro-nonres-per-cm.png",
+      "path": "chart-metro-nonres-per-cm.png",
+      "sha256": "3213a505e07432a39b8ebb50a81f814126bf4941b95e589dbb455766de7a4429",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of QCEW nonresidential building, heavy civil, and building equipment employment per Construction Manager across the top 10 eligible U.S. metros, led by Buffalo, NY at 29.17 and Rochester, NY at 28.04.",
+      "caption": "Figure 1. Top 10 of 97 eligible U.S. MSAs (Top 100 largest minus 3 with suppressed SOC 11-9021 employment) ranked by 2025 QCEW private NAICS 2362+237+2382 employment per May 2025 BLS Construction Manager (SOC 11-9021), against the 11.81 cohort baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "cbsa_code",
+        "value_column": "nonres_emp_per_cm",
+        "secondary_value_column": "qcew_nonres_civil_equip_emp",
+        "extra_columns": {
+          "cm_emp": "cm_emp"
+        },
+        "series": [
+          {
+            "label": "Buffalo, NY",
+            "row_key": "15380",
+            "value": 29.17,
+            "secondary_value": 11376,
+            "cm_emp": 390
+          },
+          {
+            "label": "Rochester, NY",
+            "row_key": "40380",
+            "value": 28.04,
+            "secondary_value": 13738,
+            "cm_emp": 490
+          },
+          {
+            "label": "Tulsa, OK",
+            "row_key": "46140",
+            "value": 27.58,
+            "secondary_value": 19303,
+            "cm_emp": 700
+          },
+          {
+            "label": "Pittsburgh, PA",
+            "row_key": "38300",
+            "value": 23.7,
+            "secondary_value": 33656,
+            "cm_emp": 1420
+          },
+          {
+            "label": "Memphis, TN-MS-AR",
+            "row_key": "32820",
+            "value": 23.38,
+            "secondary_value": 15665,
+            "cm_emp": 670
+          },
+          {
+            "label": "Oklahoma City, OK",
+            "row_key": "36420",
+            "value": 23.11,
+            "secondary_value": 18948,
+            "cm_emp": 820
+          },
+          {
+            "label": "Albany, NY",
+            "row_key": "10580",
+            "value": 21.67,
+            "secondary_value": 12353,
+            "cm_emp": 570
+          },
+          {
+            "label": "Syracuse, NY",
+            "row_key": "45060",
+            "value": 21.54,
+            "secondary_value": 6893,
+            "cm_emp": 320
+          },
+          {
+            "label": "Harrisburg, PA",
+            "row_key": "25420",
+            "value": 20.89,
+            "secondary_value": 7310,
+            "cm_emp": 350
+          },
+          {
+            "label": "Kiryas Joel, NY",
+            "row_key": "28880",
+            "value": 20.78,
+            "secondary_value": 6442,
+            "cm_emp": 310
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-metro-super-span-vs-pay.png",
+      "path": "chart-metro-super-span-vs-pay.png",
+      "sha256": "693e88bf3e3ac14ad9a9a937894ead5f3d1c5528c65be82de3192e5d85cfeac3",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Scatter chart comparing nonresidential, civil, and building-equipment workers per construction supervisor against inflation-adjusted 75th percentile supervisor annual pay across the 20 largest eligible U.S. construction metros.",
+      "caption": "Figure 2. Supervisor span (2025 QCEW NAICS 2362+237+2382 workers per May 2025 BLS SOC 47-1011 supervisor) vs. constant May 2023 dollar 75th percentile supervisor pay across the 20 largest eligible U.S. construction metros. Crosshairs mark the 97-metro baselines (5.95 workers/supervisor; $95,669 mean real P75).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "cbsa_code",
+        "value_column": "nonres_emp_per_super",
+        "secondary_value_column": "super_p75_real_usd",
+        "extra_columns": {
+          "qcew_emp": "qcew_nonres_civil_equip_emp"
+        },
+        "series": [
+          {
+            "label": "New York, NY-NJ",
+            "row_key": "35620",
+            "value": 7.28,
+            "secondary_value": 124568.0,
+            "qcew_emp": 205540
+          },
+          {
+            "label": "Houston, TX",
+            "row_key": "26420",
+            "value": 6.88,
+            "secondary_value": 88230.0,
+            "qcew_emp": 169012
+          },
+          {
+            "label": "Dallas, TX",
+            "row_key": "19100",
+            "value": 6.82,
+            "secondary_value": 85278.0,
+            "qcew_emp": 146872
+          },
+          {
+            "label": "Los Angeles, CA",
+            "row_key": "31080",
+            "value": 6.37,
+            "secondary_value": 120850.0,
+            "qcew_emp": 125345
+          },
+          {
+            "label": "Phoenix, AZ",
+            "row_key": "38060",
+            "value": 6.07,
+            "secondary_value": 89715.0,
+            "qcew_emp": 101863
+          },
+          {
+            "label": "Chicago, IL-IN",
+            "row_key": "16980",
+            "value": 7.1,
+            "secondary_value": 120595.0,
+            "qcew_emp": 95297
+          },
+          {
+            "label": "Washington, DC-VA-MD-WV",
+            "row_key": "47900",
+            "value": 6.48,
+            "secondary_value": 98287.0,
+            "qcew_emp": 94970
+          },
+          {
+            "label": "Atlanta, GA",
+            "row_key": "12060",
+            "value": 5.54,
+            "secondary_value": 92913.0,
+            "qcew_emp": 93655
+          },
+          {
+            "label": "Boston, MA-NH",
+            "row_key": "14460",
+            "value": 5.26,
+            "secondary_value": 118438.0,
+            "qcew_emp": 68916
+          },
+          {
+            "label": "Philadelphia, PA-NJ-DE-MD",
+            "row_key": "37980",
+            "value": 6.25,
+            "secondary_value": 114710.0,
+            "qcew_emp": 66898
+          },
+          {
+            "label": "Denver, CO",
+            "row_key": "19740",
+            "value": 5.08,
+            "secondary_value": 97180.0,
+            "qcew_emp": 59827
+          },
+          {
+            "label": "San Francisco, CA",
+            "row_key": "41860",
+            "value": 6.04,
+            "secondary_value": 140027.0,
+            "qcew_emp": 59259
+          },
+          {
+            "label": "Seattle, WA",
+            "row_key": "42660",
+            "value": 5.0,
+            "secondary_value": 138589.0,
+            "qcew_emp": 55220
+          },
+          {
+            "label": "Austin, TX",
+            "row_key": "12420",
+            "value": 6.56,
+            "secondary_value": 87341.0,
+            "qcew_emp": 52534
+          },
+          {
+            "label": "Tampa, FL",
+            "row_key": "45300",
+            "value": 5.29,
+            "secondary_value": 89678.0,
+            "qcew_emp": 52051
+          },
+          {
+            "label": "Riverside, CA",
+            "row_key": "40140",
+            "value": 6.02,
+            "secondary_value": 102118.0,
+            "qcew_emp": 50649
+          },
+          {
+            "label": "Detroit, MI",
+            "row_key": "19820",
+            "value": 7.49,
+            "secondary_value": 94332.0,
+            "qcew_emp": 49419
+          },
+          {
+            "label": "Orlando, FL",
+            "row_key": "36740",
+            "value": 4.76,
+            "secondary_value": 90699.0,
+            "qcew_emp": 48457
+          },
+          {
+            "label": "Minneapolis, MN-WI",
+            "row_key": "33460",
+            "value": 5.78,
+            "secondary_value": 110851.0,
+            "qcew_emp": 48011
+          },
+          {
+            "label": "Baltimore, MD",
+            "row_key": "12580",
+            "value": 5.97,
+            "secondary_value": 91749.0,
+            "qcew_emp": 45811
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-estimator-scarcity-top-metros.png",
+      "path": "chart-estimator-scarcity-top-metros.png",
+      "sha256": "815d47193e8c2a23d8100b23d385f8810ddaf043a1c63419c1736abb193f1c58",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of the 10 eligible U.S. metros with the fewest cost estimators per construction manager, starting at Austin, TX (0.33) against the 0.60 cohort baseline.",
+      "caption": "Figure 3. Ten eligible Top-100 U.S. MSAs with the lowest Cost-Estimator-to-Construction-Manager ratios (May 2025 BLS SOC 13-1051 / SOC 11-9021), compared against the 97-metro baseline of 0.60 estimators per CM.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "cbsa_code",
+        "value_column": "estimator_to_cm_ratio",
+        "secondary_value_column": "est_emp",
+        "extra_columns": {
+          "cm_emp": "cm_emp"
+        },
+        "series": [
+          {
+            "label": "Austin, TX",
+            "row_key": "12420",
+            "value": 0.329,
+            "secondary_value": 1990,
+            "cm_emp": 6040
+          },
+          {
+            "label": "Birmingham, AL",
+            "row_key": "13820",
+            "value": 0.329,
+            "secondary_value": 810,
+            "cm_emp": 2460
+          },
+          {
+            "label": "Chicago, IL-IN",
+            "row_key": "16980",
+            "value": 0.333,
+            "secondary_value": 4610,
+            "cm_emp": 13850
+          },
+          {
+            "label": "Houston, TX",
+            "row_key": "26420",
+            "value": 0.343,
+            "secondary_value": 5660,
+            "cm_emp": 16500
+          },
+          {
+            "label": "Cape Coral, FL",
+            "row_key": "15980",
+            "value": 0.359,
+            "secondary_value": 610,
+            "cm_emp": 1700
+          },
+          {
+            "label": "San Antonio, TX",
+            "row_key": "41700",
+            "value": 0.361,
+            "secondary_value": 1690,
+            "cm_emp": 4680
+          },
+          {
+            "label": "Dallas, TX",
+            "row_key": "19100",
+            "value": 0.362,
+            "secondary_value": 6200,
+            "cm_emp": 17110
+          },
+          {
+            "label": "Urban Honolulu, HI",
+            "row_key": "46520",
+            "value": 0.379,
+            "secondary_value": 830,
+            "cm_emp": 2190
+          },
+          {
+            "label": "Columbus, OH",
+            "row_key": "18140",
+            "value": 0.393,
+            "secondary_value": 1570,
+            "cm_emp": 4000
+          },
+          {
+            "label": "North Port, FL",
+            "row_key": "35840",
+            "value": 0.404,
+            "secondary_value": 630,
+            "cm_emp": 1560
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "top100_qcew_emp_sum",
+      "label": "Top-100 Metro QCEW NAICS 2362+237+2382 Emp",
+      "value": 3144958,
+      "formatted": "3,144,958",
+      "format_spec": "int",
+      "numerator": 3144958,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 annual private QCEW disclosed county sums across NAICS 2362, 237, and 2382",
+      "formula": "sum(qcew_nonres_civil_equip_emp) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "elig_nonres_per_cm",
+      "label": "Eligible-97 Nonres/Civil/Equip Emp per CM",
+      "value": 11.815,
+      "formatted": "11.81",
+      "format_spec": "float2",
+      "numerator": 3026661,
+      "denominator": 256170,
+      "sample_n": 97,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "3,026,661 QCEW workers / 256,170 May 2025 BLS CMs (97 MSAs)",
+      "formula": "sum(qcew_nonres_civil_equip_emp) / sum(cm_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-metro-nonres-per-cm.png"
+      ]
+    },
+    {
+      "id": "elig_nonres_per_sup",
+      "label": "Eligible-97 Nonres/Civil/Equip Emp per Supervisor",
+      "value": 5.9541,
+      "formatted": "5.95",
+      "format_spec": "float2",
+      "numerator": 3026661,
+      "denominator": 508330,
+      "sample_n": 97,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "3,026,661 QCEW workers / 508,330 May 2025 BLS Supervisors (97 MSAs)",
+      "formula": "sum(qcew_nonres_civil_equip_emp) / sum(super_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-metro-super-span-vs-pay.png"
+      ]
+    },
+    {
+      "id": "elig_est_to_cm",
+      "label": "Eligible-97 Cost Estimators per CM",
+      "value": 0.5978,
+      "formatted": "0.598",
+      "format_spec": "float3",
+      "numerator": 153150,
+      "denominator": 256170,
+      "sample_n": 97,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "153,150 SOC 13-1051 / 256,170 SOC 11-9021 (97 MSAs)",
+      "formula": "sum(est_emp) / sum(cm_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-estimator-scarcity-top-metros.png"
+      ]
+    },
+    {
+      "id": "top100_bps_units_sum",
+      "label": "Top-100 BPS Residential/Multifamily Permits (2025)",
+      "value": 992360,
+      "formatted": "992,360",
+      "format_spec": "int",
+      "numerator": 992360,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 Census BPS privately owned residential/multifamily units ONLY (excludes commercial permits)",
+      "formula": "sum(bps_residential_units) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "nat_cm_real_wage_chg_pct",
+      "label": "National CM Real Median Wage Change (2023-2025)",
+      "value": 3.7065,
+      "formatted": "+3.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3888.09,
+      "denominator": 104900,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-9021 real median annual wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-9021 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_super_real_wage_chg_pct",
+      "label": "National Supervisor Real Median Wage Change (2023-2025)",
+      "value": -1.4987,
+      "formatted": "-1.50%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1150.43,
+      "denominator": 76760,
+      "sample_n": 812210,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-1011 real median annual wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 47-1011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_est_emp_chg_pct",
+      "label": "National Cost Estimator Emp Growth (2023-2025)",
+      "value": 1.4708,
+      "formatted": "+1.47%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3250,
+      "denominator": 220970,
+      "sample_n": 224220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 13-1051 headcount change (220,970 to 224,220)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 13-1051",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "eligible_metro_count",
+      "label": "Eligible Top-100 U.S. MSAs (Complete Core SOCs)",
+      "value": 97,
+      "formatted": "97",
+      "format_spec": "int",
+      "numerator": 97,
+      "denominator": 100,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Excludes 3 MSAs with suppressed SOC 11-9021 employment (Miami-Fort Lauderdale-West Palm Beach, FL, Salt Lake City-Murray, UT, Bridgeport-Stamford-Danbury, CT)",
+      "formula": "count(eligibility_flag == 'eligible') in data.csv",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_qcew_2362_sum",
+      "label": "Top-100 Metro QCEW NAICS 2362 (Nonres Building) Emp",
+      "value": 623693,
+      "formatted": "623,693",
+      "format_spec": "int",
+      "numerator": 623693,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 annual private QCEW NAICS 2362 disclosed county sums",
+      "formula": "sum(qcew_2362_emp) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_qcew_237_sum",
+      "label": "Top-100 Metro QCEW NAICS 237 (Heavy/Civil) Emp",
+      "value": 685239,
+      "formatted": "685,239",
+      "format_spec": "int",
+      "numerator": 685239,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 annual private QCEW NAICS 237 disclosed county sums",
+      "formula": "sum(qcew_237_emp) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_qcew_2382_sum",
+      "label": "Top-100 Metro QCEW NAICS 2382 (Building Equip) Emp",
+      "value": 1836026,
+      "formatted": "1,836,026",
+      "format_spec": "int",
+      "numerator": 1836026,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 annual private QCEW NAICS 2382 disclosed county sums",
+      "formula": "sum(qcew_2382_emp) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_qcew_wages_sum_b",
+      "label": "Top-100 Metro QCEW NAICS 2362+237+2382 Annual Wages",
+      "value": 306667810462,
+      "formatted": "$306.67B",
+      "format_spec": "usd_b_2",
+      "numerator": 306667810462,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 total annual private wages across disclosed county QCEW cells",
+      "formula": "sum(qcew_nonres_civil_equip_wages_usd) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_bps_5plus_sum",
+      "label": "Top-100 BPS Multifamily (5+ Units) Permits (2025)",
+      "value": 371663,
+      "formatted": "371,663",
+      "format_spec": "int",
+      "numerator": 371663,
+      "denominator": 1,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 Census BPS privately owned structures with 5+ residential units",
+      "formula": "sum(bps_5plus_units) across Top 100 U.S. MSAs",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "top100_nonres_per_sup",
+      "label": "Top-100 Nonres/Civil/Equip Emp per Supervisor",
+      "value": 5.9048,
+      "formatted": "5.90",
+      "format_spec": "float2",
+      "numerator": 3144958,
+      "denominator": 532610,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "All 100 Top-100 U.S. MSAs (SOC 47-1011 is unsuppressed in all 100)",
+      "formula": "sum(qcew_nonres_civil_equip_emp) / sum(super_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "elig_cm_p75_real_avg",
+      "label": "Eligible-97 Mean CM P75 Wage (May 2023 USD)",
+      "value": 137364.73,
+      "formatted": "$137,365",
+      "format_spec": "usd",
+      "numerator": 13324379.0,
+      "denominator": 97,
+      "sample_n": 97,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Unweighted mean of May 2025 CM p75 straight-time gross wages deflated to constant May 2023 USD",
+      "formula": "mean(cm_p75_real_usd) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": []
+    },
+    {
+      "id": "elig_super_p75_real_avg",
+      "label": "Eligible-97 Mean Supervisor P75 Wage (May 2023 USD)",
+      "value": 95668.68,
+      "formatted": "$95,669",
+      "format_spec": "usd",
+      "numerator": 9279862.0,
+      "denominator": 97,
+      "sample_n": 97,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Unweighted mean of May 2025 Supervisor p75 straight-time gross wages deflated to constant May 2023 USD",
+      "formula": "mean(super_p75_real_usd) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-metro-super-span-vs-pay.png"
+      ]
+    },
+    {
+      "id": "r1_cm_ratio",
+      "label": "Highest Nonres/Civil/Equip Emp per CM (Buffalo, NY)",
+      "value": 29.17,
+      "formatted": "29.17",
+      "format_spec": "float2",
+      "numerator": 11376,
+      "denominator": 390,
+      "sample_n": 390,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Buffalo-Cheektowaga, NY: 11,376 QCEW / 390 CMs",
+      "formula": "rank_order(#1 eligible by nonres_emp_per_cm)",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-metro-nonres-per-cm.png"
+      ]
+    },
+    {
+      "id": "r1_est_ratio",
+      "label": "Lowest Estimators per CM (Austin, TX)",
+      "value": 0.329,
+      "formatted": "0.329",
+      "format_spec": "float3",
+      "numerator": 1990,
+      "denominator": 6040,
+      "sample_n": 1990,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Austin-Round Rock-San Marcos, TX: 1,990 Estimators / 6,040 CMs",
+      "formula": "rank_order(#1 lowest eligible by estimator_to_cm_ratio)",
+      "csv_file": "data.csv",
+      "csv_sha256": "89b3b6a05cc7993f98fbc150ac5805e3272c9af5ec7887403930d318253e1bc9",
+      "chart_files": [
+        "chart-estimator-scarcity-top-metros.png"
+      ]
+    },
+    {
+      "id": "nat_cm_emp_chg_pct",
+      "label": "National CM Employment Growth (2023-2025)",
+      "value": 15.5442,
+      "formatted": "+15.54%",
+      "format_spec": "signed_pct_2",
+      "numerator": 51170,
+      "denominator": 329190,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-9021 headcount (329,190 to 380,360)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 11-9021",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_super_emp_chg_pct",
+      "label": "National Supervisor Employment Growth (2023-2025)",
+      "value": 4.4751,
+      "formatted": "+4.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": 34790,
+      "denominator": 777420,
+      "sample_n": 812210,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-1011 headcount (777,420 to 812,210)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 47-1011",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_civil_emp_chg_pct",
+      "label": "National Civil Engineer Employment Growth (2023-2025)",
+      "value": 12.1634,
+      "formatted": "+12.16%",
+      "format_spec": "signed_pct_2",
+      "numerator": 39890,
+      "denominator": 327950,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2051 headcount (327,950 to 367,840)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2051",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_est_real_wage_chg_pct",
+      "label": "National Cost Estimator Real Median Wage Change (2023-2025)",
+      "value": -0.3302,
+      "formatted": "-0.33%",
+      "format_spec": "signed_pct_2",
+      "numerator": -246.79,
+      "denominator": 74740,
+      "sample_n": 224220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 13-1051 real median annual wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 13-1051 median May 2023 to May 2025 via CPI-U)",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_civil_real_wage_chg_pct",
+      "label": "National Civil Engineer Real Median Wage Change (2023-2025)",
+      "value": -0.5097,
+      "formatted": "-0.51%",
+      "format_spec": "signed_pct_2",
+      "numerator": -488.74,
+      "denominator": 95890,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2051 real median annual wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2051 median May 2023 to May 2025 via CPI-U)",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_cm_med_2025",
+      "label": "National CM Median Annual Wage (May 2025)",
+      "value": 114990,
+      "formatted": "$114,990",
+      "format_spec": "usd",
+      "numerator": 114990,
+      "denominator": 1,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross annual median wage (SOC 11-9021)",
+      "formula": "sum_filter(value_2025) for SOC_11_9021",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "c30_total_saar_m",
+      "label": "Census C30 Total Construction (Oct-26p SAAR)",
+      "value": 2215704000000.0,
+      "formatted": "$2215.70B",
+      "format_spec": "usd_b_2",
+      "numerator": 2215704000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Oct-26p total construction put in place (SAAR)",
+      "formula": "sum_filter(value_usd) for C30_TOTAL_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "c30_nonres_saar_m",
+      "label": "Census C30 Nonresidential Construction (Oct-26p SAAR)",
+      "value": 1338045000000.0,
+      "formatted": "$1338.05B",
+      "format_spec": "usd_b_2",
+      "numerator": 1338045000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Oct-26p nonresidential construction put in place (SAAR)",
+      "formula": "sum_filter(value_usd) for C30_NONRES_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "fred_2023_avg_m",
+      "label": "FRED TLPBLCONS Public Construction (2023-2025 Baseline)",
+      "value": 454364300000.0,
+      "formatted": "$454.36B",
+      "format_spec": "usd_b_2",
+      "numerator": 454364300000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2023 baseline annual average of monthly SAAR public construction spending",
+      "formula": "sum_filter(value_usd) for FRED_2023_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "fred_2025_avg_m",
+      "label": "FRED TLPBLCONS Public Construction (2025 Avg)",
+      "value": 537560100000.0,
+      "formatted": "$537.56B",
+      "format_spec": "usd_b_2",
+      "numerator": 537560100000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 annual average of monthly SAAR public construction spending",
+      "formula": "sum_filter(value_usd) for FRED_2025_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "fred_2026_avg_m",
+      "label": "FRED TLPBLCONS Public Construction (2026 Jan-Oct Avg)",
+      "value": 542923200000.0,
+      "formatted": "$542.92B",
+      "format_spec": "usd_b_2",
+      "numerator": 542923200000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2026 Jan-Oct average of monthly SAAR public construction spending",
+      "formula": "sum_filter(value_usd) for FRED_2026_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "fred_latest_m",
+      "label": "FRED TLPBLCONS Latest (2026-10-01 SAAR)",
+      "value": 550256000000.0,
+      "formatted": "$550.26B",
+      "format_spec": "usd_b_2",
+      "numerator": 550256000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED TLPBLCONS 2026-10-01 monthly SAAR",
+      "formula": "sum_filter(value_usd) for FRED_LATEST_USD",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    },
+    {
+      "id": "c30_nonres_share_pct",
+      "label": "Census C30 Nonresidential Share (Oct-26p)",
+      "value": 60.39,
+      "formatted": "60.39%",
+      "format_spec": "pct_2",
+      "numerator": 1338045.0,
+      "denominator": 2215704.0,
+      "sample_n": 100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Oct-26p SAAR: $1,338,045M nonresidential / $2,215,704M total",
+      "formula": "100 * C30_Nonresidential / C30_Total",
+      "csv_file": "macro_construction_deflators.csv",
+      "csv_sha256": "ffbdd8d942393611ddd8676aad35078d4fa3418853ebcc0f655273a81c59b8a1",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "construction managers SOC 11-9021",
+    "construction supervisors SOC 47-1011",
+    "cost estimators SOC 13-1051",
+    "BLS QCEW NAICS 2362",
+    "heavy civil NAICS 237",
+    "building equipment contractors NAICS 2382",
+    "Census BPS residential permits",
+    "OMB July 2023 CBSA"
+  ],
+  "measurement_technique": "Public-record cross-join of 2023-2025 BLS QCEW private-sector county records (NAICS 2362, 237, 2382) aggregated to OMB July 2023 baseline CBSAs with May 2025 BLS OEWS metro employment/wages, CPI-U constant-dollar deflation, and Census BPS residential/multifamily housing permits.",
+  "variable_measured": [
+    "QCEW NAICS 2362 + 237 + 2382 Employment per Construction Manager",
+    "QCEW NAICS 2362 + 237 + 2382 Employment per First-Line Supervisor",
+    "Cost-Estimator-to-Construction-Manager Ratio (SOC 13-1051 / 11-9021)",
+    "May 2025 Construction Manager & Supervisor P75 Wages in Constant May 2023 USD",
+    "Census BPS Privately Owned Residential/Multifamily Permits (Non-Commercial Context)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "top100_qcew_emp_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_nonres_civil_equip_emp"
+    },
+    {
+      "id": "top100_qcew_2362_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2362_emp"
+    },
+    {
+      "id": "top100_qcew_237_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_237_emp"
+    },
+    {
+      "id": "top100_qcew_2382_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2382_emp"
+    },
+    {
+      "id": "top100_qcew_wages_sum_b",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_nonres_civil_equip_wages_usd"
+    },
+    {
+      "id": "top100_bps_units_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "bps_residential_units"
+    },
+    {
+      "id": "top100_bps_5plus_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "bps_5plus_units"
+    },
+    {
+      "id": "eligible_metro_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "eligible"
+      }
+    },
+    {
+      "id": "elig_nonres_per_cm",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_nonres_civil_equip_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "cm_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      }
+    },
+    {
+      "id": "elig_nonres_per_sup",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_nonres_civil_equip_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "super_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      }
+    },
+    {
+      "id": "top100_nonres_per_sup",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "qcew_nonres_civil_equip_emp"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "super_emp"
+      }
+    },
+    {
+      "id": "elig_est_to_cm",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "est_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "cm_emp",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      }
+    },
+    {
+      "id": "elig_cm_p75_real_avg",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "cm_p75_real_usd",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      },
+      "denominator_spec": {
+        "op": "count",
+        "csv_file": "data.csv",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      }
+    },
+    {
+      "id": "elig_super_p75_real_avg",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "super_p75_real_usd",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      },
+      "denominator_spec": {
+        "op": "count",
+        "csv_file": "data.csv",
+        "where": {
+          "eligibility_flag": "eligible"
+        }
+      }
+    },
+    {
+      "id": "r1_cm_ratio",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "eligible"
+      },
+      "entity_column": "cbsa_code",
+      "sort_column": "nonres_emp_per_cm",
+      "target_entity": "15380",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "r1_est_ratio",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "eligible"
+      },
+      "entity_column": "cbsa_code",
+      "sort_column": "estimator_to_cm_ratio",
+      "target_entity": "12420",
+      "expected_rank": 1,
+      "descending": false
+    },
+    {
+      "id": "nat_cm_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_super_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "SOC_47_1011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "SOC_47_1011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_est_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "SOC_13_1051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "SOC_13_1051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_civil_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_cm_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_11_9021"
+        }
+      }
+    },
+    {
+      "id": "nat_super_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_47_1011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_47_1011"
+        }
+      }
+    },
+    {
+      "id": "nat_est_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_13_1051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_13_1051"
+        }
+      }
+    },
+    {
+      "id": "nat_civil_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_deflators.csv",
+        "column": "value_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "c30_total_saar_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_TOTAL_USD"
+      }
+    },
+    {
+      "id": "c30_nonres_saar_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_NONRES_USD"
+      }
+    },
+    {
+      "id": "fred_2023_avg_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "FRED_2023_USD"
+      }
+    },
+    {
+      "id": "fred_2025_avg_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "FRED_2025_USD"
+      }
+    },
+    {
+      "id": "fred_2026_avg_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "FRED_2026_USD"
+      }
+    },
+    {
+      "id": "fred_latest_m",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "FRED_LATEST_USD"
+      }
+    },
+    {
+      "id": "nat_cm_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "value_2025",
+      "where": {
+        "metric_id": "SOC_11_9021"
+      }
+    },
+    {
+      "id": "c30_nonres_share_pct",
+      "op": "sum_filter",
+      "csv_file": "macro_construction_deflators.csv",
+      "column": "real_chg_pct",
+      "where": {
+        "metric_id": "C30_NONRES_SHARE"
+      }
+    },
+    {
+      "id": "omb_msa_reconcile_top100",
+      "op": "exclusion_reconcile",
+      "scope": "omb_2023_msas",
+      "total_raw_rows": 393,
+      "included_rows": 100,
+      "target_value": 100
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "metro",
+      "scope": "top100_qcew_emp",
+      "csv_file": "data.csv",
+      "entity_column": "cbsa_title",
+      "count_column": "qcew_nonres_civil_equip_emp"
+    },
+    {
+      "dimension": "metro",
+      "scope": "top100_bps_residential",
+      "csv_file": "data.csv",
+      "entity_column": "cbsa_title",
+      "count_column": "bps_residential_units"
+    },
+    {
+      "dimension": "metro",
+      "scope": "elig_cm_emp",
+      "csv_file": "data.csv",
+      "entity_column": "cbsa_title",
+      "count_column": "cm_emp"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "bps_scope",
+      "entity": "Census BPS Residential/Multifamily Only",
+      "note": "Census Building Permits Survey (BPS) reports new privately owned residential and multifamily housing units ONLY (992,360 units in 2025 across Top 100 MSAs; 371,663 in 5+ unit structures) and excludes commercial, industrial, data-center, and public-infrastructure permits. Per Census C30 (Oct-26p), nonresidential spending accounts for 60.39% ($1,338,045M of $2,215,704M SAAR) of total construction put in place. Therefore this study pairs BPS strictly as residential context alongside BLS QCEW NAICS 2362, 237, and 2382 employment and wages."
+    },
+    {
+      "dimension": "oews_scope_and_suppression",
+      "entity": "BLS OEWS All-Industry Scope & Suppressed Cells",
+      "note": "May 2025 BLS OEWS SOC 11-9021 (Construction Managers), 47-1011 (First-Line Supervisors), 13-1051 (Cost Estimators), and 17-2051 (Civil Engineers) report all-industry employment and straight-time gross annual wages (excluding overtime, nonproduction bonuses, equity, per diem, and benefits). Three Top-100 MSAs have suppressed ('**') SOC 11-9021 employment (Miami-Fort Lauderdale-West Palm Beach, FL, Salt Lake City-Murray, UT, Bridgeport-Stamford-Danbury, CT) and are retained in data.csv with eligibility_flag='excluded_oews_emp_suppressed' rather than imputed. Because `oesm23ma.zip` returned HTTP 403 from www.bls.gov to direct automated HTTP requests, 2023-2025 OEWS comparisons use official national releases (oesm23nat.zip and oesm25nat.zip)."
+    },
+    {
+      "dimension": "qcew_disclosure",
+      "entity": "QCEW County Disclosure Coverage",
+      "note": "BLS QCEW MSA-level flat files omit 3- and 4-digit NAICS breakdowns, so NAICS 2362, 237, and 2382 totals are aggregated from private-sector (`own_code=5`) county records mapped to OMB July 2023 baseline CBSAs. Suppressed counties (`disclosure_code='N'`) are excluded from sums and tracked per metro via `qcew_estabs_coverage_pct` and `qcew_suppressed_county_cells`. 99 of 100 Top-100 MSAs range from 80.6% to 100.0% establishment coverage (Bridgeport-Stamford-Danbury, CT is 76.8% and already excluded for suppressed SOC 11-9021 employment)."
+    },
+    {
+      "dimension": "omb_vintage",
+      "entity": "OMB July 2023 vs. Sep 2018 CBSA Boundaries",
+      "note": "Between OMB September 2018 (392 MSAs) and July 2023 baseline (393 MSAs), 16 MSA codes were added, 15 were removed (including Cleveland-Elyria 17460 replaced by Cleveland 17410), and 54 were renamed. Connecticut transitioned from 8 legacy counties in 2023 baseline QCEW to 9 planning regions in 2025 QCEW. All affected metros carry explicit `omb_vintage_flag` tags in data.csv."
+    },
+    {
+      "dimension": "deflators_and_causality",
+      "entity": "Constant-Dollar Deflators & Observational Scope",
+      "note": "Metro P75 wages in `cm_p75_real_usd` and `super_p75_real_usd` are deflated from May 2025 nominal dollars to constant May 2023 dollars using BLS CPI-U CUUR0000SA0 (+5.70% from 304.127 to 321.465). FHWA NHCCI (highway-only cost index) and FRED TLPBLCONS (public construction spending) are published in `macro_construction_deflators.csv` as sector context and never applied to building-wage deflation. Cross-record staffing ratios report statistical association across public filings, not causal proof of schedule delays."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:04:32Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "3f692a149b33482f036213c51127a47781a36728c8a8b7d37bf1ace3031a9959",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-metro-construction-activity-vs-pm-superintendent-supply_verification_brief.pdf",
+    "path": "us-metro-construction-activity-vs-pm-superintendent-supply_verification_brief.pdf",
+    "sha256": "c26dff8cf7c81945ef77c1676902e6acdfa530c202735d98226ef4df7e36ecc6",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

@@ -1,0 +1,1087 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-o-ops-supply-chain-exec",
+  "slug": "us-supply-chain-logistics-plant-ops-executive-workforce",
+  "route_path": "/resources/us-supply-chain-logistics-plant-ops-executive-workforce/",
+  "title": "U.S. Supply Chain, Logistics & Plant Operations Executive Workforce",
+  "meta_title": "Supply Chain & Plant Ops Leadership | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 493, 484, and Manufacturing joined with May 2023-2025 OEWS ops manager and executive wages plus DOT BTS Freight TSI across 51 states.",
+  "dek": "Across the 2023-2025 baseline, U.S. DOT BTS Freight volume (FRED `TSIFRGHT`) averaged -0.09%. Yet over May 2023-May 2025, Transportation, Storage, and Distribution Managers (SOC 11-3071) expanded +11.27%. Industrial Production Managers (SOC 11-3051) expanded +10.48%. Over the same May 2023-May 2025 window, Chief Executives (SOC 11-1011) contracted -3.26%.",
+  "sector": "Supply Chain & Executive",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + BTS TSI + May 2023-2025 OEWS",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 493, 484, Mfg 1013)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline private-sector (`own_code=5`)"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, 5 Ops/Supply-Chain/Executive SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "fred-tsifrght",
+      "name": "U.S. DOT BTS Freight Transportation Services Index (TSIFRGHT)",
+      "url": "https://fred.stlouisfed.org/series/TSIFRGHT",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline through 2026-09-01 SA"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://fred.stlouisfed.org/series/TSIFRGHT",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions stay in data.csv; 11 (AK, DC, DE, HI, LA, MD, MT, ND, VT, WI, WY) are flagged headline_eligible='false' due to suppressed 2025 Manufacturing supersector 1013 (AK, DC, HI, LA, MD, WY), suppressed Wisconsin 11-3051, or <500 Industrial Production Managers. All suppressed cells stay blank."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+  "additional_csv_files": [
+    {
+      "path": "macro_ops_exec_2023_2025.csv",
+      "sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "label": "Download National OEWS, CPI-U, BTS Freight TSI & QCEW Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-ops-supply-chain-headcount-divergence.png",
+      "path": "chart-ops-supply-chain-headcount-divergence.png",
+      "sha256": "67247ed6b831c43583ccdf00707bce51ce5ed9d333c4e307f30331808b4c807c",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 national employment changes across Distribution and Logistics Managers, Industrial Production Managers, Logisticians, General and Operations Managers, and Chief Executives.",
+      "caption": "Figure 1. National all-industry employment change across five BLS OEWS operations, supply-chain, and executive occupations over the May 2023-May 2025 baseline window, contrasting hands-on distribution and plant leadership growth against Chief Executive contraction.",
+      "chart_data_spec": {
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "emp_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "11-3071",
+            "row_key": "11-3071",
+            "value": 11.27,
+            "secondary_value": 221180
+          },
+          {
+            "label": "11-3051",
+            "row_key": "11-3051",
+            "value": 10.48,
+            "secondary_value": 246250
+          },
+          {
+            "label": "13-1081",
+            "row_key": "13-1081",
+            "value": 9.88,
+            "secondary_value": 251040
+          },
+          {
+            "label": "11-1021",
+            "row_key": "11-1021",
+            "value": -0.14,
+            "secondary_value": 3503020
+          },
+          {
+            "label": "11-1011",
+            "row_key": "11-1011",
+            "value": -3.26,
+            "secondary_value": 204350
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-warehousing-vs-trucking-top10.png",
+      "path": "chart-warehousing-vs-trucking-top10.png",
+      "sha256": "4b6a262459225343e6b0cc5b2b2098dfdd4e9114bb512ff02ab17723afb7d9d5",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Warehousing and Storage employment against Truck Transportation employment across the top 10 U.S. states.",
+      "caption": "Figure 2. Top 10 U.S. states by combined 2025 BLS QCEW private Warehousing and Storage (NAICS 493) and Truck Transportation (NAICS 484) employment.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_493_emp",
+        "secondary_value_column": "qcew_484_emp",
+        "series": [
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 236923,
+            "secondary_value": 143472
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 175579,
+            "secondary_value": 151162
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 123481,
+            "secondary_value": 65158
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 105401,
+            "secondary_value": 65035
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 98354,
+            "secondary_value": 67783
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 80071,
+            "secondary_value": 73831
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 84730,
+            "secondary_value": 61149
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 67506,
+            "secondary_value": 51814
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 76152,
+            "secondary_value": 37424
+          },
+          {
+            "label": "Tennessee",
+            "row_key": "Tennessee",
+            "value": 53427,
+            "secondary_value": 54695
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-mfg-emp-per-plant-mgr.png",
+      "path": "chart-mfg-emp-per-plant-mgr.png",
+      "sha256": "7d89b9f784b357915ef62e3e8e3eb4b7f2dc485095e55913a7ac06e36cafa824",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of Manufacturing workers per Industrial Production Manager across the top 10 eligible U.S. states, led by Virginia at 92.01.",
+      "caption": "Figure 3. Top 10 of 40 eligible U.S. jurisdictions (disclosed 2025 BLS QCEW Manufacturing supersector and >=500 May 2025 Industrial Production Managers) ranked by Manufacturing workers per Industrial Production Manager (SOC 11-3051), against the 51.89 baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "mfg_emp_per_plant_mgr",
+        "secondary_value_column": "plant_mgr_emp_2025",
+        "series": [
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 92.01,
+            "secondary_value": 2570
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 84.68,
+            "secondary_value": 1730
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 78.51,
+            "secondary_value": 3620
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 77.15,
+            "secondary_value": 5510
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 71.86,
+            "secondary_value": 2420
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 68.59,
+            "secondary_value": 4110
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 65.93,
+            "secondary_value": 2140
+          },
+          {
+            "label": "Maine",
+            "row_key": "Maine",
+            "value": 63.76,
+            "secondary_value": 800
+          },
+          {
+            "label": "Arkansas",
+            "row_key": "Arkansas",
+            "value": 62.09,
+            "secondary_value": 2560
+          },
+          {
+            "label": "Minnesota",
+            "row_key": "Minnesota",
+            "value": 62.07,
+            "secondary_value": 5080
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "nat_dist_mgr_emp_chg_pct",
+      "label": "Dist. & Logistics Mgr Emp Chg (2023-2025)",
+      "value": 11.2687,
+      "formatted": "+11.27%",
+      "format_spec": "signed_pct_2",
+      "numerator": 22400,
+      "denominator": 198780,
+      "sample_n": 221180,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3071 (198,780 to 221,180)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 11-3071",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": [
+        "chart-ops-supply-chain-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_plant_mgr_emp_chg_pct",
+      "label": "Ind. Production Mgr Emp Chg (2023-2025)",
+      "value": 10.4805,
+      "formatted": "+10.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": 23360,
+      "denominator": 222890,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3051 (222,890 to 246,250)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 11-3051",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": [
+        "chart-ops-supply-chain-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_logistician_emp_chg_pct",
+      "label": "Logistician Emp Chg (2023-2025)",
+      "value": 9.8788,
+      "formatted": "+9.88%",
+      "format_spec": "signed_pct_2",
+      "numerator": 22570,
+      "denominator": 228470,
+      "sample_n": 251040,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 13-1081 (228,470 to 251,040)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 13-1081",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": [
+        "chart-ops-supply-chain-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_ops_mgr_emp_chg_pct",
+      "label": "General & Ops Mgr Emp Chg (2023-2025)",
+      "value": -0.1366,
+      "formatted": "-0.14%",
+      "format_spec": "signed_pct_2",
+      "numerator": -4790,
+      "denominator": 3507810,
+      "sample_n": 3503020,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-1021 (3,507,810 to 3,503,020)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 11-1021",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": [
+        "chart-ops-supply-chain-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_ceo_emp_chg_pct",
+      "label": "Chief Executive Emp Chg (2023-2025)",
+      "value": -3.2571,
+      "formatted": "-3.26%",
+      "format_spec": "signed_pct_2",
+      "numerator": -6880,
+      "denominator": 211230,
+      "sample_n": 204350,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-1011 (211,230 to 204,350)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 11-1011",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": [
+        "chart-ops-supply-chain-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_dist_mgr_real_chg_pct",
+      "label": "Dist. & Logistics Mgr Real Median Chg (2023-2025)",
+      "value": 2.2647,
+      "formatted": "+2.26%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2246.62,
+      "denominator": 99200,
+      "sample_n": 221180,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3071 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-3071 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "nat_plant_mgr_real_chg_pct",
+      "label": "Ind. Production Mgr Real Median Chg (2023-2025)",
+      "value": 1.9587,
+      "formatted": "+1.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2291.04,
+      "denominator": 116970,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3051 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-3051 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "nat_logistician_real_chg_pct",
+      "label": "Logistician Real Median Chg (2023-2025)",
+      "value": -1.9142,
+      "formatted": "-1.91%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1519.87,
+      "denominator": 79400,
+      "sample_n": 251040,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 13-1081 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 13-1081 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "nat_ceo_real_chg_pct",
+      "label": "Chief Executive Real Median Chg (2023-2025)",
+      "value": -2.0473,
+      "formatted": "-2.05%",
+      "format_spec": "signed_pct_2",
+      "numerator": -4231.41,
+      "denominator": 206680,
+      "sample_n": 204350,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-1011 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-1011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "tsi_23_25_chg_pct",
+      "label": "DOT BTS Freight TSI Change (2023-2025 Avg)",
+      "value": -0.0908,
+      "formatted": "-0.09%",
+      "format_spec": "signed_pct_2",
+      "numerator": -0.125,
+      "denominator": 137.6167,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "DOT BTS Freight TSI SA (137.6167 to 137.4917)",
+      "formula": "100 * (TSI_2025_avg - TSI_2023_avg) / TSI_2023_avg",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "us_493_emp_25",
+      "label": "NAICS 493 Warehousing Emp (2025)",
+      "value": 1901978,
+      "formatted": "1,901,978",
+      "format_spec": "int",
+      "numerator": 1901978,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 493 (0 suppressed)",
+      "formula": "sum(qcew_493_emp) across 51 juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+      "chart_files": [
+        "chart-warehousing-vs-trucking-top10.png"
+      ]
+    },
+    {
+      "id": "us_484_emp_25",
+      "label": "NAICS 484 Truck Transportation Emp (2025)",
+      "value": 1478703,
+      "formatted": "1,478,703",
+      "format_spec": "int",
+      "numerator": 1478703,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 484 (0 suppressed)",
+      "formula": "sum(qcew_484_emp) across 51 juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+      "chart_files": [
+        "chart-warehousing-vs-trucking-top10.png"
+      ]
+    },
+    {
+      "id": "q493_est_chg_pct",
+      "label": "NAICS 493 Estab Growth (2023-2025)",
+      "value": 5.8399,
+      "formatted": "+5.84%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1288,
+      "denominator": 22055,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51 juris. (22,055 to 23,343 estabs)",
+      "formula": "100 * (est_2025 - est_2023) / est_2023 for NAICS 493",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "q484_emp_chg_pct",
+      "label": "NAICS 484 Trucking Emp Change (2023-2025)",
+      "value": -4.7698,
+      "formatted": "-4.77%",
+      "format_spec": "signed_pct_2",
+      "numerator": -74064,
+      "denominator": 1552767,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51 juris. (1,552,767 to 1,478,703)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for NAICS 484",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    },
+    {
+      "id": "eligible_state_count",
+      "label": "Eligible Jurisdictions (Disclosed 1013 & >=500 Plant Mgrs)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Excludes 11 jurisdictions (AK, DC, DE, HI, LA, MD, MT, ND, VT, WI, WY)",
+      "formula": "count(headline_eligible == 'true') across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+      "chart_files": []
+    },
+    {
+      "id": "elig_mfg_per_pm",
+      "label": "Eligible-40 Mfg Workers per Plant Mgr",
+      "value": 51.8852,
+      "formatted": "51.89",
+      "format_spec": "float2",
+      "numerator": 11728129,
+      "denominator": 226040,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "11,728,129 Mfg workers / 226,040 Plant Mgrs (40 states)",
+      "formula": "sum(qcew_1013_emp) / sum(plant_mgr_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+      "chart_files": [
+        "chart-mfg-emp-per-plant-mgr.png"
+      ]
+    },
+    {
+      "id": "r1_mfg_per_pm",
+      "label": "Highest Mfg Workers per Plant Mgr (Virginia)",
+      "value": 92.01,
+      "formatted": "92.01",
+      "format_spec": "float2",
+      "numerator": 236465,
+      "denominator": 2570,
+      "sample_n": 2570,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Virginia: 236,465 Mfg / 2,570 Plant Mgrs",
+      "formula": "rank_order(#1 eligible by mfg_emp_per_plant_mgr)",
+      "csv_file": "data.csv",
+      "csv_sha256": "89434a2dccd87efb9426664680784a983a0422415b46cbbc177cfefaf9c29c16",
+      "chart_files": [
+        "chart-mfg-emp-per-plant-mgr.png"
+      ]
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_ops_exec_2023_2025.csv",
+      "csv_sha256": "d53816ac85a00fec49768de6c3bcc59bec2697f69282b08f8f6245fa86a32881",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "distribution logistics managers SOC 11-3071",
+    "industrial production managers SOC 11-3051",
+    "logisticians SOC 13-1081",
+    "chief executives SOC 11-1011",
+    "NAICS 493 warehousing",
+    "NAICS 484 trucking",
+    "BTS TSIFRGHT"
+  ],
+  "measurement_technique": "Public-record cross-join of 2023-2025 baseline BLS QCEW private state records (NAICS 493, 484, Manufacturing 1013) with U.S. DOT BTS Freight TSI, May 2023-May 2025 BLS OEWS all-industry wages, and BLS CPI-U.",
+  "variable_measured": [
+    "Manufacturing Workers per Industrial Production Manager",
+    "NAICS 493 Warehousing vs. NAICS 484 Trucking Employment",
+    "May 2023-May 2025 Ops & Executive Employment Change",
+    "CPI-U Deflated Real Median Base Wage Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "nat_dist_mgr_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_11_3071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_11_3071"
+        }
+      }
+    },
+    {
+      "id": "nat_plant_mgr_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      }
+    },
+    {
+      "id": "nat_logistician_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_13_1081"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_13_1081"
+        }
+      }
+    },
+    {
+      "id": "nat_ops_mgr_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_11_1021"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_11_1021"
+        }
+      }
+    },
+    {
+      "id": "nat_ceo_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      }
+    },
+    {
+      "id": "nat_dist_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_3071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_3071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_plant_mgr_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_logistician_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_13_1081"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_13_1081"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ceo_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_11_1011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "tsi_23_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "FRED_TSIFRGHT"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "FRED_TSIFRGHT"
+        }
+      }
+    },
+    {
+      "id": "us_493_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_493_emp"
+    },
+    {
+      "id": "us_484_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_484_emp"
+    },
+    {
+      "id": "q493_est_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "QCEW_493_US51"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "QCEW_493_US51"
+        }
+      }
+    },
+    {
+      "id": "q484_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "QCEW_484_US51"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "QCEW_484_US51"
+        }
+      }
+    },
+    {
+      "id": "eligible_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      }
+    },
+    {
+      "id": "elig_mfg_per_pm",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_1013_emp",
+        "where": {
+          "headline_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "plant_mgr_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "r1_mfg_per_pm",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "mfg_emp_per_plant_mgr",
+      "target_entity": "Virginia",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_ops_exec_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us_493_emp_25",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_493_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "us_484_emp_25",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_484_emp"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "oews_all_industry_scope",
+      "entity": "All-Industry BLS OEWS Scope",
+      "note": "BLS OEWS SOC 11-3071, 11-3051, 13-1081, 11-1021, and 11-1011 report all-industry employment and straight-time base pay across every employer sector rather than solely warehousing, trucking, or manufacturing firms. Equity, bonuses, and carried incentives are excluded from OEWS base wages."
+    },
+    {
+      "dimension": "qcew_1013_suppression",
+      "entity": "BLS QCEW Manufacturing Supersector Suppression",
+      "note": "Six jurisdictions (AK, DC, HI, LA, MD, WY) carry disclosure_code='N' in the 2025 Manufacturing supersector (QCEW code 1013) and stay blank in data.csv (never 0). Wisconsin is suppressed for SOC 11-3051. Delaware (34.8) and New Mexico (38.5) exceed EMP_PRSE 30.0 for Chief Executives (11-1011)."
+    },
+    {
+      "dimension": "cpi_missing_month",
+      "entity": "BLS CPI-U Missing October 2025 Observation",
+      "note": "The raw BLS CUUR0000SA0 JSON feed reports '-' for 2025 M10. Real wage deflation uses published May 2023 (304.127) and May 2025 (321.465) observations aligned strictly with OEWS survey months."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:49:22Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "443626e291f13cfc901c68900ae15efb400049eba0ae4fe684b7348dce904466",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-supply-chain-logistics-plant-ops-executive-workforce_verification_brief.pdf",
+    "path": "us-supply-chain-logistics-plant-ops-executive-workforce_verification_brief.pdf",
+    "sha256": "8d5959967668d00a450d0771e6734140342ca9f912d0e8f9fd1668355788890e",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

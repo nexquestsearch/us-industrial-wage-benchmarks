@@ -1,0 +1,308 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-renewable-solar-wind-workforce-vs-clean-generation",
+  "pinned_utc": "2026-12-24T00:50:36Z",
+  "public_record_only": true,
+  "cpi_u": {
+    "series_id": "CUUR0000SA0",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "qcew_221114_suppressed_2025": [
+    "AK",
+    "KS",
+    "ME",
+    "ND",
+    "NV",
+    "RI",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "qcew_221115_suppressed_2025": [
+    "AK",
+    "AR",
+    "DE",
+    "HI",
+    "MD",
+    "ND",
+    "NH",
+    "NV",
+    "PA",
+    "RI",
+    "SC",
+    "UT",
+    "VA",
+    "VT",
+    "WV"
+  ],
+  "bls_unpublished_2025_by_soc": {
+    "17-2071": [],
+    "11-9021": [],
+    "17-2141": [],
+    "49-9081": [
+      "AK",
+      "AL",
+      "AR",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "GA",
+      "HI",
+      "IL",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "NE",
+      "NH",
+      "NJ",
+      "NV",
+      "RI",
+      "SC",
+      "TN",
+      "UT",
+      "VA",
+      "VT",
+      "WI",
+      "WV"
+    ],
+    "47-2231": [
+      "AK",
+      "AL",
+      "DC",
+      "DE",
+      "ID",
+      "KY",
+      "LA",
+      "MN",
+      "MO",
+      "MS",
+      "MT",
+      "ND",
+      "NE",
+      "NH",
+      "OK",
+      "RI",
+      "TN",
+      "WV",
+      "WY"
+    ]
+  },
+  "bls_suppressed_emp_2025_by_soc": {
+    "17-2071": [],
+    "11-9021": [
+      "UT",
+      "WY"
+    ],
+    "17-2141": [
+      "AL"
+    ],
+    "49-9081": [],
+    "47-2231": [
+      "AR",
+      "CT",
+      "GA",
+      "IL",
+      "KS",
+      "SC",
+      "VA",
+      "WA"
+    ]
+  },
+  "bls_high_rse_gt_30_2025_by_soc": {
+    "17-2071": [
+      [
+        "RI",
+        33.7
+      ]
+    ],
+    "11-9021": [],
+    "17-2141": [],
+    "49-9081": [
+      [
+        "AZ",
+        46.8
+      ],
+      [
+        "KS",
+        38.5
+      ],
+      [
+        "MS",
+        45.2
+      ],
+      [
+        "ND",
+        34.5
+      ]
+    ],
+    "47-2231": [
+      [
+        "MA",
+        35.5
+      ],
+      [
+        "MD",
+        39.9
+      ],
+      [
+        "ME",
+        39.7
+      ],
+      [
+        "MI",
+        40.3
+      ],
+      [
+        "NC",
+        30.5
+      ],
+      [
+        "NY",
+        35.2
+      ],
+      [
+        "OH",
+        30.1
+      ],
+      [
+        "SD",
+        49.9
+      ],
+      [
+        "VT",
+        39.9
+      ],
+      [
+        "WI",
+        32.3
+      ]
+    ]
+  },
+  "snapshots": [
+    {
+      "source_id": "eia-923-wnd-2023-2025",
+      "provider": "eia",
+      "url": "https://api.eia.gov/v2/electricity/electric-power-operational-data/data/",
+      "retrieved_utc": "2026-12-23T19:47:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "eia_wnd_2023_2025.json",
+      "archive_sha256": "b0bb41b282e40c24931f85d8f6b031c72a4e61deef6e41cc16d40ebab8e8edfb",
+      "row_count": 168,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "EIA-923 Wind net generation 2023-2025 (sector 99)"
+    },
+    {
+      "source_id": "eia-923-sun-2023-2025",
+      "provider": "eia",
+      "url": "https://api.eia.gov/v2/electricity/electric-power-operational-data/data/",
+      "retrieved_utc": "2026-12-23T19:47:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "eia_sun_2023_2025.json",
+      "archive_sha256": "14b57628c417495075a1e1771564687fcc88159e6e8d8660b899674a1cc0f822",
+      "row_count": 188,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "EIA-923 Utility-scale Solar net generation 2023-2025 (sector 99)"
+    },
+    {
+      "source_id": "bls-qcew-2025-221114",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/221114.csv",
+      "retrieved_utc": "2026-12-23T19:47:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_221114.csv",
+      "archive_sha256": "38a93328314f891100216d27bca3ebb89b21be97a04abdf66b2e7bbc5bab2ee4",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 221114 Solar; suppressed N=9"
+    },
+    {
+      "source_id": "bls-qcew-2025-221115",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/221115.csv",
+      "retrieved_utc": "2026-12-23T19:47:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_221115.csv",
+      "archive_sha256": "da39de2228687f7ca3dee8b12d2a2437f3b25f0453acdf917f1f669f215ecec4",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 221115 Wind; suppressed N=15"
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 210,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 201,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    }
+  ]
+}

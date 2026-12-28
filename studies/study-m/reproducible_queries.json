@@ -1,0 +1,484 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-automotive-ev-plastics-manufacturing-workforce",
+  "pinned_utc": "2026-12-24T00:46:11Z",
+  "public_record_only": true,
+  "fred_ipg3361t3s": {
+    "by_yr": {
+      "1972": [
+        36.89,
+        12
+      ],
+      "1973": [
+        42.17,
+        12
+      ],
+      "1974": [
+        36.25,
+        12
+      ],
+      "1975": [
+        31.61,
+        12
+      ],
+      "1976": [
+        40.32,
+        12
+      ],
+      "1977": [
+        45.84,
+        12
+      ],
+      "1978": [
+        47.77,
+        12
+      ],
+      "1979": [
+        43.65,
+        12
+      ],
+      "1980": [
+        32.11,
+        12
+      ],
+      "1981": [
+        31.24,
+        12
+      ],
+      "1982": [
+        28.14,
+        12
+      ],
+      "1983": [
+        35.85,
+        12
+      ],
+      "1984": [
+        42.86,
+        12
+      ],
+      "1985": [
+        44.44,
+        12
+      ],
+      "1986": [
+        44.35,
+        12
+      ],
+      "1987": [
+        45.93,
+        12
+      ],
+      "1988": [
+        48.96,
+        12
+      ],
+      "1989": [
+        48.32,
+        12
+      ],
+      "1990": [
+        45.34,
+        12
+      ],
+      "1991": [
+        43.25,
+        12
+      ],
+      "1992": [
+        49.1,
+        12
+      ],
+      "1993": [
+        54.19,
+        12
+      ],
+      "1994": [
+        62.2,
+        12
+      ],
+      "1995": [
+        63.95,
+        12
+      ],
+      "1996": [
+        64.39,
+        12
+      ],
+      "1997": [
+        69.39,
+        12
+      ],
+      "1998": [
+        73.01,
+        12
+      ],
+      "1999": [
+        80.89,
+        12
+      ],
+      "2000": [
+        80.25,
+        12
+      ],
+      "2001": [
+        73.46,
+        12
+      ],
+      "2002": [
+        80.83,
+        12
+      ],
+      "2003": [
+        83.39,
+        12
+      ],
+      "2004": [
+        83.84,
+        12
+      ],
+      "2005": [
+        84.36,
+        12
+      ],
+      "2006": [
+        83.12,
+        12
+      ],
+      "2007": [
+        82.25,
+        12
+      ],
+      "2008": [
+        66.6,
+        12
+      ],
+      "2009": [
+        48.56,
+        12
+      ],
+      "2010": [
+        64.55,
+        12
+      ],
+      "2011": [
+        70.66,
+        12
+      ],
+      "2012": [
+        78.53,
+        12
+      ],
+      "2013": [
+        83.99,
+        12
+      ],
+      "2014": [
+        91.54,
+        12
+      ],
+      "2015": [
+        95.99,
+        12
+      ],
+      "2016": [
+        97.16,
+        12
+      ],
+      "2017": [
+        95.12,
+        12
+      ],
+      "2018": [
+        99.27,
+        12
+      ],
+      "2019": [
+        96.65,
+        12
+      ],
+      "2020": [
+        83.36,
+        12
+      ],
+      "2021": [
+        88.91,
+        12
+      ],
+      "2022": [
+        100.0,
+        12
+      ],
+      "2023": [
+        105.31,
+        12
+      ],
+      "2024": [
+        99.84,
+        12
+      ],
+      "2025": [
+        97.18,
+        12
+      ],
+      "2026": [
+        99.63,
+        11
+      ]
+    },
+    "last_date": "2026-11-01",
+    "last_val": 100.66,
+    "sha256": "1f59e5c610564da056661568638cb072cd274879d12bfef4cc503d5fea3bef58",
+    "filename": "fred_ipg3361t3s.csv"
+  },
+  "cpi_u": {
+    "series_id": "CUUR0000SA0",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "qcew_3361_suppressed_2025": [
+    "AZ",
+    "CT",
+    "ID",
+    "KS",
+    "LA",
+    "MA",
+    "MN",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NM",
+    "OK",
+    "OR",
+    "SD",
+    "UT",
+    "VT",
+    "WA",
+    "WV",
+    "WY"
+  ],
+  "qcew_3363_suppressed_2025": [
+    "AK",
+    "DE",
+    "HI"
+  ],
+  "qcew_3261_suppressed_2025": [
+    "AK",
+    "HI",
+    "MT",
+    "ND",
+    "NM",
+    "RI",
+    "VT",
+    "WY"
+  ],
+  "bls_unpublished_2025_by_soc": {
+    "17-2041": [
+      "DC",
+      "HI",
+      "ME",
+      "SD",
+      "VT",
+      "WY"
+    ],
+    "17-2141": [],
+    "17-2112": [],
+    "51-4081": [
+      "AK",
+      "DC",
+      "DE",
+      "HI",
+      "MT",
+      "NM"
+    ],
+    "51-4072": [
+      "AK",
+      "DC"
+    ]
+  },
+  "bls_suppressed_emp_2025_by_soc": {
+    "17-2041": [
+      "AK",
+      "UT"
+    ],
+    "17-2141": [
+      "AL"
+    ],
+    "17-2112": [],
+    "51-4081": [
+      "NV"
+    ],
+    "51-4072": []
+  },
+  "bls_high_rse_gt_30_2025_by_soc": {
+    "17-2041": [
+      [
+        "AZ",
+        39.2
+      ],
+      [
+        "IN",
+        31.0
+      ],
+      [
+        "MS",
+        38.3
+      ],
+      [
+        "VA",
+        34.7
+      ],
+      [
+        "WI",
+        30.7
+      ]
+    ],
+    "17-2141": [],
+    "17-2112": [],
+    "51-4081": [
+      [
+        "ID",
+        33.4
+      ],
+      [
+        "TN",
+        38.2
+      ],
+      [
+        "WY",
+        37.7
+      ]
+    ],
+    "51-4072": [
+      [
+        "VT",
+        44.1
+      ]
+    ]
+  },
+  "snapshots": [
+    {
+      "source_id": "fred-ipg3361t3s",
+      "provider": "fred",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPG3361T3S",
+      "retrieved_utc": "2026-12-23T19:42:00Z",
+      "calendar_type": "CY",
+      "seasonality": "SA",
+      "archive_path": "fred_ipg3361t3s.csv",
+      "archive_sha256": "1f59e5c610564da056661568638cb072cd274879d12bfef4cc503d5fea3bef58",
+      "row_count": 55,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Latest 2026-11-01 = 100.66"
+    },
+    {
+      "source_id": "bls-qcew-2025-3361",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/3361.csv",
+      "retrieved_utc": "2026-12-23T19:42:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_3361.csv",
+      "archive_sha256": "526dc22a58e2e726b6ea2c444a7383a62df73ede9e93e17ddf4bcf4c9828c857",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 3361; suppressed N=20"
+    },
+    {
+      "source_id": "bls-qcew-2025-3363",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/3363.csv",
+      "retrieved_utc": "2026-12-23T19:42:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_3363.csv",
+      "archive_sha256": "75857dd562f5114be89b338d57caf477a8f776b45d6807c0d954aa0001f4ff29",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 3363; suppressed N=['AK', 'DE', 'HI']"
+    },
+    {
+      "source_id": "bls-qcew-2025-3261",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/3261.csv",
+      "retrieved_utc": "2026-12-23T19:42:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_3261.csv",
+      "archive_sha256": "3693742d425b0dc94f05e5afa6001bb814d982e0360a5b48eac22ca5339787d6",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 3261; suppressed N=8"
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 241,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 240,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    }
+  ]
+}

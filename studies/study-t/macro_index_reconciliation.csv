@@ -1,0 +1,15 @@
+record_type,key,label,pillar,source_study,observed_states,missing_states,cohort_median_score,leader_score,cohort_mean_raw,notes
+pillar_profile,PILLAR_CONSTRUCTION,Construction Pillar,construction,composite_2_sub_indicators,40,0,47.66,87.89,47.16,Equal one-quarter pillar weight; leader is Iowa.
+pillar_profile,PILLAR_ENGINEERING,Engineering Pillar,engineering,composite_2_sub_indicators,40,0,53.89,56.94,50.98,Equal one-quarter pillar weight; leader is Iowa.
+pillar_profile,PILLAR_MANUFACTURING,Manufacturing Pillar,manufacturing,composite_2_sub_indicators,40,0,50.55,75.91,51.85,Equal one-quarter pillar weight; leader is Iowa.
+pillar_profile,PILLAR_ENERGY,Energy Pillar,energy,composite_2_sub_indicators,40,0,49.5,93.0,49.33,Equal one-quarter pillar weight; leader is Iowa.
+sub_indicator,SUB_C1,Nonres workers per Architect,construction,us-architecture-licensing-vs-commercial-building-activity,46,5,50.0,100.0,11.47,Direction: higher=tighter.
+sub_indicator,SUB_C2,Water grants per Civil Eng (USD),construction,us-water-infrastructure-funding-vs-environmental-civil-engineers,51,0,50.0,100.0,43916.8,Direction: higher=tighter.
+sub_indicator,SUB_E1,DoD+NASA awards per IE (USD),engineering,aerospace-defense-federal-awards-vs-engineering-workforce,51,0,50.0,100.0,559529.71,Direction: higher=tighter.
+sub_indicator,SUB_E2,Eng Mgr med / EE P90 ratio (inverted),engineering,us-executive-search-technical-leadership-pay-compression,49,2,50.0,100.0,1.0,Direction: lower=tighter (inverted).
+sub_indicator,SUB_M1,Real Mfg GDP per IE (USD),manufacturing,manufacturing-capex-vs-controls-automation-workforce,51,0,50.0,100.0,7930373.14,Direction: higher=tighter.
+sub_indicator,SUB_M2,Fab/Machinery workers per Welder,manufacturing,us-welding-cnc-machining-skilled-trades-pay-vs-industrial-demand,48,3,50.0,100.0,6.21,Direction: higher=tighter.
+sub_indicator,SUB_P1,Net gen MWh per Electrical Eng,energy,energy-industrial-process-engineering-workforce-bottlenecks,51,0,50.0,100.0,33406.72,Direction: higher=tighter.
+sub_indicator,SUB_P2,Wind + Solar grid share (%),energy,us-renewable-solar-wind-workforce-vs-clean-generation,51,0,50.0,100.0,17.79,Direction: higher=tighter.
+composite_summary,COMPOSITE_INDEX,Composite Pressure Index (Eligible Cohort),all_4,studies_c_e_g_h_i_j_p_s,40,11,49.82,78.44,49.83,Equal-pillar vs equal-sub-indicator max rank shift = 3.
+sensitivity_check,WEIGHTING_SENSITIVITY,Max Rank Shift (Equal-Pillar vs. Equal-Sub-Indicator),all_4,studies_c_e_g_h_i_j_p_s,40,11,49.82,3,3,Maximum absolute rank movement between equal-pillar and flat equal-sub-indicator weighting.

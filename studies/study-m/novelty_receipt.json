@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-automotive-ev-plastics-manufacturing-workforce",
+  "topic_title": "U.S. Automotive Parts and Plastics Manufacturing Output vs. Engineering and Molding Workforce by State",
+  "sector": "Manufacturing",
+  "checked_utc": "2026-12-24T00:42:39Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+    "NAICS 3363 3261 employment state wages molding operators",
+    "EV automotive assembly plant hiring mechanical industrial engineer pay"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "BLS QCEW NAICS 3361 3363 3261 automotive plastics",
+    "FRED IPG3361T3S motor vehicles and parts industrial production",
+    "May 2025 BLS OEWS 17-2141 17-2112 17-2041 51-4072",
+    "BLS CPI-U CUUR0000SA0 constant dollar wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 24,
+  "max_overlap_score": 0.0833,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing industry lost 2,000 jobs in April: BLS - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZLUzFqMGRuVTFWVGJqNWs1YUdheEZ2eGZYbTFRajAwVnRpcDh3RGJ0QUFadUUyM2h5UE9lOEowVldkWlVCOUpVS00tQ0cwbzFOVGR1cXozcGE3d3JVUUFOcmRwbk0yV0J6QjZ4Zm5ENEgzZWJ0el95V1FtS2Njc1ZSLWdwMXZ0WmxlX3VaZVpRTEsyaHVDYWJySGU5Z1VQc0FzWUhucXczUkhiX2ZOS0l4NGlIQQ?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Mon, 11 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0833,
+      "matched_join_anchors": 3,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "Auto plants grew their workforces after transitioning to electric vehicle production - Michigan Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFBnLVZ5RmxkSHQ5WWRaSHdhZlZRYmNxYVBiaHpoWktpRi00ZWtwenUyTHV4elZKNmltVzUzaTlKSVdjUnIwWml6QjNSWjQtM3ItRXdtdkl6aUxmYzl4cE9wR3FGak1CZVpPN1FuVjJLRTQwamVBRFFIeVdiLUt4aUxyUmQ5eDBBakxCRFFnYjlrQzJpYmM1SGNWaVZjNDZUWVN5LUJiLU1pNXFodnlYNTh0MmVXVkt0aWtKMkxJcw?oc=5",
+      "source": "Michigan Engineering News",
+      "published": "Tue, 17 Sep 2024 07:00:00 GMT",
+      "overlap_score": 0.0833,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "Optimizing assembly line productivity in passenger car manufacturing: a comprehensive review with evidence from the Pune automotive region - Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjJCa0kxa3lISGxXY2wyN1BSN081OWpwLWhURHRIVkpuMkNUalZ0NW1uRU91eVBISjhOT2ZCYXN1LUJMWUZJZFBXcDhzcUV0VEdZWGR2VGVuc2RMM1V6SFQ0enhlcHlpejFQc0ozNmlpRU9BaWdGcjBkYzJlOTg5d3RIbGxMbC1DaFIzeU1WOEtyeWZZZE5fcV9kWHRLX0ctOWc?oc=5",
+      "source": "Frontiers",
+      "published": "Tue, 07 Apr 2026 20:11:32 GMT",
+      "overlap_score": 0.0833,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "European automotive industry: What it takes to regain competitiveness - McKinsey & Company",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT3hfaGl6LWZxSFFtZzhaOWE3WFhjTlZYamp5YjhJZjJkX1RnM3RwRk00QXRab0pyMklhNE81cjZTQ2tNN0NiQjNJdGhYc1ZVcHBfXzg5Sjl2bXZCdHBDNXhZdWducmctNnJ4MFUzcVltNXJsTTZ3azN0Q1JsU214LUlXSVNkeXRvRS1XMFg5bGNCc3F0SHBjeVI5dXl3c183ek0zM0tjVVc1dFZvOXJNckpMSjhxYnkyUmk5VlM1Q2M2T0ZVcDdyMU52QzJ0d3p0YWo2dEhtQ0g?oc=5",
+      "source": "McKinsey & Company",
+      "published": "Mon, 10 Mar 2025 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "EV Workforce Myth-Busting - National Governors Association",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nOVFweE4zZWJCVkJkbnlFWnc3Z0IxTWVyTXM1ZlE5LTZzVnZ5Wl9aOUNEUGgxMXVsaTM2Vko3SlZzVnlwWmVmVVR4ck02aHByeE45U0FMY0pMd1dBVi1fUVRnR2pVcWljWEFZ?oc=5",
+      "source": "National Governors Association",
+      "published": "Tue, 30 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Engineering Employment Surges in Job Openings and Premium Salaries - Design News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2IxODZfTmNadUNaMC1UU3VoWmpSUldGMGhEU0l5YjcweVVWd0NfVEpaZHlzUTYxUGJYNTMxMVgxRFNvLVRaQU53VnhlY2w3bENzT1ptTjR0VXY2ZE4tRUc3OHBKLUtBR1VsRkJOWV9wc3ZVMWF6QUl4UUFFYTlveEFIRU1vVUlNS3BTWU1DSHNFX0U3Mm1VQkpDdjlTNHpBM24zTA?oc=5",
+      "source": "Design News",
+      "published": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing PMI\u00ae at 55.6%; July 2026 ISM\u00ae Manufacturing PMI\u00ae Report - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTm9EdnQ1V1kxcWhCM1d3aW5wUVNUVnZ2R1B2UDc0S0lVNWIycFdNRlZ2X2FzUEN6QjlraXRFS0JSS3VqekJJaWdCSFRyUW54TXBWcmk2OHdMdUpOcTB2Z1B3VDNSa0hkR0ZJRFhzOHdhWG9lc1dsZTlQWVVkTVBnaFNGdkhTaTlMdWZhOERWbFdPUHZLNGh0cFhyRmh6WlNfaXJWRUtSbHNoRzVMellVbEVMLUxlOXVzbkJ4SA?oc=5",
+      "source": "PR Newswire",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing employment bounces back in March, adding 15K jobs - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZjB6YnpWeXRzcjNHYm4xNU9XRG9kUjBJdGUwZ0s5TE5pZ1hjcE9zelYwbUxUVkVxbFFPN19raHpVcS0yN2dUR09QOGtiR01hb3ZUVjdqZHpfaDM5ZWVQc2drVTFiTWZES2dWdEUyR2EzUW42ZHpwckFYOTRqdjJkT3JqVENNREZoanhPaEhEVGdLdDdfN0RWcFJiLTJrREFKOU1CN0tNQ1FXTzBsLWFkaEZqVUQzN3BYNjFR?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 03 Apr 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing industry added 19K jobs in October - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmxIN2dOSTdtMGdaaF9CLWJQcWo2VG5YQzI4YnlEeUp3TnNsRndPMEgzcGFIcHBFOXlKSWlTMl9HN2Z0ODF3WWxVRkJVbko0czJWZWZJMHY2ZmRGWUFvMWN2UzlMQ2ZhZTNUVUtjQW11Y1BiYkljZ0tQSUpzcjR3YUJRWU5hamlkMkR0TnZMQjlNbHZoY1BrZ0FaRXJqWXctYUVWX2xoNF84NEFXUUprNGxpSnI?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing industry adds 9K jobs in September - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1Z0clFMcXA0a1hDRlJraTA5Z2JVTHlFbGYtbUVZUUJjQ2t0ZUtyZ21DZDJvNWpKRFZOWDBLdHk1SmQ1a29TU1RDWVJDLXFIQzNjMTVpSDJMdXY4UWRKUjJlOGpJNi1mVnU5OWpwSXBFN25KSzNibjJXTDdicFYzb2tJU29PVVkxZWstRlRJX2hXY2VpRENxRldyRWtsLWRreGRSdzN3TlAtdldCVjZJRDQyaw?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing industry gained 3,000 jobs in June - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPem8tTDg1VWg2OGdoYUVFb0xCb0IyX0ZtcmpHRUl3NWxabWNKQTR6R0ZfX056c0xtS1psZ3RzcEY3aUktdWc2Z09UeDhWU2tlTzhRLTJlbWFvRjdVb1lRdkdPSFdiMDhDQnVtM25CUFBNTzdfdXZENUF3d1FSeVBGejlkV2UtaGdSQWlpX0pQdzlpLWdqV0NfRmpGSm5oUUVGVHlLbXVR?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Manufacturing jobs continue upwards, adding 5,000 jobs in July - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjE2Q3RXUThXVHUwMGZmaW9VS2JuOUladFhkdUk1OWZhZ1ktT2RTdllsLUVqMDByeEE2SVYxQ1p4cW1md1ZOYVdob0s2blZQU0xxVzFWVGRFZ0dpSHduUUpQVUp4WjBtajhZZ2N1ajBOanFQT0JBNWZvMV9nVS11eXdyVlRCa0tSaXJudkJ5bzNBcmUzN19WbFZDcWhUclNZX2QzOVRQNA?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US automotive plastics manufacturing engineering workforce BLS 2025 2026",
+      "title": "Producing the goods of the future: Job opportunities in manufacturing : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Z1IzMjJydy11R3RRQVdJM1BlTXg4M2xfSWNUVDFuVmY3YU1SMjJlVWNqZGUxWk1ORWJGUWk1TXZGeEcwdWF3MzZHUnlIRXBtcHBXN29Xd1o4dkVWMTR2VVBYdWVVcnhDMHk5MHdVX0dTdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 26 May 2026 16:37:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "Top Career Opportunities After an Automobile Engineering Course in India - LPU",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnhZR3BTUjUxZ2ExbC11YnBlNFdxTWVXcnlMekVubmJfd0VyTlNxT1JkUUVxUWtHWTQtYXM3Q1p1Nzg5VVRoaTFCb1pTc3EyanlDdEUyaDJRbWtkV3dUWGM0QnVZclZhRmR4TDJsQy1PUHluVG1yRWZINUstelg1SkNkYzJpVmhObTBjQUlOcU1LOGEyMGc?oc=5",
+      "source": "LPU",
+      "published": "Wed, 13 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0417,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "EV automotive assembly plant hiring mechanical industrial engineer pay",
+      "title": "19,000 Jobs Expected in Telangana as MEIL Signs EV, Charger and Pumped Storage Deals - Metaintro",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObGtGTXNMcmFqVG5uM3hEdlFWaUtfdVFwRTZNZVE2dS1YS0ZreTR6NWxkUHJrdnZlRkUtc0ZvNmdhUV81Z2hvcDFQdnFyX1ZKNXczMDVZYmU4eDhEWjNLTUp3a3hlUF9wVjE3eEdjRUlvSVBJZm04UU5oMEJsemw5c2twcXo1V2RoWEE?oc=5",
+      "source": "Metaintro",
+      "published": "Tue, 08 Dec 2026 09:00:28 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins BLS QCEW private NAICS 3361 (motor vehicle assembly), 3363 (motor vehicle parts), and 3261 (plastics products) establishments and employment (2023 baseline and 2025), FRED IPG3361T3S motor vehicles and parts industrial production (2021 to Nov 2026), and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated straight-time wages across SOC 17-2141, 17-2112, 17-2041, and 51-4072.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "54ebe5009cdd2628b76d8dcdaf0ad66b5e2fd743d649cf385b5a90d9610f93e1"
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-infrastructure-construction-cost-inflation-vs-workforce-wages",
+  "verified_utc": "2026-12-24T01:50:52Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-construction-pay-spread.png": "2452ed2a2e020c5eb61501ff50b4fc6117915fec019c3b139d8ac1c56e927e06",
+    "chart-nhcci-inflation-2021-2026.png": "4ece148fe57ec707ddf978aa763d914d162d9c34e51740e7fd3feadcddeddb18",
+    "chart-nonres-workers-per-eng-cm.png": "2ab4f59e95e2b842f3fcaf24a2d0d40cbd74963fe839d54d184a76e04ab4acc6",
+    "data.csv": "6d5087edcf9e87fc0ab257c7af6fc5f4cb722e8cd7a09929f8ed5502392df578",
+    "index.html": "66fce67639c5bb9ce8e09e5eb9b3f9fce1bcbd94b370d0e160d8cc5c9a52ca98",
+    "macro_construction_inflation_reconciliation.csv": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+    "novelty_receipt.json": "f4e7fe0318912de1278bfd57e172de41f572ba4df10435557ffd2fc146298ebc",
+    "reproducible_queries.json": "80eb6b94aceba46eb234bdc0a31fcc4247ed843947c9ab7a15d05be7898e7ceb",
+    "research_manifest.json": "bfce068ae82c93645deb9c6b0acb441e86826e17ea763e92e031320a947e83f2",
+    "study.md": "7a920a97754b89e0f6b8fd31a0ce0cce4a4748776225c21e8feffbe66177faad",
+    "us-infrastructure-construction-cost-inflation-vs-workforce-wages_verification_brief.pdf": "b5983930bd9fe68884f572c1208d6fc63ebe61190a9d64f8513d9fe96889e8c2"
+  },
+  "bundle_sha256": "f7132d87d2f220c4ee63d6a5e41c85f0ac56d7db3265ffe5d357cb3641c098f4",
+  "passed": true,
+  "receipt_sha256": "309ce7a913901300be3bcc3e3bf6dd8d804e339b5d305f6ccbe589356a0e6888"
+}

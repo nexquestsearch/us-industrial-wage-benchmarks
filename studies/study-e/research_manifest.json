@@ -1,0 +1,1596 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-e-energy-industrial-process-engineering-workforce-bottlenecks",
+  "slug": "energy-industrial-process-engineering-workforce-bottlenecks",
+  "route_path": "/resources/energy-industrial-process-engineering-workforce-bottlenecks/",
+  "title": "U.S. Energy Output, Refining Capacity, and Process Engineering Workforce",
+  "meta_title": "Energy Output vs. Process Engineers | NexQuest",
+  "meta_description": "EIA-923 2025 generation, 2026 refinery capacity, SEDS energy totals, QCEW sectors, and May 2023-2025 BLS OEWS pay across 5 core engineering SOCs.",
+  "dek": "U.S. net electricity generation rose +5.78% from the 2023 baseline (EIA-923) to 4,425,028,526 MWh in 2025. Texas and Louisiana hold 50.33% of 2026 U.S. refining capacity (18,160,493 B/CD, 18,160,493 B/CD). Over May 2023 to May 2025, Chemical Engineers (SOC 17-2041) changed -0.33% in headcount across 21,140 to 21,070 workers while posting +5.53% real median wage growth ($112,100 baseline, CPI-U deflated).",
+  "sector": "Energy",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "EIA-923 (2023-2025) + EIA Refining (2026) + SEDS (2024) + BLS QCEW/OEWS (2023-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "eia-923-elec-gen",
+      "name": "EIA-923 Electric Power Operational Data (2023-2025)",
+      "url": "https://www.eia.gov/electricity/data/state/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Annual 2023-2025 (51/51 U.S. jurisdictions)"
+    },
+    {
+      "id": "eia-refinery-cap1-2026",
+      "name": "EIA Refinery Capacity Report (2026, Process 8D0/8O0)",
+      "url": "https://www.eia.gov/petroleum/refinerycapacity/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2026 operable crude distillation capacity (B/CD)"
+    },
+    {
+      "id": "eia-seds-2024",
+      "name": "EIA State Energy Data System (SEDS, TEPRB & TEICB 2024)",
+      "url": "https://www.eia.gov/state/seds/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2024 Billion Btu (51/51 U.S. jurisdictions)"
+    },
+    {
+      "id": "bls-qcew-energy-process",
+      "name": "BLS QCEW Private NAICS 211, 324, 325, 2211 (2023 & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 to May 2025 state and national releases"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.eia.gov/electricity/data/state/",
+    "https://www.eia.gov/petroleum/refinerycapacity/",
+    "https://www.eia.gov/state/seds/",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 39,
+  "exclusion_ledger": [
+    {
+      "reason": "below_1000_ee_floor",
+      "label": "Small-Workforce Jurisdictions (<1,000 BLS EEs)",
+      "dropped_count": 12,
+      "scope": "headline_cohort",
+      "notes": "12 jurisdictions (AK, AR, DC, DE, LA, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS Electrical Engineers (17-2071) or above 30% relative standard error (RI 33.7%) and are excluded from the 39-state ranking while retained in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+  "additional_csv_files": [
+    {
+      "path": "macro_energy_reconciliation.csv",
+      "sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "label": "Download EIA Macro, QCEW 4-Sector & 5-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-refining-capacity-top10.png",
+      "path": "chart-refining-capacity-top10.png",
+      "sha256": "d0f80818a53b2bf92d62d2bc00055743a41684e17329b464f01485bb59bbf816",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by 2026 EIA operable crude distillation capacity, led by Texas at 6,134,650 B/CD, Louisiana at 3,005,373 B/CD, and California at 1,499,171 B/CD.",
+      "caption": "Figure 1. Top 10 U.S. states by 2026 EIA operable atmospheric crude distillation capacity (barrels per calendar day, B/CD), showing Texas (33.78%) and Louisiana (16.55%) combining for 50.33% of total U.S. capacity (18,160,493 B/CD across 130 operable refineries).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "refinery_bcd_2026",
+        "secondary_value_column": "operable_refineries_2026",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 6134650,
+            "secondary_value": 34
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 3005373,
+            "secondary_value": 15
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 1499171,
+            "secondary_value": 12
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 1053023,
+            "secondary_value": 4
+          },
+          {
+            "label": "Washington",
+            "row_key": "Washington",
+            "value": 648200,
+            "secondary_value": 5
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 606600,
+            "secondary_value": 4
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 543800,
+            "secondary_value": 5
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 471700,
+            "secondary_value": 2
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 467000,
+            "secondary_value": 3
+          },
+          {
+            "label": "Minnesota",
+            "row_key": "Minnesota",
+            "value": 440000,
+            "secondary_value": 2
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-energy-gen-per-ee.png",
+      "path": "chart-energy-gen-per-ee.png",
+      "sha256": "6ae3ecfbeaf98cac9639afb4955a4763eb0188d62fb4e8840d6399c36073c8d8",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of 2025 EIA-923 net electricity generation MWh per May 2025 BLS Electrical Engineer across 39 eligible states.",
+      "caption": "Figure 2. Top 10 eligible U.S. states (>=1,000 May 2025 BLS Electrical Engineers, EMP_PRSE <=30%; n=39) ranked by 2025 EIA-923 net electricity generation (MWh) per May 2025 all-industry Electrical Engineer (SOC 17-2071), against the 21,068.2 MWh/EE cohort baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "elec_gen_mwh_per_ee",
+        "secondary_value_column": "soc_17_2071_emp",
+        "series": [
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 69406.5,
+            "secondary_value": 1130
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 58206.8,
+            "secondary_value": 1280
+          },
+          {
+            "label": "Kentucky",
+            "row_key": "Kentucky",
+            "value": 48294.4,
+            "secondary_value": 1540
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 43218.6,
+            "secondary_value": 2080
+          },
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 41084.3,
+            "secondary_value": 1100
+          },
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 37555.0,
+            "secondary_value": 1060
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 35254.1,
+            "secondary_value": 6970
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 35132.0,
+            "secondary_value": 5460
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 31085.8,
+            "secondary_value": 4600
+          },
+          {
+            "label": "South Carolina",
+            "row_key": "South Carolina",
+            "value": 29783.1,
+            "secondary_value": 3490
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-process-eng-pay-spread.png",
+      "path": "chart-process-eng-pay-spread.png",
+      "sha256": "a01c275c00d414c1e0bf9ffeb0636942d48b815381dc6e3918da7e2b0e314de8",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 annual wages across Petroleum ($144,910 / $253,200), Chemical ($125,040 / $182,880), Electrical ($120,630 / $184,300), Mechanical ($104,110 / $164,340), and Industrial Engineers ($102,440 / $159,860).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across all 5 core energy and industrial process engineering SOC codes.",
+      "chart_data_spec": {
+        "csv_file": "macro_energy_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Petroleum Engineers",
+            "row_key": "Petroleum Engineers",
+            "value": 144910.0,
+            "secondary_value": 253200.0
+          },
+          {
+            "label": "Chemical Engineers",
+            "row_key": "Chemical Engineers",
+            "value": 125040.0,
+            "secondary_value": 182880.0
+          },
+          {
+            "label": "Electrical Engineers",
+            "row_key": "Electrical Engineers",
+            "value": 120630.0,
+            "secondary_value": 184300.0
+          },
+          {
+            "label": "Mechanical Engineers",
+            "row_key": "Mechanical Engineers",
+            "value": 104110.0,
+            "secondary_value": 164340.0
+          },
+          {
+            "label": "Industrial Engineers",
+            "row_key": "Industrial Engineers",
+            "value": 102440.0,
+            "secondary_value": 159860.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "us_gen_2025_mwh",
+      "label": "U.S. Net Generation (2025)",
+      "value": 4425028525.96,
+      "formatted": "4,425,028,526",
+      "format_spec": "int",
+      "numerator": 4425028525.96,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA-923 all sectors, all fuels (51/51)",
+      "formula": "EIA_923_GEN_US (MWh)",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "us_gen_chg_23_25_pct",
+      "label": "U.S. Power Gen (2023-2025)",
+      "value": 5.7792,
+      "formatted": "+5.78%",
+      "format_spec": "signed_pct_2",
+      "numerator": 241758046.96000004,
+      "denominator": 4183270479.0,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA-923 net MWh change vs 2023 baseline",
+      "formula": "(2025 - 2023) / 2023",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "us_refinery_bcd_2026",
+      "label": "U.S. Refining Capacity (2026)",
+      "value": 18160493,
+      "formatted": "18,160,493",
+      "format_spec": "int",
+      "numerator": 18160493,
+      "denominator": 1,
+      "sample_n": 130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Atmospheric crude distillation B/CD",
+      "formula": "EIA 8D0 B/CD (130 refineries)",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": [
+        "chart-refining-capacity-top10.png"
+      ]
+    },
+    {
+      "id": "tx_la_refinery_share_pct",
+      "label": "TX + LA Refining Share (2026)",
+      "value": 50.33,
+      "formatted": "50.33%",
+      "format_spec": "pct_2",
+      "numerator": 9140023,
+      "denominator": 18160493,
+      "sample_n": 130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Combined TX+LA share of 18.16M B/CD",
+      "formula": "(TX + LA) / US 8D0 B/CD",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": [
+        "chart-refining-capacity-top10.png"
+      ]
+    },
+    {
+      "id": "major_cohort_gen_per_ee",
+      "label": "39-State Gen MWh per EE",
+      "value": 21068.2,
+      "formatted": "21,068.2",
+      "format_spec": "float1",
+      "numerator": 4038556635,
+      "denominator": 191690,
+      "sample_n": 39,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "39 states (>=1k EEs, RSE<=30%)",
+      "formula": "sum(MWh) / sum(EE) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": [
+        "chart-energy-gen-per-ee.png"
+      ]
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "label": "Chem Eng Emp (May 2023-25)",
+      "value": -0.3311,
+      "formatted": "-0.33%",
+      "format_spec": "signed_pct_2",
+      "numerator": -70,
+      "denominator": 21140,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023-2025 BLS OEWS national",
+      "formula": "SOC 17-2041 emp % chg",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2041_real_wage_chg_pct",
+      "label": "Chem Eng Real Wage (May 23-25)",
+      "value": 5.5273,
+      "formatted": "+5.53%",
+      "format_spec": "signed_pct_2",
+      "numerator": 6196.05,
+      "denominator": 112100,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "SOC 17-2041 real median (CPI-U +5.70%)",
+      "formula": "deflate_real (CPI-U)",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": [
+        "chart-process-eng-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2171_emp_chg_pct",
+      "label": "Pet Eng Emp (May 2023-25)",
+      "value": -11.4272,
+      "formatted": "-11.43%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2330,
+      "denominator": 20390,
+      "sample_n": 18060,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023-2025 BLS OEWS national",
+      "formula": "SOC 17-2171 emp % chg",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2041_med_2025",
+      "label": "Chemical Engineer Median Annual Wage (May 2025)",
+      "value": 125040,
+      "formatted": "$125,040",
+      "format_spec": "usd",
+      "numerator": 125040,
+      "denominator": 1,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross median (SOC 17-2041)",
+      "formula": "sum_filter(median_2025) for SOC_17_2041",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": [
+        "chart-process-eng-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2041_nom_wage_chg_pct",
+      "label": "Chemical Engineer Nominal Median Wage Growth (2023-25)",
+      "value": 11.5433,
+      "formatted": "+11.54%",
+      "format_spec": "signed_pct_2",
+      "numerator": 12940,
+      "denominator": 112100,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS nominal median change (SOC 17-2041)",
+      "formula": "100 * (median_2025 - median_2023) / median_2023 for SOC 17-2041",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2171_med_2025",
+      "label": "Petroleum Engineer Median Annual Wage (May 2025)",
+      "value": 144910,
+      "formatted": "$144,910",
+      "format_spec": "usd",
+      "numerator": 144910,
+      "denominator": 1,
+      "sample_n": 18060,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross median (SOC 17-2171)",
+      "formula": "sum_filter(median_2025) for SOC_17_2171",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": [
+        "chart-process-eng-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2171_real_wage_chg_pct",
+      "label": "Petroleum Engineer Real Median Wage Growth (2023-25)",
+      "value": 1.035,
+      "formatted": "+1.03%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1404.38,
+      "denominator": 135690,
+      "sample_n": 18060,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 SOC 17-2171 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2171 median May 2023-2025 via CPI-U)",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "label": "Electrical Engineer Employment Growth (2023-25)",
+      "value": 7.1833,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13320,
+      "denominator": 185430,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national employment (SOC 17-2071)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2071",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2071_real_wage_chg_pct",
+      "label": "Electrical Engineer Real Median Wage Growth (2023-25)",
+      "value": 6.7077,
+      "formatted": "+6.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7173.9,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 SOC 17-2071 real median wage change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2071 median May 2023-2025 via CPI-U)",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "label": "Industrial Engineer Employment Growth (2023-25)",
+      "value": 9.8747,
+      "formatted": "+9.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": 32870,
+      "denominator": 332870,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national employment (SOC 17-2112)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2112",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "label": "Mechanical Engineer Employment Growth (2023-25)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national employment (SOC 17-2141)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2141",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS CPI-U (CUUR0000SA0, NSA) May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "us51_gen_per_ee",
+      "label": "All-51 Power Generation MWh per EE",
+      "value": 22262.1,
+      "formatted": "22,262.1",
+      "format_spec": "float1",
+      "numerator": 4425028524,
+      "denominator": 198770,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51-jurisdiction EIA-923 2025 MWh divided by May 2025 BLS SOC 17-2071 EEs",
+      "formula": "sum(elec_gen_2025_mwh) / sum(soc_17_2071_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_2211_emp_2025",
+      "label": "BLS QCEW NAICS 2211 Electric Power Employment (2025)",
+      "value": 421553,
+      "formatted": "421,553",
+      "format_spec": "int",
+      "numerator": 421553,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 private NAICS 2211 employment (51/51 disclosed)",
+      "formula": "sum(qcew_2211_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_2211_emp_chg_pct",
+      "label": "NAICS 2211 Employment Growth (2023-25)",
+      "value": 4.6614,
+      "formatted": "+4.66%",
+      "format_spec": "signed_pct_2",
+      "numerator": 18775,
+      "denominator": 402778,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private NAICS 2211 employment change 2023-2025",
+      "formula": "100 * (QCEW_2211_2025 - QCEW_2211_2023) / QCEW_2211_2023",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_325_emp_2025",
+      "label": "BLS QCEW NAICS 325 Chemical Mfg Employment (2025)",
+      "value": 892429,
+      "formatted": "892,429",
+      "format_spec": "int",
+      "numerator": 892429,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 private NAICS 325 employment (51/51 disclosed)",
+      "formula": "sum(qcew_325_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": []
+    },
+    {
+      "id": "tx_refinery_share_pct",
+      "label": "Texas Share of U.S. Refining Capacity (2026)",
+      "value": 33.78,
+      "formatted": "33.78%",
+      "format_spec": "pct_2",
+      "numerator": 6134650,
+      "denominator": 18160493,
+      "sample_n": 130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas 6,134,650 B/CD share of 18,160,493 B/CD U.S. capacity",
+      "formula": "100 * refinery_bcd_2026[TX] / sum(refinery_bcd_2026)",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": [
+        "chart-refining-capacity-top10.png"
+      ]
+    },
+    {
+      "id": "la_refinery_share_pct",
+      "label": "Louisiana Share of U.S. Refining Capacity (2026)",
+      "value": 16.55,
+      "formatted": "16.55%",
+      "format_spec": "pct_2",
+      "numerator": 3005373,
+      "denominator": 18160493,
+      "sample_n": 130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Louisiana 3,005,373 B/CD share of 18,160,493 B/CD U.S. capacity",
+      "formula": "100 * refinery_bcd_2026[LA] / sum(refinery_bcd_2026)",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": [
+        "chart-refining-capacity-top10.png"
+      ]
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 BLS EEs, EMP_PRSE <=30%)",
+      "value": 39,
+      "formatted": "39",
+      "format_spec": "int",
+      "numerator": 39,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Electrical Engineers (17-2071) and EMP_PRSE <=30%",
+      "formula": "count(eligibility_flag == 'true') across 51 jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "chart_files": [
+        "chart-energy-gen-per-ee.png"
+      ]
+    },
+    {
+      "id": "soc_17_2041_emp_prse_2025",
+      "label": "SOC 17-2041 National Employment PRSE (May 2025)",
+      "value": 3.6,
+      "formatted": "3.6%",
+      "format_spec": "pct",
+      "numerator": 3.6,
+      "denominator": 100,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national employment relative standard error for SOC 17-2041",
+      "formula": "emp_prse_2025 [SOC_17_2041]",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "csv_sha256": "adc8809ad06f0a152bf807d9183f57ee06a5b15ff8fbb35e118579acad9cbb23",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "EIA-923 electricity generation",
+    "EIA refinery capacity 2026",
+    "chemical engineers SOC 17-2041",
+    "petroleum engineers SOC 17-2171",
+    "process engineering workforce",
+    "BLS QCEW NAICS 324, 325 & 2211",
+    "BLS OEWS May 2025"
+  ],
+  "measurement_technique": "Public-record cross-join of EIA-923 annual electricity generation, EIA Refinery Capacity Report 2026 (process 8D0), EIA SEDS 2024 energy production and industrial consumption, BLS QCEW private NAICS 211/324/325/2211, and May 2023-2025 BLS OEWS employment and CPI-U deflated straight-time gross annual wages across 5 core engineering SOC codes.",
+  "variable_measured": [
+    "2025 EIA-923 Net Electricity Generation (MWh)",
+    "2026 EIA Operable Atmospheric Crude Distillation Capacity (B/CD)",
+    "2024 EIA SEDS Energy Production and Industrial Consumption (BBtu)",
+    "BLS QCEW Private NAICS 211, 324, 325, 2211 Establishments and Employment",
+    "May 2023 to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "us_gen_2025_mwh",
+      "op": "sum_filter",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "column": "value_primary",
+      "where": {
+        "key": "EIA_923_GEN_US"
+      }
+    },
+    {
+      "id": "us_gen_chg_23_25_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "value_primary",
+        "where": {
+          "key": "EIA_923_GEN_US"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "value_secondary",
+        "where": {
+          "key": "EIA_923_GEN_US"
+        }
+      }
+    },
+    {
+      "id": "us_refinery_bcd_2026",
+      "op": "sum_filter",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "column": "value_primary",
+      "where": {
+        "key": "EIA_REFINERY_8D0_2026"
+      }
+    },
+    {
+      "id": "tx_la_refinery_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "refinery_bcd_2026",
+      "where": {
+        "state_code": [
+          "TX",
+          "LA"
+        ]
+      }
+    },
+    {
+      "id": "tx_refinery_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "refinery_bcd_2026",
+      "where": {
+        "state_code": "TX"
+      }
+    },
+    {
+      "id": "la_refinery_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "refinery_bcd_2026",
+      "where": {
+        "state_code": "LA"
+      }
+    },
+    {
+      "id": "major_cohort_gen_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "elec_gen_2025_mwh",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "soc_17_2071_emp",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "us51_gen_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "elec_gen_2025_mwh"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "soc_17_2071_emp"
+      }
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "qcew_2211_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2211_emp_2025"
+    },
+    {
+      "id": "qcew_2211_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "QCEW_2211_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "QCEW_2211_2025"
+        }
+      }
+    },
+    {
+      "id": "qcew_325_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_325_emp_2025"
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2041_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2041_nom_wage_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2041_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2041"
+      }
+    },
+    {
+      "id": "soc_17_2171_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2171"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2171"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2171_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2171"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2171"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2171_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2171"
+      }
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2071_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_energy_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cohort_reconcile_51",
+      "op": "exclusion_reconcile",
+      "scope": "headline_cohort",
+      "total_raw_rows": 51,
+      "included_rows": 39,
+      "target_value": 39
+    },
+    {
+      "id": "soc_17_2041_emp_prse_2025",
+      "op": "lookup",
+      "csv_file": "macro_energy_reconciliation.csv",
+      "column": "emp_prse_2025",
+      "where": {
+        "key": "SOC_17_2041"
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "refinery_bcd_2026",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "refinery_bcd_2026"
+    },
+    {
+      "dimension": "state",
+      "scope": "elec_gen_2025_mwh",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "elec_gen_2025_mwh"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_325_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_325_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "gulf_coast_concentration",
+      "entity": "Texas & Louisiana Refining Concentration",
+      "note": "Texas (33.78%) and Louisiana (16.55%) account for 50.33% of all U.S. operable atmospheric crude distillation capacity (18,160,493 B/CD across 130 refineries in 40 states)."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS SOC 17-2041, 17-2071, 17-2112, 17-2141, and 17-2171 report all-industry employment and straight-time gross annual wages (excluding overtime, nonproduction bonuses, equity, per diem, relocation, and benefits). Elevated relative standard error (EMP_PRSE above 30%) appears in SOC 17-2041 (AZ 39.2%, IN 31.0%, MS 38.3%, VA 34.7%, WI 30.7%), SOC 17-2071 (RI 33.7%), and SOC 17-2171 (AL 38.6%, CA 45.5%, FL 47.3%, MN 37.5%, NE 43.7%, TN 33.6%, WV 39.4%). Because SOC 17-2171 is unpublished in 29 states in May 2025, headlines use national 17-2171 totals only."
+    },
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW 2025 Suppression (NAICS 211 & 324)",
+      "note": "NAICS 325 (Chemical Mfg) and 2211 (Electric Power Gen/T&D) are fully disclosed across all 51 jurisdictions in 2025. NAICS 211 suppresses employment ('N') in 12 states and is absent in 10 jurisdictions; NAICS 324 suppresses employment ('N') in 4 states and has no rows in DC. Suppressed cells remain blank rather than zero."
+    },
+    {
+      "dimension": "rolling_panels_and_timing",
+      "entity": "Temporal Alignment & Rolling Semi-Annual Panels",
+      "note": "May 2023 and May 2025 BLS OEWS state releases share 2 of 6 rolling semi-annual panels; two-year employment shifts exceeding one-third or exact carryovers are flagged in rolling_panel_flag. EIA SEDS reflects 2024 annual data, EIA-923 and QCEW reflect 2025 annual data, and EIA Refinery Capacity reflects 2026 operable capacity."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:04:46Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "ffd4db1526de6e256b608bbec867ba46e46bab822ca10937d1dd32ae20f3ab93",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "energy-industrial-process-engineering-workforce-bottlenecks_verification_brief.pdf",
+    "path": "energy-industrial-process-engineering-workforce-bottlenecks_verification_brief.pdf",
+    "sha256": "fd826fb6de528e295fb9f41866c10c4fa28165c1ff78a2d8695c7b9ed05862c4",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied to May 2023 to May 2025 BLS OEWS national straight-time gross median annual wages across all 5 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 and May 2025 state estimates share two overlapping panels; shifts exceeding one-third or exact carryovers are flagged. SOC 17-2171 (Petroleum Engineers, 18,060 jobs nationally) is unpublished in 29 states in May 2025 and carries EMP_PRSE >30% in 7 states, so headlines use national 17-2171 totals only."
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 70.59,
+      "detail": "AR tot_emp: 170->290 (+70.59%)"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.29,
+      "detail": "CA tot_emp: 1550->2190 (+41.29%)"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 78.26,
+      "detail": "CT tot_emp: 230->410 (+78.26%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 35.29,
+      "detail": "FL tot_emp: 170->230 (+35.29%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 50.0,
+      "detail": "GA tot_emp: 220->330 (+50.00%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -63.64,
+      "detail": "IA tot_emp: 110->40 (-63.64%)"
+    },
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 136.36,
+      "detail": "IL tot_emp: 220->520 (+136.36%)"
+    },
+    {
+      "state": "IN",
+      "state_name": "Indiana",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 105.71,
+      "detail": "IN tot_emp: 350->720 (+105.71%)"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 133.33,
+      "detail": "MN tot_emp: 90->210 (+133.33%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 36.36,
+      "detail": "MS tot_emp: 110->150 (+36.36%)"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.33,
+      "detail": "MT tot_emp: 60->80 (+33.33%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -36.67,
+      "detail": "NC tot_emp: 600->380 (-36.67%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 85.71,
+      "detail": "NE tot_emp: 70->130 (+85.71%)"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -42.86,
+      "detail": "NH tot_emp: 70->40 (-42.86%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 77.78,
+      "detail": "NM tot_emp: 90->160 (+77.78%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 175.0,
+      "detail": "NV tot_emp: 40->110 (+175.00%)"
+    },
+    {
+      "state": "OK",
+      "state_name": "Oklahoma",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "OK tot_emp: 220->110 (-50.00%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 40.0,
+      "detail": "OR tot_emp: 100->140 (+40.00%)"
+    },
+    {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "soc_code": "17-2041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -62.07,
+      "detail": "WI tot_emp: 290->110 (-62.07%)"
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.74,
+      "detail": "DC tot_emp: 530->330 (-37.74%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.41,
+      "detail": "FL tot_emp: 6710->9220 (+37.41%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.91,
+      "detail": "GA tot_emp: 4050->5950 (+46.91%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2071",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MO tot_emp=2410 unchanged 2023->2025"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.6,
+      "detail": "MT tot_emp: 570->790 (+38.60%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.79,
+      "detail": "NC tot_emp: 5260->7090 (+34.79%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.84,
+      "detail": "NM tot_emp: 1720->2560 (+48.84%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.87,
+      "detail": "SC tot_emp: 2460->3490 (+41.87%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.43,
+      "detail": "SD tot_emp: 350->530 (+51.43%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.93,
+      "detail": "TN tot_emp: 1980->2830 (+42.93%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.54,
+      "detail": "TX tot_emp: 14540->20870 (+43.54%)"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.3,
+      "detail": "CO tot_emp: 970->1390 (+43.30%)"
+    },
+    {
+      "state": "KS",
+      "state_name": "Kansas",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -56.0,
+      "detail": "KS tot_emp: 250->110 (-56.00%)"
+    },
+    {
+      "state": "MI",
+      "state_name": "Michigan",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 1060.0,
+      "detail": "MI tot_emp: 50->580 (+1060.00%)"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -55.56,
+      "detail": "MN tot_emp: 90->40 (-55.56%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 36.36,
+      "detail": "NE tot_emp: 110->150 (+36.36%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 55.56,
+      "detail": "UT tot_emp: 180->280 (+55.56%)"
+    },
+    {
+      "state": "WA",
+      "state_name": "Washington",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 72.73,
+      "detail": "WA tot_emp: 110->190 (+72.73%)"
+    },
+    {
+      "state": "WV",
+      "state_name": "West Virginia",
+      "soc_code": "17-2171",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.15,
+      "detail": "WV tot_emp: 260->380 (+46.15%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

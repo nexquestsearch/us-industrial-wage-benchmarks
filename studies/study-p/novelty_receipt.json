@@ -1,0 +1,151 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-renewable-solar-wind-workforce-vs-clean-generation",
+  "topic_title": "U.S. Utility-Scale Solar and Wind Generation vs. Renewable Installation and Technician Workforce by State",
+  "sector": "Renewable Energy",
+  "checked_utc": "2026-12-24T00:47:44Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+    "EIA 923 state solar wind generation workforce wages 2025",
+    "NAICS 221114 221115 solar wind electric power employment BLS"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "EIA-923 state solar wind utility generation MWh",
+    "BLS QCEW NAICS 221114 221115 solar wind generation",
+    "May 2025 BLS OEWS 47-2231 49-9081 11-9021",
+    "BLS CPI-U CUUR0000SA0 constant dollar wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 12,
+  "max_overlap_score": 0.0476,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "REPORT: Clean energy jobs grew 3X faster than rest of U.S. workforce in 2024, but future growth now at risk - E2 | Economy+Environment",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUI4VjRvc2ZGaEwxMzFSMks5eXJpcERfWXl5dzBxckZsa0JvTTR2YTREN2NPam43S3d6a0pQUnJvZWVSamRMdDVKblJUNG9iajhrc2hzZXY1YTlvMnQ3NnNuVnY3NVZrOExZNGRILXEzMkZRYU4wbk0tOVF0VF84Z18yZ1lYblFKU24xR3VKWGVadWc0anFYWFRuQ21XNlFUR1luVGpNdkRjclNKczg3NG5HSW1qRGIwa0lkeHpxMzg4T09VMkp1Ug?oc=5",
+      "source": "E2 | Economy+Environment",
+      "published": "Fri, 19 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "Renewable Energy Jobs in 2026: Global Market Growth, Skills Gap & Career Pathways (With Data + Forecasts) - Green Fuel Journal",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGoxY1ZBTjJXMDgzYlhsTF84SGJwM3FtQmR0bmxHRl9fNVk4WlIxMVFBYV9paXdYRHh6Z3JVdWpzT1I1N3Z0UVZxem5lY1BUV21oNTNsZzJqdWpTLXkwV2dmMmpXMXdhQ1l1ckNyWEk4akxnaXJpdE51blZjVlZHdnd4WTlBemVCZkxkWDhldS1EYXNLdkhEaElBdjdFdnJMb2lyMjh3Nm5uLUtjcnFhM3dsQXp2UQ?oc=5",
+      "source": "Green Fuel Journal",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "10 future-proof skills that will matter more by 2031 - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qQmNVX0NnbUJjWjNMRGxkRUZTaFFlN2dYTWlZZjZhQWluc29iUnJWWGhIYmUweHNObnVIdDFQSjlqeHdPdGhNeU9RbkFxV2haenNrRg?oc=5",
+      "source": "qz.com",
+      "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "12 Jobs That Are Set to Boom Over the Next Decade - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUmRaR2NaRW43aVdxQzNJX1dHTEhpOGV1Tk1iNE1sNkhQNXlaUUhyWVF4VmZZQnVBN2ZUdlNHRk1JV1E5RE5hNmgwM2J2NFhpdVJWVmNSSUtfcVBhNXdhQUc1MUJUVkNKUm9iaVpSVFcwNXp6U29SQ3FzSmtSMFhfLUZaR29uQk1Bb3h5N3EyLWhHbzVpMWplVGwyVUptbksycFhXVTdn?oc=5",
+      "source": "Business Insider",
+      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "5 fastest-growing jobs in America no one told you about - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeklwdnFoUzhqZzZUZjk1R3JHTWQ0ajkycjh4ZDl5RDNDeE5zSnlCNHVxSjhtclA0UGdzTU5jcmNLWlhTeDdJYklTS01OZGxfYzIzc2Jid1VZODA2eElpR3o5aU84Z2ZYZFNkak42c192bnR0dlpJZ3ZiNF9lVW5DeE9odmllM3hzZV9qR3pDZHI3VU9iR0xpenJnSUtOcVVIZFUtVWM4ZEVHc2g5TmVhMzF3NVpxeHRNVkI0dnVJLUV0TDgyT2hxZEVMSlnSAdIBQVVfeXFMUF9tUnZDWFBJYW5kRFJTTHhZNjRPb3ZhOWVOTEVBMVAtcE53aGhDa29OUFViS1dqdV9MT3dQU1JBTDl3eGV0aGhBQm5ZUk1ZUFdYM29ZbXZXbmM2dzJyT0xDMlVMZ0NXWUFUMHU1RWtCQlpSdnNXcVZ4YnliY1dvQ25NRnEtYlZlVHRGb0o5X01LTWRJcG4zX2NKXzczbVFhcGJqSEx4cW5TdlZvZldycE5xRUM4SGdDMUkyMnpQbjBmalp2MlpJS2prUEotVHRWOUNB?oc=5",
+      "source": "The Times of India",
+      "published": "Thu, 04 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "7 High-Paying Trade School Jobs to Consider - BestColleges",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zMzgtcFlUclZFTHMwbjZpSHN3Uks0bzFHd1JJUGVBVjN6UjZSbTFMNFZUVVFFQkFObjdGaGpDMXZsQkNjQ3VkNXhZbm04UkdzVWlraERyc0c5ZGN0MURrRXpyN1BPM01SWHZz?oc=5",
+      "source": "BestColleges",
+      "published": "Wed, 24 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "Data center rush worsens shortages of power, grid workers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2R6LTFPRGt1THNBcEFRY3dwbUtLRk5ldUozbG9HMnJsWkl5WGZSNUNRdzlGRkdWQUFpQUE5dEhKMnBNeUhnMUh5ZlEzX1NvVUh2TVJJWXZJXzRKWVYzVXctTmdIMGNFQko0cXhxd21BWWNIUFIxS0dCT3F0b1lsSnNEV1lCdk0yX2Q0eWFnWVI3ZzVDZjU4OEFBYU5lbm56WVFORUVzR29mRzkySUhheFJ3?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 18 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "Fail to prepare; prepare to fail - Energy Global",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazhzdnhNX0lkcEsxVVpzc3VURS1WVTVrQ1VKRjVkYTdBamVTVmMycnJxNWFiaHdxZTBXU1JPSHpaWVZHUEZPOVdjN3JIYzR6T0tpQWQ4S3VYNDRnc3JhaHZfdjFLQUJsZ25mdFI2bk5BY2VKMmhDVUtTaGZENDlHVmFIelhabzVPbHQ0R09VZw?oc=5",
+      "source": "Energy Global",
+      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "Industry and occupational employment projections overview and highlights, 2023\u201333 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGNQMmNTSHdWSlMxOXczN1dFUlBraUxSaURQOGVWTmlRRnNfeVAtN28xeEVnZkxjUE1MdUFsMFFXektmOTM3eUhTdGZTNEptazJjdzFMZEc3ZzVtR1NneUN1cVJIUU9Yd0g2Wlo2VEdpOEdYSEVWN3RxM3RKNHZVS2d3V1JCMnJIVWZPRkt1ZWFQcEh4SndnekY4MjBoaUcwV01JRG5LYVB0ZFBscWhmWERpVmpXdU53NVQzY0tHejlGWjZ6?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Thu, 07 Nov 2024 08:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "The 10 fastest-growing jobs in America over the next decade - FOX 13 Seattle",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXhwdUtBbW9pRGxwMVE4VmVZZG9YX01aaFNUUjhzaWgzdGQzbE9DT0lFRlpnVHZHbkFxMllhb2k2UnBtY3Q2ejdabXBSaG5BRDktb3BQaEY4Y3FRQmZZWjd6b0VlbF9hSFoxclgwalBXanF4TGJIdDlUd1dydzdUb2t2VVR3aTZKNlHSAY8BQVVfeXFMUHhvcXFLM0ZNbGdSU2haa0dwRFA0QmsxeW8tTnR1NXhEc2Q3NEp3dVBqajNVUTRIMzZYYUs2WFV1Y0pHZXlLUXBhVHN3V0xXdU1rQWo2eWZVNTVsdlZnQlh4N0x6ZHItUDl0bzNrTDBFb1hJMVRpTjYyR0Q5RjZqcS1CLVBMM20zS25XNmpoRFE?oc=5",
+      "source": "FOX 13 Seattle",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "The Role of Undocumented Workers in High-Growth Occupations and Industries Across the United States - The Center for Migration Studies of New York",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUU9hc1BfSnFuUHdDOWM1X1c0eEtZcmpCU1p6cUZsM3B3eVRLZ29PWERudW16N0RVNWoxYnVhQ0hSMDQyTUtEdnNNS05SVjZsdGRZdjVJRDk5TUVydUdIU0FCLTdiVk9LbWZRdEdfYU5VdTFaakNBZktIaXNzUDRnYlZNQkRSTHBTa3AtSUU4RURDSFhQaWRQVW5R?oc=5",
+      "source": "The Center for Migration Studies of New York",
+      "published": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US solar photovoltaic installer wind turbine technician shortage BLS 2025",
+      "title": "What\u2019s behind the projected construction employment growth from 2023 to 2033? : Beyond the Numbers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTVvS2g3am5rX0FpTkVEWGJtX1psMVA5Q3FfRDJWMjdWYXREQ2Y4U2FLZFdLYkUwMks2RmJDazJ3Rmk2Qld4V0tGTnVkcWZwTlN0aDhuVzBRRHRVUWJwckliLXBIS3hzUjVuN1lueVZZdjlZNTF5OXN1SFJBQm1feDVlT1ZLNEstMW1zTDhCc0EyTjdjbDBVakhJOENZTkdXLXBuNnlCYWdkamZvYVR4elJUTVNaaWZ5eVE?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 03 Mar 2025 08:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins EIA-923 state utility-scale wind, solar, and total net electricity generation (2023 baseline and 2025), BLS QCEW private NAICS 221114 (solar generation) and 221115 (wind generation) establishments and employment, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated straight-time wages across SOC 47-2231, 49-9081, 17-2071, 17-2141, and 11-9021.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "b670696a2656965f5d5bd79c62170736046947b181a3c896060fc26366f9f212"
+}

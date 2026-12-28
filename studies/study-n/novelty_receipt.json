@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-data-center-hvac-mep-power-cooling-workforce",
+  "topic_title": "U.S. Data Center, HVAC, MEP and Power Cooling Workforce",
+  "sector": "Data Centers & MEP",
+  "checked_utc": "2026-12-24T00:44:47Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "data center electrician HVAC shortage BLS 2025 2026",
+    "data center construction spending Census C30 MEP contractors",
+    "electrical engineer vs electrician wages AI data centers"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 518210 23821 23822",
+    "Census C30 office data center",
+    "BLS OEWS 17-2071 47-2111 49-9021",
+    "electrical engineer vs electrician real wage"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 23,
+  "max_overlap_score": 0.1667,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "Electrical Engineer Vs. An Electrician: Which Career Path is Right for You? - Ladders",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnZCT1R2NXZFcW1EVEg5ak1CMkhER0xLVFJlWUVZY0tPR2Y4dkh2Tnp4NmxfS002bFVBd0lBUmpfb2tNX21vSldad2JjcXlGeXR1dThRUThkb3JtRUo5eDhuR1NKcUdtdm9TNFdZekItNTFKdzVTUWlmNWxrXzZZRC1VdHF5Tnpfb0tUbDJOUWtfeUV0UlVGT1pSNll3WjI5YU9sSmJNcmpjT3JYaTNtS0pkYw?oc=5",
+      "source": "Ladders",
+      "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.1667,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center electrician HVAC shortage BLS 2025 2026",
+      "title": "Skilled Trades Salaries 2026: Electrician, Plumber, HVAC - Metaintro",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUi1RMnotWTlreEliREtUc2pGanpLYm9JcVR5YnkwcV9WN2FhelI5R1ltWDdZay1UNmVSQXRfZlY3UE80SUY4Y3NzeHB3NUxIWFBxRzRNY0NUeUc2YWhkUWRBQzYwZnk4Z0J6UFJLeUNBVUhuOEV1d0J0R0RNbmtjRWt5N2dOM3k4VWFWQjIwT2wzUlNidmVqU3RNRVprLVRQb0tQdFdUMHpxYjBVRmlvRE54NE9hUQ?oc=5",
+      "source": "Metaintro",
+      "published": "Mon, 30 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.1111,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "Abilene Data Center Worker Shortage: Triple Pay (Nov 2026) - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZy1EQ2hvX3gzT2hLeEI2S1R5T29KVDlpX005cmR5U0JMTjQ2ZmdiQW5zMDBXTDY4UnRWOTRHQXh3QUVENE1OanpkXzBMZXZkbjJoWVpNeUcxUkR3WnhZckxZSXdEeUZVRVFkT1ZTMTVseGI4Yl8zcVJhdW9FVmI2VjFIQVpFZzRCOXZTMFlJX2NScEVEV2Uta1ktQWs?oc=5",
+      "source": "explainx.ai",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center construction spending Census C30 MEP contractors",
+      "title": "Data Center Construction Market Size, Forecasts Report 2026-2035 - Global Market Insights",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPenBWcHBfLUdVeEN5ZGtucThEazB3TFp0MDkxUFJ4aE5GN210cVNqQnJadVh2b2hFR0tpaTVsalliVF9VejVfZFVGQ1dzZzRVRktwUVVDdkMyR09aOUdPRjBfak5uNFFqOEwtMTNXaVFhN1JDMWQxQ25TWGpOX1J6aGln?oc=5",
+      "source": "Global Market Insights",
+      "published": "Wed, 07 Jun 2023 09:49:32 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center electrician HVAC shortage BLS 2025 2026",
+      "title": "Data center demand is booming. Can the supply of trade workers keep up? - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWlyQml0VlhNb0g2VWpYZEhrd3EyanVTUE5fX1lEdU80cFlCOTE4OTM4Q1h2bFEzdlB1VTd2R2Y4dy1zMVhodGJfZTVBRmNpckEtR1Uza01fRzNKVU5jMU1rY1RwUW5RaTV3aTlXVmpSNlZ2TDhfUi1rLS1SS2N1ZHdhamNmVkhoQnZQOHduWDMxZw?oc=5",
+      "source": "CBS News",
+      "published": "Thu, 21 Aug 2025 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "Data center labor shortage pushes operators to train, poach and automate - Fierce Network",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc3FwNEptaWw1cmNqS2tMUEFaemNJX29vOGFQMnZyMmxDa01tdS16N2hMRUE1eDR4U1JZOTRWNV9NS3VDVk9uX25OWTVWNl9QYnNFYjlXVVR3cC1GOWZISGtHWXVkSF9xSTlPY29hU19UcTNnamlKaENYcEJFUkF1UThCV2trclhYMG9lTXhCVHIxa3BFMmpxOUw0QVhGZHhFdmZFcU5QNF8?oc=5",
+      "source": "Fierce Network",
+      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center electrician HVAC shortage BLS 2025 2026",
+      "title": "GenAI\u2019s Human Infrastructure Challenge\u2014Can the United States Meet Skilled Trade Labor Demand Through 2030? - CSIS | Center for Strategic and International Studies",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNal9RZUNCN00wakVrYlNuWVhsZ2lYUVA2b0p3ZDZEMVNOWlV0TVN1NUV2UERWcHlBSWU3X21JRnQwNGVCSm9zUjZCaFRWNnBBcS15MTVJMi1OTEswNTEtd0ZQM1JFTGpiTG5KQWdQcFptZGdpYzY4NndNRl93VS1IZU1RQ2s1TUZCMW1VbVY0c3pWQUw1U2dNdV9uTGFsM1BzQzBiUWkyWXRqay1BNHJMRTJKVndWV3VO?oc=5",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "published": "Tue, 16 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center electrician HVAC shortage BLS 2025 2026",
+      "title": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: \u2018Learn to weld\u2019 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmJuNW1QWW15S2xIVmtaSV9oNk40REJGLTNVRmpUNlVmWG1rTjl2SG9wMVBlMDBqa1dQbm9XRnhQMDEzMXUxalNockl2NnZqLTA2eWwzZUJCeXJ2UnNmYS1pZkE2T1BYYUROa0xFRGE2bXR0SzVsdmhzZWhfdnFqWFBuNkFRRkZIUldpMQ?oc=5",
+      "source": "Fortune",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center construction spending Census C30 MEP contractors",
+      "title": "Press Release - Census.gov",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nUU1OMko5cGV2dHpkeTUwMVdlS0ZyTTA0MFpaRDZmMjZ0ek9tSmZXdmg1ZTNqOGdLeGV1RDdQOGMteHpwcHE3RGp6b08yNTREVDJnQnJndUdUZk9qaTlMODFRS3ktTWNKNHc?oc=5",
+      "source": "Census.gov",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center electrician HVAC shortage BLS 2025 2026",
+      "title": "The Real AI Talent War Is for Plumbers and Electricians - WIRED",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjI5T0NwWkpjcWNZNWp0aUt4TTR3cVBOZ2E5UkRXVEtmRmwxT0E2QWo1RGhYb1FRSEdiaDVXajlHSzN0ZVZNVWVzZDAyTTJvc1gtM0pPc0pSQWN3X0dSbERKdkRLS2sxaE16WGtUbWJNRlFuN3FIZ2xxanctSVVlUlUzWDlQWGpfMFVwUW9iRWcxd3gtRlZEQkgwQWtZWnpDeW1SdA?oc=5",
+      "source": "WIRED",
+      "published": "Thu, 15 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "The blue-collar AI job market is booming. Will data center backlash make it go bust? - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWktXN2V4a0pWV0ttWFIwRTZVNnpBSHVzUHRONWhUVmpzeVlKMTlWUllkY1ROdGdocEVJZkNhbWdBUkpkRVR4QTJSTHdNRmwxNzgwYU05S21pQ1FiVFQ0dmRoTldzR0wxbHhqN052YlEwb0E5alRuSVFvLS13b29aUTA4QdIBiAFBVV95cUxOcmxtN215eXRYUnFmTHJhOE9yVm93bjJmOWNRa0JVNGZ6T0Z3MFRILXdFRWstODZmNHpUSWE1eWpPbDV6WEJKamh5TENUZHFUNWlEYnpBRDJrSDBwdXhJdTdFb1h3YzhTNDYxenhlR29abDBMQzJSOXc2NFZicTlhOFVSc2NoZGQ0?oc=5",
+      "source": "CNBC",
+      "published": "Sat, 26 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "The electrician shortage is a threat to Big Tech\u2019s \u2018life or death\u2019 race to build data centers\u2014and an opportunity for Gen Z - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGlZeElGcEplUXRfQWo0Z3d2dzBpMHVON0h5VTdHQndkWmV0Q0NBRWRrXzBidVQ5ZUpBY2NGUVMybGlDOTlZWmtTTHAyT096TGhLc2tMcE5ZYUpidHUwdVBGMXVWV1ZwcWxXQ0c0bXFFWHltTHVtcERNd0dZNWkwUFlTSEhpTHZpV3Rsb1pUR0lXdGdSN1E?oc=5",
+      "source": "Fortune",
+      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "'Everybody Wants That Money': AI Companies Promise Blue-Collar Workers Salaries Up to $280,000 - Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWVOWWthQ0s5V3loTlctUTMyc1o5T202QUNMNTVOdjZmd2FRejljdEU1amVxS2FVLUpLZGM5VXI4VG1fVUNiRzhBMU9ISXVNV09jZko0bkdhaTBuRGxjSnZFLTBadEJ3RXdOZGx1cmV5aDkxdW5SdkdLWU5SWGlVS1Z3cW11YjU2OHpfbWtZVEM?oc=5",
+      "source": "Entrepreneur",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "A.I. Companies Are Recruiting Electricians and Carpenters by the Thousands - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXZPMnhmOHdlN2dRanE5VlJBWFpFVEU1Z0d3SnJoRnhZdHc3VEl6ZXVOZnA1dGVBUU5qRUNXQnhCTTNra0s2akZXc2o3Z0ZBa19weUhCRV9DV1R3Y3FmYTRuR2lxUnVrOXB6STRqdzVyZmxtaWxSMHlJVUozLUQyT2wxbUZpMk1ZX0RwZk9jV2stek56?oc=5",
+      "source": "The New York Times",
+      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "electrical engineer vs electrician wages AI data centers",
+      "title": "AI Data Centers Are Fueling Demand for These $100K Jobs - eWeek",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rMDA2QkpaUkhWU0gwWGJzakF4cXFJbC0wWTBENU5xdExhZlJ2aFFMMTdLRDI2MHdocGdwR3BGbWZhejhLeE9SSUlpSlo1MnFWUy01NHhxMW82YjY4WEllYnByTzV0bV9XY3lZR2FB?oc=5",
+      "source": "eWeek",
+      "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2023-2025 baseline BLS QCEW private NAICS 518210 (computing infrastructure proxy), 23821, and 23822 state records with Census C30 Office (incl. data centers) SAAR spending and May 2023-May 2025 BLS OEWS employment and CPI-U deflated real wages across five MEP/power/cooling SOCs.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "f9e1de47d95c30a1b9661cf13a76d6fbb24a8ead358370ca786caddd5a3a69cc"
+}

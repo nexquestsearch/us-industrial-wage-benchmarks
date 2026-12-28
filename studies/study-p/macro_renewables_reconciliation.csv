@@ -1,0 +1,14 @@
+record_type,key,label,soc_or_series,year,mwh_2023,mwh_2025,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+eia_fuel,EIA_SOLAR_US51,"Utility-Scale Solar (SUN, MWh)",SUN,2025,165530346,300302855,,,81.4186,,,,,,0,0,0,EIA-923 utility-scale solar net generation summed across US51 (converted from thousand MWh).
+eia_fuel,EIA_WIND_US51,"Wind (WND, MWh)",WND,2025,421141336,461576631,,,9.6014,,,,,,0,0,0,EIA-923 wind net generation summed across US51 (converted from thousand MWh).
+eia_fuel,EIA_WND_SUN_US51,Combined Wind + Solar (MWh),WND_SUN,2025,586671682,761879486,,,29.8647,,,,,,0,0,0,Combined Wind + Solar share of 2025 US51 total generation = 17.22%.
+eia_fuel,EIA_HYDRO_US51,"Conventional Hydro (HYC, MWh)",HYC,2025,245002338,241292252,,,-1.5143,,,,,,0,0,0,Conventional hydroelectric net generation summed across US51 (comparison context).
+eia_fuel,EIA_TOTAL_US51,Total All-Fuel Net Generation (MWh),ALL,2025,4183270478,4425028524,,,5.7792,,,,,,0,0,0,EIA-923 operational all-fuel net generation across all 51/51 jurisdictions (converted from thousand MWh).
+qcew_sector,QCEW_221114_SOLAR,QCEW NAICS 221114 Solar Generation,221114_OWN5,2025,,,2090,2681,17.9556,14107,16640,,,,9,2,0,9 suppressed N states in 2025 kept blank.
+qcew_sector,QCEW_221115_WIND,QCEW NAICS 221115 Wind Generation,221115_OWN5,2025,,,650,822,47.6021,9008,13296,,,,15,4,0,15 suppressed N states in 2025 kept blank.
+bls_national_soc,SOC_17_2071,Electrical Engineers,17-2071,2025,,,185430,198750,7.1833,106950,120630,184300,5.7,6.7077,0,0,1,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_11_9021,Construction Managers,11-9021,2025,,,329190,380360,15.5442,104900,114990,189440,5.7,3.7065,2,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2141,Mechanical Engineers,17-2141,2025,,,281290,296810,5.5174,99510,104110,164340,5.7,-1.0201,1,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_49_9081,Wind Turbine Techs,49-9081,2025,,,9800,9980,1.8367,61770,64120,92460,5.7,-1.7942,0,26,4,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_47_2231,Solar PV Installers,47-2231,2025,,,24510,31350,27.907,48800,53140,79970,5.7,3.0203,8,19,10,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 baseline to May 2025),CUUR0000SA0,2025,,,,,,304.127,321.465,,5.7,,0,0,0,Applied exclusively to May 2023 baseline to May 2025 BLS OEWS straight-time median wages.

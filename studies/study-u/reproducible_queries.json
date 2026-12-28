@@ -1,0 +1,779 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-infrastructure-construction-cost-inflation-vs-workforce-wages",
+  "pinned_utc": "2026-12-24T01:50:52Z",
+  "public_record_only": true,
+  "fhwa_nhcci": {
+    "by_yr": {
+      "2003": [
+        1.0138,
+        4
+      ],
+      "2004": [
+        1.1098,
+        4
+      ],
+      "2005": [
+        1.3267,
+        4
+      ],
+      "2006": [
+        1.5353,
+        4
+      ],
+      "2007": [
+        1.5442,
+        4
+      ],
+      "2008": [
+        1.656,
+        4
+      ],
+      "2009": [
+        1.4429,
+        4
+      ],
+      "2010": [
+        1.4392,
+        4
+      ],
+      "2011": [
+        1.5099,
+        4
+      ],
+      "2012": [
+        1.6016,
+        4
+      ],
+      "2013": [
+        1.613,
+        4
+      ],
+      "2014": [
+        1.6816,
+        4
+      ],
+      "2015": [
+        1.6984,
+        4
+      ],
+      "2016": [
+        1.6606,
+        4
+      ],
+      "2017": [
+        1.6745,
+        4
+      ],
+      "2018": [
+        1.7861,
+        4
+      ],
+      "2019": [
+        1.9246,
+        4
+      ],
+      "2020": [
+        1.9208,
+        4
+      ],
+      "2021": [
+        2.0593,
+        4
+      ],
+      "2022": [
+        2.6014,
+        4
+      ],
+      "2023": [
+        3.0142,
+        4
+      ],
+      "2024": [
+        3.2369,
+        4
+      ],
+      "2025": [
+        3.2254,
+        4
+      ],
+      "2026": [
+        3.1348,
+        1
+      ]
+    },
+    "last_quarter": "2026 Q1",
+    "last_val": 3.1348,
+    "sha256": "5231e0cd07f1b92e86f64f140f3686ca6bf46b288c87a2db8cd5551426347176",
+    "filename": "fhwa_nhcci_r94d_n4f9.json"
+  },
+  "fred_tlnrescons": {
+    "by_yr": {
+      "2002": [
+        447004.08,
+        12
+      ],
+      "2003": [
+        440279.5,
+        12
+      ],
+      "2004": [
+        452296.58,
+        12
+      ],
+      "2005": [
+        486070.67,
+        12
+      ],
+      "2006": [
+        547082.58,
+        12
+      ],
+      "2007": [
+        650577.75,
+        12
+      ],
+      "2008": [
+        708922.83,
+        12
+      ],
+      "2009": [
+        650847.5,
+        12
+      ],
+      "2010": [
+        554987.0,
+        12
+      ],
+      "2011": [
+        535359.17,
+        12
+      ],
+      "2012": [
+        574539.33,
+        12
+      ],
+      "2013": [
+        577132.33,
+        12
+      ],
+      "2014": [
+        632637.67,
+        12
+      ],
+      "2015": [
+        692535.08,
+        12
+      ],
+      "2016": [
+        727352.17,
+        12
+      ],
+      "2017": [
+        735116.33,
+        12
+      ],
+      "2018": [
+        769295.5,
+        12
+      ],
+      "2019": [
+        836847.25,
+        12
+      ],
+      "2020": [
+        855956.25,
+        12
+      ],
+      "2021": [
+        844858.58,
+        12
+      ],
+      "2022": [
+        968253.58,
+        12
+      ],
+      "2023": [
+        1192857.67,
+        12
+      ],
+      "2024": [
+        1294614.67,
+        12
+      ],
+      "2025": [
+        1309048.5,
+        12
+      ],
+      "2026": [
+        1294923.0,
+        10
+      ]
+    },
+    "last_date": "2026-10-01",
+    "last_val": 1338045.0,
+    "sha256": "376b7b6b1ed5d383977d13d4dba45a571e8bf9a07fa973ad65f70f7efcb894b7",
+    "filename": "fred_TLNRESCONS.csv"
+  },
+  "fred_wpusi012011": {
+    "by_yr": {
+      "1947": [
+        23.52,
+        12
+      ],
+      "1948": [
+        26.03,
+        12
+      ],
+      "1949": [
+        25.53,
+        12
+      ],
+      "1950": [
+        27.39,
+        12
+      ],
+      "1951": [
+        29.92,
+        12
+      ],
+      "1952": [
+        29.58,
+        12
+      ],
+      "1953": [
+        29.98,
+        12
+      ],
+      "1954": [
+        30.04,
+        12
+      ],
+      "1955": [
+        31.38,
+        12
+      ],
+      "1956": [
+        32.67,
+        12
+      ],
+      "1957": [
+        32.66,
+        12
+      ],
+      "1958": [
+        32.63,
+        12
+      ],
+      "1959": [
+        33.66,
+        12
+      ],
+      "1960": [
+        33.16,
+        12
+      ],
+      "1961": [
+        32.52,
+        12
+      ],
+      "1962": [
+        32.46,
+        12
+      ],
+      "1963": [
+        32.51,
+        12
+      ],
+      "1964": [
+        32.85,
+        12
+      ],
+      "1965": [
+        33.25,
+        12
+      ],
+      "1966": [
+        34.3,
+        12
+      ],
+      "1967": [
+        34.71,
+        12
+      ],
+      "1968": [
+        36.68,
+        12
+      ],
+      "1969": [
+        38.74,
+        12
+      ],
+      "1970": [
+        39.03,
+        12
+      ],
+      "1971": [
+        41.51,
+        12
+      ],
+      "1972": [
+        43.95,
+        12
+      ],
+      "1973": [
+        48.06,
+        12
+      ],
+      "1974": [
+        55.84,
+        12
+      ],
+      "1975": [
+        60.42,
+        12
+      ],
+      "1976": [
+        65.21,
+        12
+      ],
+      "1977": [
+        71.05,
+        12
+      ],
+      "1978": [
+        79.25,
+        12
+      ],
+      "1979": [
+        87.28,
+        12
+      ],
+      "1980": [
+        92.5,
+        12
+      ],
+      "1981": [
+        98.24,
+        12
+      ],
+      "1982": [
+        100.01,
+        12
+      ],
+      "1983": [
+        103.36,
+        12
+      ],
+      "1984": [
+        106.38,
+        12
+      ],
+      "1985": [
+        107.56,
+        12
+      ],
+      "1986": [
+        107.34,
+        12
+      ],
+      "1987": [
+        109.54,
+        12
+      ],
+      "1988": [
+        115.66,
+        12
+      ],
+      "1989": [
+        119.48,
+        12
+      ],
+      "1990": [
+        119.62,
+        12
+      ],
+      "1991": [
+        120.38,
+        12
+      ],
+      "1992": [
+        122.51,
+        12
+      ],
+      "1993": [
+        128.6,
+        12
+      ],
+      "1994": [
+        133.85,
+        12
+      ],
+      "1995": [
+        138.84,
+        12
+      ],
+      "1996": [
+        139.63,
+        12
+      ],
+      "1997": [
+        142.07,
+        12
+      ],
+      "1998": [
+        141.38,
+        12
+      ],
+      "1999": [
+        142.76,
+        12
+      ],
+      "2000": [
+        144.14,
+        12
+      ],
+      "2001": [
+        142.8,
+        12
+      ],
+      "2002": [
+        144.01,
+        12
+      ],
+      "2003": [
+        147.11,
+        12
+      ],
+      "2004": [
+        161.48,
+        12
+      ],
+      "2005": [
+        169.56,
+        12
+      ],
+      "2006": [
+        180.24,
+        12
+      ],
+      "2007": [
+        183.18,
+        12
+      ],
+      "2008": [
+        196.44,
+        12
+      ],
+      "2009": [
+        189.17,
+        12
+      ],
+      "2010": [
+        194.5,
+        12
+      ],
+      "2011": [
+        201.12,
+        12
+      ],
+      "2012": [
+        205.82,
+        12
+      ],
+      "2013": [
+        209.28,
+        12
+      ],
+      "2014": [
+        214.45,
+        12
+      ],
+      "2015": [
+        213.54,
+        12
+      ],
+      "2016": [
+        213.89,
+        12
+      ],
+      "2017": [
+        221.64,
+        12
+      ],
+      "2018": [
+        235.75,
+        12
+      ],
+      "2019": [
+        235.73,
+        12
+      ],
+      "2020": [
+        239.18,
+        12
+      ],
+      "2021": [
+        303.41,
+        12
+      ],
+      "2022": [
+        341.53,
+        12
+      ],
+      "2023": [
+        331.78,
+        12
+      ],
+      "2024": [
+        328.52,
+        12
+      ],
+      "2025": [
+        337.91,
+        12
+      ],
+      "2026": [
+        367.44,
+        11
+      ]
+    },
+    "last_date": "2026-11-01",
+    "last_val": 382.34,
+    "sha256": "69dd77fc32eb858977209328a7c9829056a8a325049a9edc7800d2fdc6fa511e",
+    "filename": "fred_WPUSI012011.csv"
+  },
+  "cpi_u": {
+    "series_id": "CUUR0000SA0",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "qcew_2362_suppressed_2025": [
+    "AK",
+    "DE",
+    "ND",
+    "VT",
+    "WY"
+  ],
+  "qcew_237_suppressed_2025": [
+    "AK",
+    "AR",
+    "CT",
+    "DC",
+    "DE",
+    "IN",
+    "MA",
+    "ME",
+    "MO",
+    "NC",
+    "RI",
+    "SC",
+    "SD",
+    "UT",
+    "VT",
+    "WI"
+  ],
+  "bls_unpublished_2025_by_soc": {
+    "17-2051": [],
+    "11-9021": [],
+    "13-1051": [],
+    "47-2111": [],
+    "47-2073": [],
+    "47-2221": [
+      "NM"
+    ]
+  },
+  "bls_suppressed_emp_2025_by_soc": {
+    "17-2051": [],
+    "11-9021": [
+      "UT",
+      "WY"
+    ],
+    "13-1051": [],
+    "47-2111": [],
+    "47-2073": [],
+    "47-2221": [
+      "IA"
+    ]
+  },
+  "bls_high_rse_gt_30_2025_by_soc": {
+    "17-2051": [],
+    "11-9021": [],
+    "13-1051": [],
+    "47-2111": [],
+    "47-2073": [],
+    "47-2221": [
+      [
+        "GA",
+        30.3
+      ],
+      [
+        "HI",
+        32.9
+      ],
+      [
+        "ID",
+        40.0
+      ],
+      [
+        "MA",
+        32.3
+      ],
+      [
+        "MD",
+        34.5
+      ],
+      [
+        "RI",
+        41.5
+      ],
+      [
+        "VT",
+        32.3
+      ],
+      [
+        "WV",
+        32.3
+      ]
+    ]
+  },
+  "snapshots": [
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 305,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 306,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 6,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 6,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "fhwa-nhcci",
+      "provider": "FHWA",
+      "url": "https://data.transportation.gov/resource/r94d-n4f9.json",
+      "retrieved_utc": "2026-12-24T01:50:52Z",
+      "calendar_type": "quarterly",
+      "seasonality": "NSA",
+      "archive_path": "authority-engine/var/staged-studies/us-infrastructure-construction-cost-inflation-vs-workforce-wages/raw/fhwa_nhcci_r94d_n4f9.json",
+      "archive_sha256": "5231e0cd07f1b92e86f64f140f3686ca6bf46b288c87a2db8cd5551426347176",
+      "row_count": 93,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "National Highway Construction Cost Index (2003 Q1=1.0000; 2021-2026 Q1)."
+    },
+    {
+      "source_id": "fred-tlnrescons",
+      "provider": "FRED / U.S. Census C30",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLNRESCONS",
+      "retrieved_utc": "2026-12-24T01:50:52Z",
+      "calendar_type": "monthly",
+      "seasonality": "SAAR",
+      "archive_path": "authority-engine/var/staged-studies/us-infrastructure-construction-cost-inflation-vs-workforce-wages/raw/fred_TLNRESCONS.csv",
+      "archive_sha256": "376b7b6b1ed5d383977d13d4dba45a571e8bf9a07fa973ad65f70f7efcb894b7",
+      "row_count": 298,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Total Nonresidential Construction Spending (USD millions, SAAR)."
+    },
+    {
+      "source_id": "fred-wpusi012011",
+      "provider": "FRED / BLS PPI",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPUSI012011",
+      "retrieved_utc": "2026-12-24T01:50:52Z",
+      "calendar_type": "monthly",
+      "seasonality": "NSA",
+      "archive_path": "authority-engine/var/staged-studies/us-infrastructure-construction-cost-inflation-vs-workforce-wages/raw/fred_WPUSI012011.csv",
+      "archive_sha256": "69dd77fc32eb858977209328a7c9829056a8a325049a9edc7800d2fdc6fa511e",
+      "row_count": 959,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "PPI by Commodity: Construction Materials (1982=100)."
+    },
+    {
+      "source_id": "bls-qcew-2362-2025",
+      "provider": "BLS QCEW",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/2362.csv",
+      "retrieved_utc": "2026-12-24T01:50:52Z",
+      "calendar_type": "annual",
+      "seasonality": "NSA",
+      "archive_path": "authority-engine/var/staged-studies/us-infrastructure-construction-cost-inflation-vs-workforce-wages/raw/qcew_2025_2362.csv",
+      "archive_sha256": "c6b26f8e97853b5609d904fd3e66bacc3f4c0244d792a26303d88fa9fb839b37",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 2362 Nonresidential Building Construction."
+    },
+    {
+      "source_id": "bls-qcew-237-2025",
+      "provider": "BLS QCEW",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/237.csv",
+      "retrieved_utc": "2026-12-24T01:50:52Z",
+      "calendar_type": "annual",
+      "seasonality": "NSA",
+      "archive_path": "authority-engine/var/staged-studies/us-infrastructure-construction-cost-inflation-vs-workforce-wages/raw/qcew_2025_237.csv",
+      "archive_sha256": "8e1ef7436845f11b05cd61252205ce683dd75375ddfeb7f25d78bd7f6fe5093a",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 237 Heavy and Civil Engineering Construction."
+    }
+  ]
+}

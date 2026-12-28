@@ -1,0 +1,1092 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-n-datacenter-hvac-mep-workforce",
+  "slug": "us-data-center-hvac-mep-power-cooling-workforce",
+  "route_path": "/resources/us-data-center-hvac-mep-power-cooling-workforce/",
+  "title": "U.S. Data Center, HVAC, MEP & Power/Cooling Workforce",
+  "meta_title": "Data Center HVAC & MEP Workforce | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 518210, 23821, and 23822 joined with Census C30 office data-center spend and May 2023-2025 OEWS MEP wages across 51 jurisdictions.",
+  "dek": "Census C30 Office construction (which includes data-center buildings) rose +17.75% from $103.13B (2023 baseline avg) to $121.44B (2025 avg). It reached $170.90B in Oct-26p. Between May 2023 and May 2025, Electrical Engineers (SOC 17-2071) posted +6.71% real median pay growth. Over the same May 2023-May 2025 window, field Electricians (SOC 47-2111) posted -2.94% real median change.",
+  "sector": "Data Centers & MEP",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + C30 + May 2023-2025 OEWS",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 518210, 23821, 23822)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline private-sector (`own_code=5`)"
+    },
+    {
+      "id": "census-c30",
+      "name": "Census C30 Value of Construction Put in Place (Office incl. Data Centers)",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Through Oct-26p SAAR"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, 5 MEP/Power/Cooling SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.census.gov/construction/c30/c30index.html",
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions stay in data.csv. Four states (AK, ND, SD, WY) carry disclosure_code='N' in 2025 NAICS 518210 (kept blank, never 0). NAICS 23821 and 23822 have 0 suppressed jurisdictions."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "84da37efa804e4b3bc38cf4622830f5eeda4dd34737b1e8eaa9a5856598dcfb1",
+  "additional_csv_files": [
+    {
+      "path": "macro_datacenter_mep_2023_2025.csv",
+      "sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "label": "Download National OEWS, CPI-U, C30 Office & QCEW Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-datacenter-518210-top10.png",
+      "path": "chart-datacenter-518210-top10.png",
+      "sha256": "f1144858a722604b968e826d722e7ebb511cba5cdd16e28cf0a8fec9d0cdc6a9",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 U.S. states by 2025 NAICS 518210 employment, led by California at 81,824 workers.",
+      "caption": "Figure 1. Top 10 of 47 disclosed jurisdictions by 2025 BLS QCEW private NAICS 518210 (Computing Infrastructure Providers, Data Processing & Web Hosting) employment, used as a public-record proxy for data-center and cloud operator concentration.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_518210_emp",
+        "secondary_value_column": "qcew_518210_estabs",
+        "series": [
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 81824,
+            "secondary_value": 4452
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 48266,
+            "secondary_value": 3423
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 28710,
+            "secondary_value": 2638
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 28540,
+            "secondary_value": 3263
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 24620,
+            "secondary_value": 2305
+          },
+          {
+            "label": "Washington",
+            "row_key": "Washington",
+            "value": 23335,
+            "secondary_value": 1175
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 20163,
+            "secondary_value": 1526
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 16892,
+            "secondary_value": 1690
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 16171,
+            "secondary_value": 1017
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 14429,
+            "secondary_value": 1183
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-mep-power-cooling-divergence.png",
+      "path": "chart-mep-power-cooling-divergence.png",
+      "sha256": "94ef48c05410f6a6af83f70fa3dfb62ee5f6f5f5680afc439f2438d1aea4d8fc",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 real median wage changes across Electrical Engineers, HVAC/R Mechanics, Mechanical Engineers, Plumbers and Pipefitters, and Electricians.",
+      "caption": "Figure 2. CPI-U deflated real median annual wage change across five core power, cooling, and MEP occupations over the May 2023-May 2025 baseline window, contrasting Electrical Engineers against field Electricians and Plumbers/Pipefitters.",
+      "chart_data_spec": {
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "real_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "17-2071",
+            "row_key": "17-2071",
+            "value": 6.71,
+            "secondary_value": 198750
+          },
+          {
+            "label": "49-9021",
+            "row_key": "49-9021",
+            "value": 0.73,
+            "secondary_value": 409670
+          },
+          {
+            "label": "17-2141",
+            "row_key": "17-2141",
+            "value": -1.02,
+            "secondary_value": 296810
+          },
+          {
+            "label": "47-2152",
+            "row_key": "47-2152",
+            "value": -1.94,
+            "secondary_value": 465840
+          },
+          {
+            "label": "47-2111",
+            "row_key": "47-2111",
+            "value": -2.94,
+            "secondary_value": 757220
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-electrical-vs-hvac-contractors.png",
+      "path": "chart-electrical-vs-hvac-contractors.png",
+      "sha256": "06b1748129a10caf1ebe2b3abebec4721cf94ae967ca898c340d59da0be60f1d",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Electrical Contractor employment against Plumbing and HVAC Contractor employment across the top 10 U.S. states.",
+      "caption": "Figure 3. Top 10 U.S. states by combined 2025 BLS QCEW Electrical Contractors (NAICS 23821) and Plumbing, Heating & Air-Conditioning Contractors (NAICS 23822) private employment.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_23822_emp",
+        "secondary_value_column": "qcew_23821_emp",
+        "series": [
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 125858,
+            "secondary_value": 122326
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 121180,
+            "secondary_value": 114972
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 106398,
+            "secondary_value": 78618
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 68210,
+            "secondary_value": 57678
+          },
+          {
+            "label": "North Carolina",
+            "row_key": "North Carolina",
+            "value": 50010,
+            "secondary_value": 36521
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 45951,
+            "secondary_value": 40366
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 46317,
+            "secondary_value": 31447
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 38437,
+            "secondary_value": 36586
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 36599,
+            "secondary_value": 37300
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 40882,
+            "secondary_value": 30002
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "c30_office_chg_23_25",
+      "label": "C30 Office incl. Data Centers Growth (2023-2025)",
+      "value": 17.7532,
+      "formatted": "+17.75%",
+      "format_spec": "signed_pct_2",
+      "numerator": 18308.7,
+      "denominator": 103129.0,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data-center buildings SAAR (2023-2025 baseline)",
+      "formula": "100 * (C30_office_2025 - C30_office_2023) / C30_office_2023",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2023_b",
+      "label": "C30 Office/DC (2023 Baseline)",
+      "value": 103129000000.0,
+      "formatted": "$103.13B",
+      "format_spec": "usd_b_2",
+      "numerator": 103129000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2023 baseline avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_2023_USD",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2025_b",
+      "label": "C30 Office incl. Data Centers (2025 Avg SAAR)",
+      "value": 121437700000.0,
+      "formatted": "$121.44B",
+      "format_spec": "usd_b_2",
+      "numerator": 121437700000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2025 avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2026_b",
+      "label": "C30 Office incl. Data Centers (2026 Jan-Oct SAAR)",
+      "value": 140470100000.0,
+      "formatted": "$140.47B",
+      "format_spec": "usd_b_2",
+      "numerator": 140470100000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2026 Jan-Oct avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_2026_USD",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_latest_b",
+      "label": "C30 Office incl. Data Centers (Oct-26p SAAR)",
+      "value": 170901000000.0,
+      "formatted": "$170.90B",
+      "format_spec": "usd_b_2",
+      "numerator": 170901000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers Oct-26p SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_LATEST_USD",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "us_518_est_25",
+      "label": "NAICS 518210 Estabs (2025, 51 juris.)",
+      "value": 55396,
+      "formatted": "55,396",
+      "format_spec": "int",
+      "numerator": 55396,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 518210 establishments",
+      "formula": "sum(qcew_518210_estabs) across 51 juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "84da37efa804e4b3bc38cf4622830f5eeda4dd34737b1e8eaa9a5856598dcfb1",
+      "chart_files": []
+    },
+    {
+      "id": "us_518_emp_25_dis",
+      "label": "NAICS 518210 Disclosed Emp (2025)",
+      "value": 482901,
+      "formatted": "482,901",
+      "format_spec": "int",
+      "numerator": 482901,
+      "denominator": 1,
+      "sample_n": 47,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "47 disclosed jurisdictions (suppressed 'N': AK, ND, SD, WY)",
+      "formula": "sum(qcew_518210_emp) disclosed juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "84da37efa804e4b3bc38cf4622830f5eeda4dd34737b1e8eaa9a5856598dcfb1",
+      "chart_files": [
+        "chart-datacenter-518210-top10.png"
+      ]
+    },
+    {
+      "id": "us_23821_emp_25",
+      "label": "NAICS 23821 Electrical Contractors Emp (2025)",
+      "value": 1123057,
+      "formatted": "1,123,057",
+      "format_spec": "int",
+      "numerator": 1123057,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 23821 (0 suppressed)",
+      "formula": "sum(qcew_23821_emp) across 51 juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "84da37efa804e4b3bc38cf4622830f5eeda4dd34737b1e8eaa9a5856598dcfb1",
+      "chart_files": [
+        "chart-electrical-vs-hvac-contractors.png"
+      ]
+    },
+    {
+      "id": "us_23822_emp_25",
+      "label": "NAICS 23822 Plumbing & HVAC Contractors Emp (2025)",
+      "value": 1315569,
+      "formatted": "1,315,569",
+      "format_spec": "int",
+      "numerator": 1315569,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 23822 (0 suppressed)",
+      "formula": "sum(qcew_23822_emp) across 51 juris.",
+      "csv_file": "data.csv",
+      "csv_sha256": "84da37efa804e4b3bc38cf4622830f5eeda4dd34737b1e8eaa9a5856598dcfb1",
+      "chart_files": [
+        "chart-electrical-vs-hvac-contractors.png"
+      ]
+    },
+    {
+      "id": "q23821_emp_chg_pct",
+      "label": "NAICS 23821 Emp Change (2023-2025)",
+      "value": 6.3514,
+      "formatted": "+6.35%",
+      "format_spec": "signed_pct_2",
+      "numerator": 67070,
+      "denominator": 1055987,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51 juris. (1,055,987 to 1,123,057)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for NAICS 23821",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "q23822_emp_chg_pct",
+      "label": "NAICS 23822 Emp Change (2023-2025)",
+      "value": 5.0723,
+      "formatted": "+5.07%",
+      "format_spec": "signed_pct_2",
+      "numerator": 63508,
+      "denominator": 1252061,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51 juris. (1,252,061 to 1,315,569)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for NAICS 23822",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "nat_elec_eng_real_chg_pct",
+      "label": "Electrical Engineer Real Median Wage Chg (2023-2025)",
+      "value": 6.7077,
+      "formatted": "+6.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7173.9,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2071 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2071 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": [
+        "chart-mep-power-cooling-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_mech_eng_real_chg_pct",
+      "label": "Mechanical Engineer Real Median Wage Chg (2023-2025)",
+      "value": -1.0201,
+      "formatted": "-1.02%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1015.1,
+      "denominator": 99510,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2141 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2141 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": [
+        "chart-mep-power-cooling-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_hvac_real_chg_pct",
+      "label": "HVAC/R Mechanic Real Median Wage Chg (2023-2025)",
+      "value": 0.7321,
+      "formatted": "+0.73%",
+      "format_spec": "signed_pct_2",
+      "numerator": 419.47,
+      "denominator": 57300,
+      "sample_n": 409670,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 49-9021 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 49-9021 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": [
+        "chart-mep-power-cooling-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_electrician_real_chg_pct",
+      "label": "Electrician Real Median Wage Chg (2023-2025)",
+      "value": -2.9357,
+      "formatted": "-2.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1808.11,
+      "denominator": 61590,
+      "sample_n": 757220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-2111 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 47-2111 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": [
+        "chart-mep-power-cooling-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_pipefitter_real_chg_pct",
+      "label": "Plumber/Pipefitter Real Median Wage Chg (2023-2025)",
+      "value": -1.935,
+      "formatted": "-1.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1191.01,
+      "denominator": 61550,
+      "sample_n": 465840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-2152 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 47-2152 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": [
+        "chart-mep-power-cooling-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_elec_eng_emp_chg_pct",
+      "label": "Electrical Engineer Emp Chg (2023-2025)",
+      "value": 7.1833,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13320,
+      "denominator": 185430,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2071 (185,430 to 198,750)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2071",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    },
+    {
+      "id": "q518_est_chg_pct",
+      "label": "NAICS 518210 Estab Growth (2023-2025)",
+      "value": 4.9763,
+      "formatted": "+4.98%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2626,
+      "denominator": 52770,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "51 juris. (52,770 to 55,396 estabs)",
+      "formula": "100 * (est_2025 - est_2023) / est_2023 for NAICS 518210",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "csv_sha256": "3f95e56bca5a2e892f3fd2f0d9a8a01511763a0e11855f64de6321e0dd16a549",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "data center MEP workforce",
+    "NAICS 518210",
+    "NAICS 23821",
+    "NAICS 23822",
+    "electrical engineers SOC 17-2071",
+    "HVAC mechanics SOC 49-9021",
+    "electricians SOC 47-2111",
+    "Census C30 data centers"
+  ],
+  "measurement_technique": "Public-record cross-join of 2023-2025 baseline BLS QCEW private state records (NAICS 518210, 23821, 23822) with Census C30 Office (incl. data centers) SAAR spending, May 2023-May 2025 BLS OEWS wages, and BLS CPI-U.",
+  "variable_measured": [
+    "NAICS 518210 Computing Infrastructure Employment",
+    "NAICS 23821 & 23822 MEP Contractor Employment",
+    "Census C30 Office incl. Data Centers SAAR Spending",
+    "May 2023-May 2025 CPI-U Deflated Real Median Wage Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "c30_office_chg_23_25",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "C30_OFFICE"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "C30_OFFICE"
+        }
+      }
+    },
+    {
+      "id": "c30_office_2023_b",
+      "op": "sum_filter",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_2023_USD"
+      }
+    },
+    {
+      "id": "c30_office_2025_b",
+      "op": "sum_filter",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE"
+      }
+    },
+    {
+      "id": "c30_office_2026_b",
+      "op": "sum_filter",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_2026_USD"
+      }
+    },
+    {
+      "id": "c30_office_latest_b",
+      "op": "sum_filter",
+      "csv_file": "macro_datacenter_mep_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_LATEST_USD"
+      }
+    },
+    {
+      "id": "us_518_est_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_518210_estabs"
+    },
+    {
+      "id": "us_518_emp_25_dis",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_518210_emp"
+    },
+    {
+      "id": "us_23821_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_23821_emp"
+    },
+    {
+      "id": "us_23822_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_23822_emp"
+    },
+    {
+      "id": "q23821_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "QCEW_23821_US51"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "QCEW_23821_US51"
+        }
+      }
+    },
+    {
+      "id": "q23822_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "QCEW_23822_US51"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "QCEW_23822_US51"
+        }
+      }
+    },
+    {
+      "id": "q518_est_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "QCEW_518210_US51"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "QCEW_518210_US51"
+        }
+      }
+    },
+    {
+      "id": "nat_elec_eng_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "nat_elec_eng_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_mech_eng_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_hvac_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_49_9021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_49_9021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_electrician_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_47_2111"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_47_2111"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_pipefitter_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_47_2152"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_47_2152"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_datacenter_mep_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us_518_emp_25_dis",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_518210_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "us_23821_emp_25",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_23821_emp"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "naics_518210_proxy",
+      "entity": "NAICS 518210 Is a Broad Cloud/Data-Center Proxy",
+      "note": "BLS QCEW NAICS 518210 includes cloud software infrastructure, data processing, and web hosting beyond physical hyperscale/colocation facilities. This study labels NAICS 518210 strictly as a proxy and pairs it with Census C30 Office (incl. data centers) and MEP contractor employment."
+    },
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 518210 Suppression",
+      "note": "Four states (AK, ND, SD, WY) carry disclosure_code='N' in 2025 NAICS 518210 and stay blank in data.csv (never 0). NAICS 23821 and 23822 are fully disclosed across all 51 jurisdictions."
+    },
+    {
+      "dimension": "oews_straight_time_wages",
+      "entity": "BLS OEWS Excludes Overtime & Field Premiums",
+      "note": "Straight-time BLS OEWS base pay excludes overtime, shift differentials, travel per diem, and completion bonuses, which often form a substantial share of field Electrician and Pipefitter pay on active hyperscale buildouts. Rhode Island carries EMP_PRSE 33.7 for Electrical Engineers (17-2071)."
+    },
+    {
+      "dimension": "cpi_missing_month",
+      "entity": "BLS CPI-U Missing October 2025 Observation",
+      "note": "The raw BLS CUUR0000SA0 JSON feed reports '-' for 2025 M10. Real wage deflation uses published May 2023 (304.127) and May 2025 (321.465) observations aligned strictly with OEWS survey months."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:45:40Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "7b6cff9cf235cff82e1ed68b5221e5b280374f1cd6c5832bc0a1c6b9316c496a",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-data-center-hvac-mep-power-cooling-workforce_verification_brief.pdf",
+    "path": "us-data-center-hvac-mep-power-cooling-workforce_verification_brief.pdf",
+    "sha256": "4b604bf799cf560bb4b2bf578e9246449a84567ed67dc1e19381a0f4fc0cf65b",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

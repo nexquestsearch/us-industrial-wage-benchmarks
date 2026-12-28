@@ -1,0 +1,527 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-t-us-industrial-technical-workforce-outlook-50-state-index",
+  "slug": "us-industrial-technical-workforce-outlook-50-state-index",
+  "route_path": "/resources/us-industrial-technical-workforce-outlook-50-state-index/",
+  "title": "U.S. 50-State Industrial & Technical Workforce Pressure Index",
+  "meta_title": "50-State Technical Workforce Index | NexQuest",
+  "meta_description": "Transparent 4-pillar equal-weighted percentile index ranking U.S. states across Construction, Engineering, Manufacturing, and Energy using verified .gov data.",
+  "dek": "Across 40 eligible U.S. states with all four sector pillars observed and at least 1,000 resident Industrial Engineers, 78.44 leads NexQuest's equal-weighted 0-100 Industrial & Technical Workforce Pressure Index (Iowa, versus a cohort median of 49.82). Every raw sub-indicator across Construction, Engineering, Manufacturing, and Energy is published openly in data.csv.",
+  "sector": "Engineering",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 Verified Public-Record Synthesis (BLS OEWS/QCEW, EIA-923, USAspending, BEA)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-oews-qcew-suite",
+      "name": "BLS OEWS (May 2025) & BLS QCEW (2025 Annual Averages)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2025 verified releases via staged Studies C, E, G, H, I, J, P, S"
+    },
+    {
+      "id": "usaspending-eia-bea",
+      "name": "USAspending.gov (FY2025), EIA-923 (2025) & BEA SAGDP (2025)",
+      "url": "https://api.usaspending.gov/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "FY2025 / CY2025 verified federal releases"
+    },
+    {
+      "id": "eia-923-ref",
+      "name": "U.S. Energy Information Administration (EIA-923 Operational Data)",
+      "url": "https://www.eia.gov/electricity/data/eia923/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2025 51/51 state annual operational data"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/oes/",
+    "https://api.usaspending.gov/",
+    "https://www.eia.gov/electricity/data/eia923/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 40,
+  "exclusion_ledger": [
+    {
+      "reason": "below_ie_floor_or_missing_pillar",
+      "label": "Small-Workforce or Incomplete-Pillar Jurisdictions (<1,000 IEs or <4 pillars)",
+      "dropped_count": 11,
+      "scope": "headline_cohort",
+      "notes": "11 jurisdictions (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS IEs (17-2112) or lack all 4 pillars and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "9b27336ca995730d88e3c828dac1e00930565afed835bda9b8ca72ffcd0eaca2",
+  "additional_csv_files": [
+    {
+      "path": "macro_index_reconciliation.csv",
+      "sha256": "51a1402153319889fc97962cc40b05bc09931604fe0006b8a2ad299ea4b60527",
+      "label": "Download 4-Pillar Profile & 8-Indicator Reconciliation CSV"
+    },
+    {
+      "path": "sensitivity_weights.csv",
+      "label": "Weighting Sensitivity CSV",
+      "sha256": "53cf5c35b8a3a6a6f5bf729766970841b5069d1d010715ff8ee5df34e6153b0e"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-composite-top10-states.png",
+      "path": "chart-composite-top10-states.png",
+      "sha256": "099b6352d4d45497f0bd968b7379a8123b83442ca2e672d05af67a029aa9976c",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by Composite Workforce Pressure Index, led by Iowa (78.44), Oklahoma (77.34), and Texas (67.87).",
+      "caption": "Figure 1. Top 10 of 40 eligible states ranked by the equal-weighted 4-pillar Industrial & Technical Workforce Pressure Index (0-100 percentile scale), led by Iowa (78.44).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "composite_pressure_index",
+        "secondary_value_column": "sub_indicators_observed",
+        "series": [
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 78.44,
+            "secondary_value": 8
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 77.34,
+            "secondary_value": 8
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 67.87,
+            "secondary_value": 8
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 64.86,
+            "secondary_value": 8
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 61.58,
+            "secondary_value": 8
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 61.44,
+            "secondary_value": 8
+          },
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 60.06,
+            "secondary_value": 8
+          },
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 60.02,
+            "secondary_value": 8
+          },
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 58.64,
+            "secondary_value": 8
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 56.62,
+            "secondary_value": 8
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-pillar-leader-vs-median.png",
+      "path": "chart-pillar-leader-vs-median.png",
+      "sha256": "d57a389de4195f57ae0acf38f3520f8e856db5fdb04f3123c17fe7d8f1c4fcb7",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Iowa and the eligible cohort median across the Construction, Engineering, Manufacturing, and Energy pillars.",
+      "caption": "Figure 2. Four-pillar percentile profile comparing #1 state (Iowa) against the 40-state eligible cohort median across Construction, Engineering, Manufacturing, and Energy.",
+      "chart_data_spec": {
+        "csv_file": "macro_index_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "leader_score",
+        "secondary_value_column": "cohort_median_score",
+        "series": [
+          {
+            "label": "Construction Pillar",
+            "row_key": "Construction Pillar",
+            "value": 87.89,
+            "secondary_value": 47.66
+          },
+          {
+            "label": "Engineering Pillar",
+            "row_key": "Engineering Pillar",
+            "value": 56.94,
+            "secondary_value": 53.89
+          },
+          {
+            "label": "Manufacturing Pillar",
+            "row_key": "Manufacturing Pillar",
+            "value": 75.91,
+            "secondary_value": 50.55
+          },
+          {
+            "label": "Energy Pillar",
+            "row_key": "Energy Pillar",
+            "value": 93.0,
+            "secondary_value": 49.5
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-engineering-pillar-top10.png",
+      "path": "chart-engineering-pillar-top10.png",
+      "sha256": "72dac10c97d756c21b663cc0c8c8b1bfed81e0eb2dd7354ed13047a68d9ed57e",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states on the Engineering Pressure Pillar, led by Texas (95.00), Maryland (89.83), and Oklahoma (86.92).",
+      "caption": "Figure 3. Top 10 eligible states on the Engineering Pressure Pillar (average percentile of FY2025 DoD+NASA aerospace awards per IE and inverted Eng Mgr median / EE P90 pay ratio).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "pillar_engineering_score",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 95.0
+          },
+          {
+            "label": "Maryland",
+            "row_key": "Maryland",
+            "value": 89.83
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 86.92
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 85.75
+          },
+          {
+            "label": "New Hampshire",
+            "row_key": "New Hampshire",
+            "value": 81.88
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 80.5
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 70.96
+          },
+          {
+            "label": "Utah",
+            "row_key": "Utah",
+            "value": 69.54
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 68.92
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 67.77
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "top_state_composite_score",
+      "label": "Highest-Pressure State Score (Iowa)",
+      "value": 78.44,
+      "formatted": "78.44",
+      "format_spec": "float2",
+      "numerator": 78.44,
+      "denominator": 1,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Iowa composite pressure score 0-100 scale",
+      "formula": "mean(4 pillar percentile ranks) for rank #1 eligible state",
+      "csv_file": "data.csv",
+      "csv_sha256": "9b27336ca995730d88e3c828dac1e00930565afed835bda9b8ca72ffcd0eaca2",
+      "chart_files": [
+        "chart-composite-top10-states.png"
+      ]
+    },
+    {
+      "id": "cohort_median_composite_score",
+      "label": "40-State Median Composite Score",
+      "value": 49.82,
+      "formatted": "49.82",
+      "format_spec": "float2",
+      "numerator": 49.82,
+      "denominator": 1,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Median composite score across 40 eligible states",
+      "formula": "median(composite_pressure_index) [eligible]",
+      "csv_file": "macro_index_reconciliation.csv",
+      "csv_sha256": "51a1402153319889fc97962cc40b05bc09931604fe0006b8a2ad299ea4b60527",
+      "chart_files": []
+    },
+    {
+      "id": "eligible_state_count",
+      "label": "Eligible States (4 Pillars, >=1,000 IEs)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with all 4 pillars observed and >=1,000 May 2025 BLS IEs",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "9b27336ca995730d88e3c828dac1e00930565afed835bda9b8ca72ffcd0eaca2",
+      "chart_files": []
+    },
+    {
+      "id": "sub_indicator_count",
+      "label": "Verified Public Sub-Indicators",
+      "value": 8,
+      "formatted": "8",
+      "format_spec": "int",
+      "numerator": 8,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Public-record sub-indicators across 4 equal-weighted pillars",
+      "formula": "count(record_type == 'sub_indicator')",
+      "csv_file": "macro_index_reconciliation.csv",
+      "csv_sha256": "51a1402153319889fc97962cc40b05bc09931604fe0006b8a2ad299ea4b60527",
+      "chart_files": []
+    },
+    {
+      "id": "max_weighting_rank_shift",
+      "label": "Max Rank Shift (Pillar vs. Sub-Indicator Weighting)",
+      "value": 3,
+      "formatted": "3",
+      "format_spec": "int",
+      "numerator": 3,
+      "denominator": 1,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Sensitivity check comparing equal-pillar vs equal-sub-indicator rank",
+      "formula": "max(|rank_equal_pillar - rank_equal_sub|)",
+      "csv_file": "data.csv",
+      "csv_sha256": "9b27336ca995730d88e3c828dac1e00930565afed835bda9b8ca72ffcd0eaca2",
+      "chart_files": []
+    },
+    {
+      "id": "min_alt_spearman_rho",
+      "label": "Sensitivity Min Alt-Weighting Spearman Rho",
+      "value": 0.9019,
+      "formatted": "0.9019",
+      "format_spec": "float4",
+      "numerator": 0.9019,
+      "denominator": 1,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "sensitivity",
+      "denominator_scope": "40 eligible states, 4 alternative weighting schemes vs equal 25/25/25/25 baseline",
+      "formula": "min(spearman_rho_vs_baseline) [4 alt schemes]",
+      "csv_file": "sensitivity_weights.csv",
+      "csv_sha256": "53cf5c35b8a3a6a6f5bf729766970841b5069d1d010715ff8ee5df34e6153b0e",
+      "chart_files": []
+    },
+    {
+      "id": "max_alt_spearman_rho",
+      "label": "Sensitivity Max Alt-Weighting Spearman Rho",
+      "value": 0.9501,
+      "formatted": "0.9501",
+      "format_spec": "float4",
+      "numerator": 0.9501,
+      "denominator": 1,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "sensitivity",
+      "denominator_scope": "40 eligible states, 4 alternative weighting schemes vs equal 25/25/25/25 baseline",
+      "formula": "max(spearman_rho_vs_baseline) [4 alt schemes]",
+      "csv_file": "sensitivity_weights.csv",
+      "csv_sha256": "53cf5c35b8a3a6a6f5bf729766970841b5069d1d010715ff8ee5df34e6153b0e",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [],
+  "keywords": [
+    "50 state workforce index",
+    "industrial technical workforce ranking",
+    "engineering hiring pressure by state",
+    "manufacturing construction energy labor",
+    "pay compression index",
+    "BLS OEWS QCEW synthesis"
+  ],
+  "measurement_technique": "Transparent equal-weighted 4-pillar percentile-rank synthesis (0-100 scale) combining 8 verified public-record .gov sub-indicators with zero imputation of suppressed or missing cells.",
+  "variable_measured": [
+    "Composite Industrial & Technical Workforce Pressure Index (0-100 percentile)",
+    "Construction, Engineering, Manufacturing & Energy Pillar Scores (0-100)",
+    "8 Raw Public-Record Sub-Indicators (Studies C, E, G, H, I, J, P, S)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "eligible_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "top_state_composite_score",
+      "op": "max",
+      "csv_file": "data.csv",
+      "column": "composite_pressure_index",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "cohort_median_composite_score",
+      "op": "sum_filter",
+      "csv_file": "macro_index_reconciliation.csv",
+      "column": "cohort_median_score",
+      "where": {
+        "key": "COMPOSITE_INDEX"
+      }
+    },
+    {
+      "id": "sub_indicator_count",
+      "op": "count",
+      "csv_file": "macro_index_reconciliation.csv",
+      "where": {
+        "record_type": "sub_indicator"
+      }
+    },
+    {
+      "id": "max_weighting_rank_shift",
+      "op": "sum_filter",
+      "csv_file": "macro_index_reconciliation.csv",
+      "column": "leader_score",
+      "where": {
+        "key": "WEIGHTING_SENSITIVITY"
+      }
+    },
+    {
+      "id": "min_alt_spearman_rho",
+      "op": "min",
+      "csv_file": "sensitivity_weights.csv",
+      "column": "spearman_rho_vs_baseline",
+      "where": {
+        "scheme_name": [
+          "Capital-Build Heavy",
+          "Engineering-Scarcity Heavy",
+          "Energy-Grid Heavy",
+          "Manufacturing-Reshoring Heavy"
+        ]
+      }
+    },
+    {
+      "id": "max_alt_spearman_rho",
+      "op": "max",
+      "csv_file": "sensitivity_weights.csv",
+      "column": "spearman_rho_vs_baseline",
+      "where": {
+        "scheme_name": [
+          "Capital-Build Heavy",
+          "Engineering-Scarcity Heavy",
+          "Energy-Grid Heavy",
+          "Manufacturing-Reshoring Heavy"
+        ]
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "composite_pressure_index",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "composite_pressure_index"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "equal_weight_sensitivity",
+      "entity": "Equal-Pillar vs. Equal-Sub-Indicator Weighting",
+      "note": "Both composite_pressure_index (equal one-quarter pillar weight) and alt_equal_sub_index (equal one-eighth sub-indicator weight) are published in data.csv. Across 40 eligible states, maximum rank shift between weighting schemes is 3 ranks."
+    },
+    {
+      "dimension": "missing_cells_and_suppression",
+      "entity": "Zero-Imputation & BLS relative standard error Caveats",
+      "note": "Suppressed or unpublished source cells (for example, QCEW 'N', suppressed 17-2071 P90 in GA/RI, or unpublished state SOCs) remain blank in data.csv rather than imputed as zero. Inherited BLS OEWS all-industry scope and relative standard error disclosures apply to every underlying sub-indicator."
+    },
+    {
+      "dimension": "non_causal_index",
+      "entity": "Descriptive Composite Index",
+      "note": "This percentile index summarizes relative cross-state demand-to-workforce ratios as descriptive statistical association. It does not predict project schedules, labor shortages, or causal hiring outcomes."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T01:04:38Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "d679b9a7c1a5b008b2ffa405075860d3faff431d31343ddd556727973b33f4e8",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-industrial-technical-workforce-outlook-50-state-index_verification_brief.pdf",
+    "path": "us-industrial-technical-workforce-outlook-50-state-index_verification_brief.pdf",
+    "sha256": "88c128ca9e922f5feae4064c5b3d25e5857fdb3d23be71b2d13e9bc87f12e277",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

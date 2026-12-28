@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-welding-cnc-machining-skilled-trades-pay-vs-industrial-demand",
+  "topic_title": "U.S. Welding, CNC Machining and Skilled Industrial Trades Pay vs Manufacturing Demand",
+  "sector": "Manufacturing & Skilled Trades",
+  "checked_utc": "2026-12-24T00:34:38Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "welder machinist CNC operator shortage BLS 2025 2026",
+    "CNC programmer vs CNC operator wages BLS OEWS",
+    "industrial machinery mechanics manufacturing production demand"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 332 333",
+    "BLS OEWS 51-4121 51-4041 51-9161 51-9162",
+    "FRED IPMAN industrial production",
+    "CNC programmer operator wage spread 2025"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 22,
+  "max_overlap_score": 0.1,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "ABB Robotics and Meltio Enable On-Demand Metal Part Production and Repair - Metrology and Quality News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmcyWW0xbVZYVFg2V2gycTY1UTNTUEw5akp5WFltUmtXNVpjTWVORDZ4UDZfOGdYVVVKQjhrU2xlWDNibC05MUU2R2VaMlJNRXpJUkZ5emJLTVRGUURwQm5TdUpkbW1MVmprcHVwUDFZejg0LWdoY29wckFmNGdkYUdjTTI3VThsSFdISUd3VTlCVndoMHpGSUR4UlhTQQ?oc=5",
+      "source": "Metrology and Quality News",
+      "published": "Wed, 23 Dec 2026 06:00:38 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Farm Machinery Demand Remains Weak, as Manufacturers Manage Production - Successful Farming",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkFLZUdTRjUtTzl3ZFpvaE9yRHN1Zi1iNm1tQTJ5WHJfRWt4d1ZSUTdLY1Z6Smh1TGwxT0JKbzZDQndlYkdkaFhwbUZXWjZoX1J3SGlQMThSbVBxQlJxTkl4dW92V1p2dW81dl9lRDlKWDh5bVl6Yk5tN0xJR1BmbEIzMTFBYVRJQzFRVFpCc1BQM0Y0cXp4OGwyVFpwcjBkWjkzeVdzODNwamdOS2ZEZVpQZ3FWdw?oc=5",
+      "source": "Successful Farming",
+      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Industrial Gearboxes Market Expansion Toward 2035 as Mining, Material Handling and Wind Power Sustain Demand - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRmhfRkJ6NjNGR3NoVGJqQlFNcC1YdDhncFVYYjF4azBtV2NoaTlCVmNrb3VwclFBQlo1LXlmOVhoTy0yYnliYVB5VjlmbExaVGZaVVJMNVNWWlJNWmJibzF3MmxDNUFEVFpQODI4Yko3bFRGVi04NHFJSC1VYzhJczRwaGZYU2VnY2pQLXNIV3NKTUJRbHZ0a2dpWWpnRlJkMFY5UVhBb25TR3NDNUVPcXRMZnJpS0tlMnV0UFFNenVfUEt0Z21DQjFJck56TS1kZTBF?oc=5",
+      "source": "IndexBox",
+      "published": "Wed, 23 Dec 2026 00:46:18 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "5 Forces Reshaping Manufacturing in 2027 - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUJYSTJFSUJ5UHdDU3ZYWkg5REtZc0ptaVE3QVBETjR4YjZoQW9DY01nOEoyWnZybDY1VWwxcE52MWQzWjd6Smwwa3lYMDl5RkZjTS1vQmtVdnZvSjNibkhLSWx5el9ZOTJPUjY5RmV4c1pHaExHVm5ZSkNzckMwTmJtNXZPZWRnZUl4NlZldVdrdkNkLXhlSHI2TFlFQXdteUlqbGdOSEdnemUzbGNYVThYWGhhdWF3dGFYdVBHcW9JbEpYU1pRRGNDaExoZw?oc=5",
+      "source": "Supply & Demand Chain Executive",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "welder machinist CNC operator shortage BLS 2025 2026",
+      "title": "Skilled Trades Salaries 2026: Electrician, Plumber, HVAC - Metaintro",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUi1RMnotWTlreEliREtUc2pGanpLYm9JcVR5YnkwcV9WN2FhelI5R1ltWDdZay1UNmVSQXRfZlY3UE80SUY4Y3NzeHB3NUxIWFBxRzRNY0NUeUc2YWhkUWRBQzYwZnk4Z0J6UFJLeUNBVUhuOEV1d0J0R0RNbmtjRWt5N2dOM3k4VWFWQjIwT2wzUlNidmVqU3RNRVprLVRQb0tQdFdUMHpxYjBVRmlvRE54NE9hUQ?oc=5",
+      "source": "Metaintro",
+      "published": "Mon, 30 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.1,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Industrial Machinery Market Size, Forecasts Report 2026-2035 - Global Market Insights",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rUzN3Q3dERXdFUnhra0N2T3loYjRiZWxvelhVbFpNYkhsS0FJQnNFb3lqbUdCYzVXa2ZvamFMVVQ5ZnJOTGcyUGx1VklHUWVOeUtWQ1dBR3RDcVZ6WFJnZDE2S0xLNVBHU1BLeEpSa1hNNGkwcEx0bHJhMk0?oc=5",
+      "source": "Global Market Insights",
+      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "CNC programmer vs CNC operator wages BLS OEWS",
+      "title": "NC\u2019s Assets to Compete in the 4th Industrial Revolution - NC Commerce (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhuSEFrcUd3R0R1UmtNalVCNVpGNlRpZ3BSUEcxdXZSUjZpNkNsZkpmbjJSQkxLajhTYnZwc2JfLXNXZjNLV2V1a2o3am10SFVGV3pDbDZCQVZ1VDB5QzFneUUyZ1dscnhTOEFVQWpsLWttTkk5MnJTWnpkMFF6Zg?oc=5",
+      "source": "NC Commerce (.gov)",
+      "published": "Wed, 29 Nov 2023 08:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Yesterday\u2019s Growth Engines Won\u2019t Power the Future of Industrial Technology - Boston Consulting Group",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0JzNy1MelBDaFV6cHRsaVl3WTFic2NHRzFpc2dGTFRfWENWbWo1aFAtMkdlNkptOV9wV3BxNS1XSXhwMEM3RXp3NjE2cVUyZUtPdnhlOVQ3VHBURm4wSkNWMHFhN0NUZnREaEwyaWFCU0gxWm1iZlZUQURJLWE5SnU4N1RqM1VUYnVtcU9pVQ?oc=5",
+      "source": "Boston Consulting Group",
+      "published": "Mon, 13 Apr 2026 07:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "2027 Manufacturing Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Business Insights | Manufacturing Jobs Growing in the Age of Automation - CBRE",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0d1c2EwTVhOWTNjUnk4Z1o2STlQbVFWN3BBMXJGVjd6RlpCR0NkX1A3TWs3cFE3LWZlRWpNNjBfeUMwS3BZTkFIYkxTZl9yRWQ3eTh0Tm9VdktRWWlHdG5OQlgxWDVWTmRiQ2FIdkRGdDhobWxOUElhZVNGOTZodjQ1ZWpZbFFMUG5oaTBnSWE4eWZmNkdpa0dn?oc=5",
+      "source": "CBRE",
+      "published": "Thu, 15 Oct 2026 17:14:49 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial machinery mechanics manufacturing production demand",
+      "title": "Producing the goods of the future: Job opportunities in manufacturing : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Z1IzMjJydy11R3RRQVdJM1BlTXg4M2xfSWNUVDFuVmY3YU1SMjJlVWNqZGUxWk1ORWJGUWk1TXZGeEcwdWF3MzZHUnlIRXBtcHBXN29Xd1o4dkVWMTR2VVBYdWVVcnhDMHk5MHdVX0dTdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 26 May 2026 16:37:00 GMT",
+      "overlap_score": 0.05,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "CNC programmer vs CNC operator wages BLS OEWS",
+      "title": "15-1251 Computer Programmers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUnNnZ1ZrSjZRVnFHeUdTUTZMS3lKV3VBX3AxUHptcFRIV1FRenF0OG9KLUxoaGtfTWxSRWV0UnZ4WXlfMnN2a2c4U2cyek1CcjFPS0RPbEtSdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 16 Apr 2021 12:20:32 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "CNC programmer vs CNC operator wages BLS OEWS",
+      "title": "51-4041 Machinists - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtOVhHMHFvZC1ibHVaNlRhWF9FRHdiX2RWRWMzUm9uTy15N2ZEcExNZlU5Q2Q1MkUtZVZ2SXFBbUxQM0M3MjFXR013cE5Cbk9kbmZBTkxwdnNjdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 17:01:49 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "CNC programmer vs CNC operator wages BLS OEWS",
+      "title": "51-4041 Machinists - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZRVZMR3VDamUtWW5xTE1yTEdJdnpQS3JNaFJGUmtMdFV6V2Y4bjJ6dkU2LTBoYWxObTJ3a2pMMHBiVnlZdUZPNWVOS215bEs4cEFNUlZ1OG5FZw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Wed, 01 Apr 2020 05:46:04 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "CNC programmer vs CNC operator wages BLS OEWS",
+      "title": "51-4041 Machinists - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NMi16LXVWNFFCOUZYanZyaVJLMzdLZkNCeUNJQ3VlaHdNbGk1Vk9FcDdLNGo5QkhIcnRzOGlSSmFBLVc3WGszVGE1ak1UbldvZHN2TjdXSFZ2UQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Wed, 31 Mar 2021 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2023-2025 baseline BLS QCEW private NAICS 332 and 333 state records with May 2023-May 2025 BLS OEWS employment and CPI-U deflated wages across six skilled trades (51-4121, 51-4041, 51-9161, 51-9162, 49-9041, 49-9021) plus Federal Reserve FRED IPMAN output.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "ec220eca149f5e6288f51afe0d86e4303f2e21ba2cb791493e2bf15b80f9c214"
+}

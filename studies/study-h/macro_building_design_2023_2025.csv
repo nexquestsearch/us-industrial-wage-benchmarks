@@ -1,0 +1,15 @@
+metric_id,record_type,label,series_or_soc,emp_2023,emp_2025,emp_chg_pct,val_2023,val_2024,val_2025,val_2026,value_usd,nominal_chg_pct,real_chg_pct,note
+SOC_17_1011,bls_national_oews,"Architects, Except Landscape and Naval",17-1011,111170,106770,-3.96,93310,,99280,,,6.4,0.66,May 2023-May 2025 BLS OEWS national straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_17_3011,bls_national_oews,Architectural and Civil Drafters,17-3011,111070,103700,-6.64,61820,,66150,,,7.0,1.23,May 2023-May 2025 BLS OEWS national straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_17_2051,bls_national_oews,Civil Engineers,17-2051,327950,367840,12.16,95890,,100840,,,5.16,-0.51,May 2023-May 2025 BLS OEWS national straight-time gross annual wages; real change deflated via CUUR0000SA0
+SOC_17_2141,bls_national_oews,Mechanical Engineers,17-2141,281290,296810,5.52,99510,,104110,,,4.62,-1.02,May 2023-May 2025 BLS OEWS national straight-time gross annual wages; real change deflated via CUUR0000SA0
+CPI_U_MAY,bls_cpi_u,BLS CPI-U All Urban Consumers (May 2023-May 2025 baseline),CUUR0000SA0,,,,304.127,,321.465,336.04,,5.7,0.0,May 2023 (304.127) to May 2025 (321.465) NSA; Nov 2026 latest = 336.04
+C30_NONRES,census_c30_saar,Census C30 Total Nonresidential Construction (SAAR),C30_nonres,,,,1192857.7,1294614.7,1309048.5,1294923.0,1309048500000.0,9.74,,"Annual avg of monthly SAAR $M (2026 Jan-Oct avg; latest Oct-26p = $1,338,045.0M)"
+C30_OFFICE,census_c30_saar,Census C30 Office Construction incl. Data Centers (SAAR),C30_office,,,,103129.0,108388.6,121437.7,140470.1,121437700000.0,17.75,,"Annual avg of monthly SAAR $M (2026 Jan-Oct avg; latest Oct-26p = $170,901.0M)"
+C30_COMMERCIAL,census_c30_saar,Census C30 Commercial Construction (SAAR),C30_commercial,,,,151504.1,136582.8,129308.9,123461.8,129308900000.0,-14.65,,"Annual avg of monthly SAAR $M (2026 Jan-Oct avg; latest Oct-26p = $122,210.0M)"
+C30_HEALTHCARE,census_c30_saar,Census C30 Health Care Construction (SAAR),C30_healthcare,,,,66651.9,70168.9,76819.4,75571.6,76819400000.0,15.25,,"Annual avg of monthly SAAR $M (2026 Jan-Oct avg; latest Oct-26p = $77,010.0M)"
+C30_EDUCATIONAL,census_c30_saar,Census C30 Educational Construction (SAAR),C30_educational,,,,122685.2,140060.2,141452.8,137964.4,141452800000.0,15.3,,"Annual avg of monthly SAAR $M (2026 Jan-Oct avg; latest Oct-26p = $137,994.0M)"
+C30_NONRES_2023_USD,macro_usd,Census C30 Total Nonresidential (2023 Baseline Avg USD),C30_nonres_2023,,,,1192857.7,,,,1192857700000.0,,,Exact USD equivalent of 2023 baseline avg SAAR
+C30_OFFICE_2023_USD,macro_usd,Census C30 Office incl. Data Centers (2023 Baseline Avg USD),C30_office_2023,,,,103129.0,,,,103129000000.0,,,Exact USD equivalent of 2023 baseline avg SAAR
+C30_OFFICE_2026_USD,macro_usd,Census C30 Office incl. Data Centers (2026 Jan-Oct Avg USD),C30_office_2026,,,,,,,140470.1,140470100000.0,,,Exact USD equivalent of 2026 Jan-Oct avg SAAR
+C30_OFFICE_LATEST_USD,macro_usd,Census C30 Office incl. Data Centers (Oct-26p SAAR USD),C30_office_latest,,,,,,,170901.0,170901000000.0,,,Exact USD equivalent of Oct-26p SAAR

@@ -59,3 +59,12 @@ Compiled by **NexQuest (NEXQUEST, LLC)** from the latest official U.S. Bureau of
 | Construction | Birmingham, AL | First-Line Supervisors of Construction Trades and Extraction Workers (47-1011) | $82,860 | $123,700 | https://nexquestsearch.com/construction-recruiters/birmingham-al/ |
 
 Total compiled rows: **408** in `benchmarks.csv`/`benchmarks.json`, **58** ranked specialty roles in `scarcity-rankings.csv`/`scarcity-rankings.json` (mode: `bls_census_fred_composite`), and **279** metro/state rows in `metro-bottleneck-rankings.csv`/`metro-bottleneck-rankings.json` (mode: `bls_census_bps_eia_fred_composite`).
+
+## Cross-Record Original Research Studies (A-V)
+
+All 22 primary-data U.S. industrial, construction, engineering, manufacturing, and energy workforce studies ( through , CC BY 4.0) are archived under [](./studies/README.md) with reproducible CSVs, SHA-256 checksums, , , and 5-page Verification Brief PDFs.
+
+- Canonical Research Hub: https://nexquestsearch.com/resources/
+- Machine Catalog: https://nexquestsearch.com/resources/catalog.json
+- Methodology & dataset inquiries:  (NexQuest Search, https://nexquestsearch.com/contact/)
+- Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25224167

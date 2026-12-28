@@ -1,0 +1,271 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "manufacturing-capex-vs-controls-automation-workforce",
+  "pinned_utc": "2026-12-24T00:03:15Z",
+  "public_record_only": true,
+  "cpi_u_deflator": {
+    "series_id": "CUUR0000SA0",
+    "series_name": "BLS CPI-U All Urban Consumers, U.S. City Average, All Items (NSA)",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "ppi_construction_base_2021": 135.166,
+  "ppi_mfg_base_2021": 216.186,
+  "c30_peak": {
+    "date": "2024-09-01",
+    "saar_usd": 250233000000.0
+  },
+  "c30_latest": {
+    "date": "2026-10-01",
+    "saar_usd": 168637000000.0
+  },
+  "qcew_suppressed_states": {
+    "2023": [],
+    "2024": [
+      "DC",
+      "HI"
+    ],
+    "2025": [
+      "AK",
+      "DC",
+      "HI",
+      "LA",
+      "MD",
+      "WY"
+    ]
+  },
+  "bls_unpublished_2025_by_soc": {
+    "17-2112": [],
+    "17-2141": [],
+    "17-2071": [],
+    "17-3024": [
+      "AR",
+      "DC",
+      "DE",
+      "HI",
+      "KS",
+      "RI",
+      "SD",
+      "UT",
+      "VT",
+      "WV",
+      "WY"
+    ],
+    "17-3026": [
+      "AK",
+      "DC",
+      "DE",
+      "HI",
+      "WY"
+    ],
+    "11-3051": [
+      "WI"
+    ],
+    "49-9041": []
+  },
+  "bls_suppressed_median_2025_by_soc": {
+    "17-2112": [],
+    "17-2141": [],
+    "17-2071": [
+      "GA",
+      "RI"
+    ],
+    "17-3024": [],
+    "17-3026": [
+      "LA"
+    ],
+    "11-3051": [],
+    "49-9041": []
+  },
+  "panel_anomaly_counts_by_soc": {
+    "17-2112": 6,
+    "17-2071": 11,
+    "17-3024": 23,
+    "11-3051": 5
+  },
+  "snapshots": [
+    {
+      "source_id": "fred-tlmfgcons",
+      "provider": "census_fred",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLMFGCONS",
+      "retrieved_utc": "2026-12-23T23:49:03Z",
+      "calendar_type": "CY",
+      "seasonality": "SA",
+      "archive_path": "fred_TLMFGCONS.csv",
+      "archive_sha256": "9bae61b867ac2c50f129a556fb3dc84edb91d0c44ff190acc8d21160b94ab4bd",
+      "row_count": 298,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLMFGCONS\"",
+      "notes": "U.S. Census C30 Total Construction Spending: Manufacturing (SAAR, millions USD) through 2026-10-01"
+    },
+    {
+      "source_id": "fred-prmfgcons",
+      "provider": "census_fred",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRMFGCONS",
+      "retrieved_utc": "2026-12-23T23:49:04Z",
+      "calendar_type": "CY",
+      "seasonality": "SA",
+      "archive_path": "fred_PRMFGCONS.csv",
+      "archive_sha256": "229e16f010e1459303a52d51b57b46abbf171f618e38c5eabbddbba8ca206089",
+      "row_count": 406,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRMFGCONS\"",
+      "notes": "Private Construction Spending: Manufacturing (SAAR, millions USD) through 2026-10-01"
+    },
+    {
+      "source_id": "fred-tlpblcons",
+      "provider": "census_fred",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLPBLCONS",
+      "retrieved_utc": "2026-12-23T23:49:03Z",
+      "calendar_type": "CY",
+      "seasonality": "SA",
+      "archive_path": "fred_TLPBLCONS.csv",
+      "archive_sha256": "76454c8d61fc328c81d62b663210181ce1476f6b7681aafa23afa903f177c098",
+      "row_count": 406,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLPBLCONS\"",
+      "notes": "Total Public Construction Spending (SAAR, millions USD) through 2026-10-01"
+    },
+    {
+      "source_id": "fred-pcuomfgomfg",
+      "provider": "bls_fred",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCUOMFGOMFG",
+      "retrieved_utc": "2026-12-23T23:49:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "fred_PCUOMFGOMFG.csv",
+      "archive_sha256": "c81885a4ba03c784c7ebc838224f458740262eeb4eb521163840307610691d09",
+      "row_count": 492,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCUOMFGOMFG\"",
+      "notes": "BLS PPI by Industry: Total Manufacturing Industries (NSA) through 2026-11-01"
+    },
+    {
+      "source_id": "bea-sagdp",
+      "provider": "bea",
+      "url": "https://apps.bea.gov/regional/zip/SAGDP.zip",
+      "retrieved_utc": "2026-12-23T23:49:05Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "bea_SAGDP.zip",
+      "archive_sha256": "3d3c5bc7bd243138cd4ec07d6f5e862bdb533683a538c3a6db61aa2fbc7085ef",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://apps.bea.gov/regional/zip/SAGDP.zip\"",
+      "notes": "BEA Regional GDP by State SAGDP2 (nominal) & SAGDP9 (chained 2017 real), NAICS 31-33, 1997-2025"
+    },
+    {
+      "source_id": "bls-qcew-2023-31-33",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2023/a/industry/31_33.csv",
+      "retrieved_utc": "2026-12-23T23:49:11Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2023_31_33.csv",
+      "archive_sha256": "25602b6868e6eaf418521005cf93dda52a7b48406472a8b1ea185980c9619e9a",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://data.bls.gov/cew/data/api/2023/a/industry/31_33.csv\"",
+      "notes": "BLS QCEW 2023 annual private NAICS 31-33 state rows (own_code=5, agglvl_code=54)"
+    },
+    {
+      "source_id": "bls-qcew-2024-31-33",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2024/a/industry/31_33.csv",
+      "retrieved_utc": "2026-12-23T23:49:12Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2024_31_33.csv",
+      "archive_sha256": "729635387b2c87f4c1b04dc9f7ec2fb7977bf18c6d911c29f10b30f143f240f9",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://data.bls.gov/cew/data/api/2024/a/industry/31_33.csv\"",
+      "notes": "BLS QCEW 2024 annual private NAICS 31-33 state rows (own_code=5, agglvl_code=54)"
+    },
+    {
+      "source_id": "bls-qcew-2025-31-33",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/31_33.csv",
+      "retrieved_utc": "2026-12-23T23:48:35Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_31_33.csv",
+      "archive_sha256": "c5327647f7c0fc182e8c0c3a702bcb34efddebefc952c2df6283979573a24196",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://data.bls.gov/cew/data/api/2025/a/industry/31_33.csv\"",
+      "notes": "BLS QCEW 2025 annual private NAICS 31-33 state rows (6 N-suppressed emp states: AK, DC, HI, LA, MD, WY)"
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 340,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 337,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 7,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 7,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    }
+  ],
+  "nist_chips_note": "NIST CHIPS pages retrieved for verification; multi-year announced awards are NOT merged into annual C30 construction spending or BEA state GDP totals."
+}

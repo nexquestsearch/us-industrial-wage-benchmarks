@@ -1,0 +1,16 @@
+record_type,key,label,soc_or_series,year,index_value,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+fred_ipg3361t3s,IPG3361T3S_2021,2021 IPG3361T3S Annual Avg,IPG3361T3S,2021,88.91,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+fred_ipg3361t3s,IPG3361T3S_2022,2022 IPG3361T3S Annual Avg,IPG3361T3S,2022,100.0,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+fred_ipg3361t3s,IPG3361T3S_2023,2023 IPG3361T3S Annual Avg,IPG3361T3S,2023,105.31,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+fred_ipg3361t3s,IPG3361T3S_2024,2024 IPG3361T3S Annual Avg,IPG3361T3S,2024,99.84,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+fred_ipg3361t3s,IPG3361T3S_2025,2025 IPG3361T3S Annual Avg,IPG3361T3S,2025,97.18,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+fred_ipg3361t3s,IPG3361T3S_2026,"2026 IPG3361T3S (Jan-Nov, Partial)",IPG3361T3S,2026,99.63,11,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 100.66.
+qcew_sector,QCEW_3361_PRIV,QCEW NAICS 3361 Private,3361_OWN5,2025,,844,938,-2.3597,279361,272769,,,,20,9,0,Motor vehicle assembly; 20 suppressed N states in 2025 kept blank.
+qcew_sector,QCEW_3363_PRIV,QCEW NAICS 3363 Private,3363_OWN5,2025,,6350,6414,-6.8692,559573,521135,,,,3,1,0,Motor vehicle parts; 3 suppressed N states in 2025 kept blank.
+qcew_sector,QCEW_3261_PRIV,QCEW NAICS 3261 Private,3261_OWN5,2025,,12054,12341,-4.4915,596299,569516,,,,8,1,0,Plastics products; 8 suppressed N states in 2025 kept blank.
+bls_national_soc,SOC_17_2041,Chemical Engineers,17-2041,2025,,21140,21070,-0.3311,112100,125040,182880,5.7,5.5273,2,6,5,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2141,Mechanical Engineers,17-2141,2025,,281290,296810,5.5174,99510,104110,164340,5.7,-1.0201,1,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2112,Industrial Engineers,17-2112,2025,,332870,365740,9.8747,99380,102440,159860,5.7,-2.4804,0,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_51_4081,Machine Tool Setters,51-4081,2025,,127790,124590,-2.5041,41600,47180,74450,5.7,7.2966,1,6,3,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_51_4072,Molding & Casting Ops,51-4072,2025,,158980,150470,-5.3529,38870,44350,61600,5.7,7.9445,0,2,1,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 to May 2025),CUUR0000SA0,2025,,,,,304.127,321.465,,5.7,,0,0,0,Applied exclusively to May 2023 to May 2025 BLS OEWS straight-time median wages.

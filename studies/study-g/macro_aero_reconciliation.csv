@@ -1,0 +1,14 @@
+record_type,key,label,soc_or_series,year,amount_usd,secondary_usd,count_2023,count_2025,median_2023,median_2025,p75_2025,p90_2025,emp_prse_2025,mean_prse_2025,emp_chg_pct,nominal_chg_pct,real_chg_pct,note
+usaspending_fy,AERO_US51_FY2021,FY2021 DoD+NASA Awards (US51),NAICS_3364_541715,2021,105142977443,178326,52,1,,,,,,,,0.0,,"non_us51=[{'code': 'PR', 'amount_usd': 178325.6}]"
+usaspending_fy,AERO_US51_FY2022,FY2022 DoD+NASA Awards (US51),NAICS_3364_541715,2022,115276007733,279978,53,2,,,,,,,,9.64,,"non_us51=[{'code': 'PR', 'amount_usd': 255228.33}, {'code': 'GU', 'amount_usd': 24750.0}]"
+usaspending_fy,AERO_US51_FY2023,FY2023 DoD+NASA Awards (US51),NAICS_3364_541715,2023,154123398104,6176537,53,2,,,,,,,,46.58,,"non_us51=[{'code': 'PR', 'amount_usd': 381294.5}, {'code': 'GU', 'amount_usd': 5795242.41}]"
+usaspending_fy,AERO_US51_FY2024,FY2024 DoD+NASA Awards (US51),NAICS_3364_541715,2024,135156516236,4136577,53,2,,,,,,,,28.55,,"non_us51=[{'code': 'GU', 'amount_usd': 3434130.99}, {'code': 'PR', 'amount_usd': 702446.0}]"
+usaspending_fy,AERO_US51_FY2025,FY2025 DoD+NASA Awards (US51),NAICS_3364_541715,2025,167950856802,31191762,54,3,,,,,,,,59.74,,"non_us51=[{'code': 'PR', 'amount_usd': 21015633.08}, {'code': 'GU', 'amount_usd': 5722442.71}, {'code': 'BLANK', 'amount_usd': 4453686.04}]"
+usaspending_fy,AERO_US51_FY2026,FY2026 DoD+NASA Awards (US51),NAICS_3364_541715,2026,176869532432,49967600,54,3,,,,,,,,68.22,,"non_us51=[{'code': 'PR', 'amount_usd': 49833060.22}, {'code': 'GU', 'amount_usd': 134539.82}, {'code': 'BLANK', 'amount_usd': 0.0}]"
+agency_split,FY2025_DOD_NASA,FY2025 DoD vs NASA Split (All Geo),DOD_NASA,2025,158544794461,9437254102,,,,,,,,,,94.38,,amount_usd=DoD; secondary_usd=NASA (all place-of-performance rows)
+bls_national_soc,SOC_17_2011,Aerospace Engineers,17-2011,2025,,,66660,67710,130720,134960,169690,205890,2.0,0.6,1.58,3.24,-2.32,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2141,Mechanical Engineers,17-2141,2025,,,281290,296810,99510,104110,132590,164340,1.3,0.4,5.52,4.62,-1.02,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_17_2112,Industrial Engineers,17-2112,2025,,,332870,365740,99380,102440,129250,159860,0.7,0.3,9.87,3.08,-2.48,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_51_4041,Machinists,51-4041,2025,,,290720,287050,50840,58750,67700,80010,0.9,0.2,-1.26,15.56,9.33,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_national_soc,SOC_51_9061,Inspectors & Testers,51-9061,2025,,,584630,597370,45850,48570,61440,77860,0.7,0.3,2.18,5.93,0.22,May 2023 to May 2025 BLS OEWS straight-time gross annual wages; CPI-U +5.70%
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 to May 2025),CUUR0000SA0,2025,,,,,304.127,321.465,,,,,,5.7,0.0,Exact May 2023 (304.127) and May 2025 (321.465) NSA CPI-U observations

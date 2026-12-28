@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-architecture-licensing-vs-commercial-building-activity",
+  "topic_title": "U.S. Architecture Workforce vs Commercial and Nonresidential Building Activity",
+  "sector": "Architecture & Construction",
+  "checked_utc": "2026-12-24T00:29:09Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "architect shortage commercial construction 2025 2026",
+    "architectural drafters employment decline BLS",
+    "data center office construction architecture firms"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 541310 541330 2362",
+    "BLS OEWS 17-1011 17-3011",
+    "Census C30 office data center",
+    "architect drafter contraction 2025"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 29,
+  "max_overlap_score": 0.1176,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "data center office construction architecture firms",
+      "title": "New York enacts temporary data center moratorium - The Architect\u2019s Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHVDRllwQXhCVmVrLVp3ZUNTczZnT2V2SE5Sb2xQOW5xLWZLSHpjT01YNnlHRkFrY2JBd0VCSjNaNXMwcFFqcm5KYXJYTUJKdjB1QVZjdXVTMGVhRC05QkxUMkZ2VU1SY1dBTzRyaVVUT1RUWGNDZ1VKSWdncmFnd1UtWmkwSEd1dDdN?oc=5",
+      "source": "The Architect\u2019s Newspaper",
+      "published": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "Architecture\u2019s Longest Slump Is Getting Even Longer - Architect Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ25pcXBycnY1dF9vdThTR1JzaEtRZWJKNmZpVnNiT3c3MWlxRlpVb1FZdHpKNTF1bzlGOHpzUVgzcUxBeVBnMnVQbE9QWU15eUdBNktVeFdDbHZXRlVSSkd6a3ZlZURSaHg4d2ZwSjhjY0JEWlFHSlpjX0lxenpXdWxBYmpVS1N5d2FtdXVYQnpIaHJ1X0VJ?oc=5",
+      "source": "Architect Magazine",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center office construction architecture firms",
+      "title": "2026 Giants 400 Report: Ranking the nation's largest architecture, engineering, and construction firms - Building Design + Construction",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPREI2YjlROUxTa2Rzemhtc1k2MFBSU0VGLU9OSjlyZ3dXanAzbjVHX01Md1dhVVVwM3kyN1RRVDMyRDdEZEtEeFo5OWlzN2dFTzlmcWdRSk1SMk1nWlN4aFY3WG5sNkt2NEVPYzg1QkZxRVU3c1ZZdEdzX2pFSndxdm0taVpQbkExaDR4RS1GcmNfUF8ycUNUbS1TZ1NjVV9OcHFrQ1pmS0YxNkx2ajlvM09ObTM0WUNzQldqNWdUbFRPVGxWakJYUTVsWTl4UmczNzJvVmZGYmxpVmctZ2k1QVlhTnB2bTZ5ZW8ySXFmaFNoN0FQa1RxSg?oc=5",
+      "source": "Building Design + Construction",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center office construction architecture firms",
+      "title": "Corgan Relocates Washington, D.C. Office, Expanding Space for Growth and Collaboration - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXZmTk9tM2R4TG84VnlNeXdGeS1QNkhDdXpadENtR3RDXzZGQkx3R2lFNjBDajA4aUcwTVZWYW5IcmlrQkdYVkhTczFVTFN5VjRmZkl0N1ZxWEVOczRDd2VHWjNObTBnQm9kZU5MUFdFMDBBblBoOWNCTmtVc190eXZJdW9GdUlGdWFOeW82cG1uajRxMy1oaTQ0YlVyV1l2UmRneWdvaWtYSDBnbzMzZW1FSlJRSnBYNFMzeDdWQko5ZExRWkdSdmpaejdzNGlEbHNyMzlHUjk?oc=5",
+      "source": "Business Wire",
+      "published": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center office construction architecture firms",
+      "title": "Corgan acquires FOX Architects, a Washington, D.C. firm - The Architect\u2019s Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLNkFkSWRXeDdQMkEwODZ1VWJ4S0lwWlF6YUM0TlhsOVRpMFZXOUd3bEhSUjgtUk1FVHZyVGdTcUJLVEx1T2Z3VEFmM0t2OUwtQ3ZDWWlEbmNlSnJ1TWwzbzNwX2QxWnFHRlJoWHFORjdHeF9NR3Vv?oc=5",
+      "source": "The Architect\u2019s Newspaper",
+      "published": "Thu, 02 Apr 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architectural drafters employment decline BLS",
+      "title": "Highlights of women's earnings in 2020 : BLS Reports - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yLWRXbXpmVlByNjhDNV94WjFXM2xCYXRRdkFHUFNwZmE5elZyMkFuYWI4M0c4SV9GM05kTGkydjlpUW1tRnNRRU5hT0ZjdDlhR3RmVF9qeGJ6VFlidkI3SnkyS2E3emZ0WDIxS1pLUQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Thu, 02 Sep 2021 19:19:47 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center office construction architecture firms",
+      "title": "LucidLink CEO says it's needed for AEC data center boom - Blocks & Files",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHZCT21KcmhiM29FLVFORUZPZFRIdVBXdFRmTnZQTG9kTUZFS0lFcllNSGoyMXdTRnFZV2lNbDVOTVRXV0N0R19Zc1dfSzNxZ3MtMHgxV2pWQnhQLVpDOXRUWEVvZEIxQWVXS21FS2QwU295VlJoU1VVaUFqSjRpSWNITDdoMEpfdWl3R2M1SThRNllWUjRuSG82Q0FncVhoVGIzbEhqMzVBVFE1Tnc?oc=5",
+      "source": "Blocks & Files",
+      "published": "Fri, 22 May 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "2026 commercial real estate outlook - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFBNZzlWMTZyazM5WjlqenUzT1MtRUFMYTI0bWRuUVFWR1dYZEZ6RU9MV3J2WE9wN1V5SjR1Rmwxb2ttTkRNMVR6aElFdGZCS0JmdFRJQ3lId0ZIUnNCSi1femczWnRtYlVnekpPNmN1MHkwYi1UVXFCYmZFaEt3bmttaldnWDV0WUxZVllWcEZqYnRFVjJRWUtjUUZHMzA?oc=5",
+      "source": "J.P. Morgan",
+      "published": "Tue, 06 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "50 commercial real estate projects to know in 2026 - AZ Big Media",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXJId3U4UTBjSTM2U0Q5TnF5T3JTTFV0WWRrVXNlQk5jYVh3bVhNRDhQLU5BRDAtR1FSb0tmaDItc21yMXlpQlBkVVJxV0lUdU9TSVdRbWxFNjlZcFNlcm9NMHB1aUxldmNfUnFUOFA5WkcyTjlaVktWTzJQanlSNkZydkEtS084ZVptOW5aWEVUdkVnWHh1VVZnQUVBRGR4blE?oc=5",
+      "source": "AZ Big Media",
+      "published": "Sat, 24 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "Architecture in a K-shaped economy with \u2018widening differences\u2019 between sectors, AIA says - Archinect",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjh4WG13eGhxRG9CLWU0STZ0U0pxb1RrUVlDYllDX1Jpdm05X0pINlVEUkxzWTVHcWtnZ2JyZTJfMi1YVnVnZ19kU1VwMGZGTFhDeDRiTzh5NGtjWmdPVGQxcU8yLXFEMUNUd3BycHZGOTJlaEtfNHlDenRiRTFQdWZ1bEhqUjgwbVdEc2dqc1hhUzFseXFIbVRJWGxvNnpXWnd5MkkyU1UzbFdsRk1Eb01ZYm9rZWM3OVA0TEw3S3FIZmtxWE84aFhB?oc=5",
+      "source": "Archinect",
+      "published": "Fri, 24 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "data center office construction architecture firms",
+      "title": "Can Data Centers Help Keep Architecture Firms Afloat? - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1RfVFFDcXBRSV9TSndqMnhnOTVzNEZUYTdxdk1xS2JLa0V4aUUyQWdUVTJBTFBTVVdDZEduOEdRWFFrUlFBZlY0SXhsajRjZElWdk1RR0V5NTNFZElhSFlNeXRvUEJtQXNaYzVTdG9CMGN6NkN3a1BOc0dTT3JnUHRFbEVMdWZXQ0tJejZwOUxtNEV1Z3pZMS1hN2VScFlpZTczb25uTXZNZw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Sun, 03 Aug 2025 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context - CommercialCafe",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0?oc=5",
+      "source": "CommercialCafe",
+      "published": "Wed, 23 Dec 2026 09:05:50 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "Starting the Conversation of Construction Workforce Stability - American Society of Landscape Architects",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMjJ6ZnRUcDZDbE52QURfcG1mR1FKVTBObTB6MUtmV3JMS25NT29QX2NtOWRJam5IT2ptVVRBU2tIOW5lVHNOZ2VpcjZ6NmpKX0swVEEwS0JWaXlXWWFzWThfanFaUHJVazZ4ZEI0Q2plRWRld1BaQVJmWXJzNFFVUWx5TQ?oc=5",
+      "source": "American Society of Landscape Architects",
+      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "US Commercial Construction Growth Slows as A.I. Data Centers Drive Market - Risk & Insurance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnpZaUl0Y1RiR21BQmRsRU1LZFFjX3ExSTRBdUZDTi1yNDNURWVDd1ltd3J5aW41WUFDaEJ6Z0Z0aW8yaEtHTWcxN0E3Z3NvcEVfdVFBSWZCb2U0MjNVa3R3dndqd1A0ajRFY3RpTmhGMExiQXEtRlZfNW9nOHZ5ZTZfY0RyVTBzZW5CQjFWQ1UtcnZ3WE9kNmRPZENhSjlCWHozNQ?oc=5",
+      "source": "Risk & Insurance",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "architect shortage commercial construction 2025 2026",
+      "title": "2026 Construction Industry Forecast - Glass Magazine - NGA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02a1FUVGdGOWdvUEI3YWNBR2RnZ040eGpFXzRDdEhBQXFJS1hTRC1ONnBXRG5yTWVSeXp5RERhek5GbGFnSDJrZ09LcWZCS0xCTDBuXzA2azYxVmpOLWNST3FFaVdpcmZONi1jWUFjc3ZoMkNLVm5CdUpSaE9iUQ?oc=5",
+      "source": "Glass Magazine - NGA",
+      "published": "Wed, 03 Dec 2025 08:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2025 BLS QCEW private NAICS 541310, 541330, and 2362 state records with May 2023-May 2025 BLS OEWS architects (17-1011), architectural/civil drafters (17-3011), civil (17-2051), and mechanical engineers (17-2141) plus Census C30 nonresidential and office (incl. data centers) SAAR spending.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "ad9d6c9471960955d4d450bf0d451623653858a7c2afa2dd306000208d4f9fc8"
+}

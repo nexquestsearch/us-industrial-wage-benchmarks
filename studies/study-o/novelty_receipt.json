@@ -1,0 +1,186 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-supply-chain-logistics-plant-ops-executive-workforce",
+  "topic_title": "U.S. Supply Chain, Logistics and Plant Operations Executive Workforce",
+  "sector": "Supply Chain & Executive",
+  "checked_utc": "2026-12-24T00:48:41Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "supply chain manager plant manager shortage BLS 2025 2026",
+    "warehousing vs trucking employment BTS freight index",
+    "industrial production managers vs chief executives BLS OEWS"
+  ],
+  "successful_queries": 2,
+  "query_errors": [
+    {
+      "query": "warehousing vs trucking employment BTS freight index",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=warehousing+vs+trucking+employment+BTS+freight+index&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "distinctive_join_terms": [
+    "QCEW NAICS 493 484 1013",
+    "BTS TSIFRGHT freight index",
+    "BLS OEWS 11-3071 11-3051 11-1011",
+    "manufacturing workers per plant manager 2025"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 24,
+  "max_overlap_score": 0.1111,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "supply chain manager plant manager shortage BLS 2025 2026",
+      "title": "Manufacturing industry lost 2,000 jobs in April: BLS - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZLUzFqMGRuVTFWVGJqNWs1YUdheEZ2eGZYbTFRajAwVnRpcDh3RGJ0QUFadUUyM2h5UE9lOEowVldkWlVCOUpVS00tQ0cwbzFOVGR1cXozcGE3d3JVUUFOcmRwbk0yV0J6QjZ4Zm5ENEgzZWJ0el95V1FtS2Njc1ZSLWdwMXZ0WmxlX3VaZVpRTEsyaHVDYWJySGU5Z1VQc0FzWUhucXczUkhiX2ZOS0l4NGlIQQ?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Mon, 11 May 2026 07:00:00 GMT",
+      "overlap_score": 0.1111,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "supply chain manager plant manager shortage BLS 2025 2026",
+      "title": "Best Online Supply Chain Management Programs of 2025 - BestColleges",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BbnUxZkdaMUhNVmItcHNiVkZ6Um9zTzB2UDlEbThGSTZfd3dkdUpKWHplcDhrd283SXRENDZkX1dsbzhIcFFscW9wX09zOUcwOHBDSHpxbzV2U0x4X0hIN3VHbXJ4SW9qLXpPc015RmhBMUFRMjJ6Z2p4S3o?oc=5",
+      "source": "BestColleges",
+      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.1111,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "supply chain manager plant manager shortage BLS 2025 2026",
+      "title": "Manufacturing PMI\u00ae at 47.9%; December 2025 ISM\u00ae Manufacturing PMI\u00ae Report - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXlOQnE4aXExR0EyY1BieDlUd0ZPYnRLVlF4UzVZeWctNTNkY0RSVkI0aUtocU42MzNrZXduTEJPQTRHbU9PWmktTk15YzdhZUdIaXRZX19LbHY0Q3hiWmtONTh5VTBUWDRmdHpZc2Q2OVFLNVVXY19KY0s2Q3VZNGptcEVaSjlnd203bWR6WmdXZTlUX05EcGRvZlpfRndSZU9IY1J1dEprLUI0WDRsblJ0dWRhelBWUDdYdkxwRmMyQQ?oc=5",
+      "source": "PR Newswire",
+      "published": "Mon, 05 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "supply chain manager plant manager shortage BLS 2025 2026",
+      "title": "Manufacturing industry gained 7,000 jobs in May - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUNXVmFvZUdPRGdPVGw1Yzlwd3ktUzNJR0hteFVuZUVzVV9mZlJVblo0ZlRqaVczb0U4VmF5bU1MV1lJcmtvd1hQOUx5QVNNakhmUHNEa3d1MFlGdlFWQzE3OXBDYTF4SXV3N0ZBN2NpZ2FGQXU0UmdBYm03aGJCWjVmWG1rNVBtcW14N1JmVFM4UDUtSWY0U3lJbXlyV3NhQ2tMMmtzcw?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "supply chain manager plant manager shortage BLS 2025 2026",
+      "title": "US manufacturing adds 16,000 jobs in August - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzBMMWUxOFdBV1dmNzVDN0FXM1RzZlp2VFFHVkdZRmMtOEpuX3VPN3RadkNhZGE5cnpaQUlqSTZwUW5EaXBWS1lsTjExMC12a1N3bm16Wl9SS1RhemdPQjVBWFJHVVVWSE5lVFZTYk9ObnNWeUlSZExFM1dnX1hrLUdnVXNqbmhsaEZpWnFUdW9OS1U?oc=5",
+      "source": "Manufacturing Dive",
+      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-1021 General and Operations Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1heUVVOE4wcHd1WFRMRzB0OUUtdXlJZmR0cTJZTU5nNWhtZ2VFOEFCWjZSRjJVMGxGb2QxRmNUZy1VT0NkWDY3Qy1MLUUzczhzZ3loeHJNUFRrUQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 15 Apr 2024 05:04:17 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "Charlotte's highest-paid occupations include healthcare careers, executive leadership and legal professions - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDEyZnB3cHMwUlRBVmZCMEhBcDNONHAtZ2hEdGQzemNGTmo5bWtfaGZHWkRFRmZVRGN0Y3FYNUJEOHA2MWkwMEdmYXEwR0htaXNZajU4UzF6d1BGVERCUE1IUU5Qekx0RjBQYWg4QU5HMGFZRXhKSmxmM0RKNU1GY1pGWWM1a3VXX21Odk16TUJGUGVlcUU5QkJjZHNwdXU5QWQ5Zw?oc=5",
+      "source": "The Business Journals",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0556,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-0000 Management Occupations (Major Group) - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTW9hUW9ndEFqeWhzRUhQR0Y1dW9nZWcxSWZJVjBhTjZGbjVJWmtIb3lMZ1VGU3dQMkdXQkxqdGlnZUtjOWJBcnh0UGcwY1gtaXAzRk1UNVdsQQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 25 Apr 2023 07:00:00 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-1011 Chief Executives - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUk5lMmlLMjloMEpTTnVFaWhlb1hsVHBrWlhEOUVCdDNLUkFHMVlDOURWVmNDSkNBc1RHNFlaT2oxaWNfd1RkMkVEWGV1ZWR1ZlYwc1BXZzY5Zw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 18:08:40 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-1011 Chief Executives - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oc1MwNDRtWkxzVjJiU1NWM1BZbUFoeDlOTEV1VWR1aUZ3ZlRXVS1qYXh4VXIwTkY1S210cWxFZVFMblNuRnhnQm8yQUo3YkVmZ0VBT1A1NDRMZw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 25 Jun 2023 17:31:52 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-3051 Industrial Production Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DY2FuUXNHUmpIZE1iRVBpMHA1elg2alc2Tll4dDFZcUplbFlWelZVaXNObERGbnVNRGluQUZ5eGxtSnk2aTA5eHBhT3psTUR6SjJhV0oxeTRYdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 15 Apr 2024 04:57:05 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-3051 Industrial Production Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KeGlhODJmR1lhVVBwbHFySW11YW45Y1cyRzZBak1seVNpU1lWM1BaYnMxVWpfVHJnQk5pTnRvOGcwQWVZeVZmQl9tYjd0LVZwNEVsX3pQdEV5Zw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Thu, 27 Jul 2023 13:47:40 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-3051 Industrial Production Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84cGUtZERlZmRvN0VLemRscUg3bTRXU0JBakF0ZWp0X3JablBJLVRXVlNRbVpwY1dxb1lTLWZvWkZPSXJVdnkyelJPdkI3YnZtQjZnR2t2V1d3QQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 08 Aug 2022 00:57:09 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-3051 Industrial Production Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yT0dQdEFhN3JNeFpPYkVlblctZEQxMTdJVlBNRzUxeFpxaDNMbGt6SnktQ0hqOTFWaEo2WF9pVnhpVC1XSXItUEdVUkg0MmdqTWFsdU5na0lJUQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Wed, 01 Apr 2020 10:58:46 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial production managers vs chief executives BLS OEWS",
+      "title": "11-9199 Managers, All Other - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IVERZRFhjaHpsY2U2ZnlNRFlva1ZwTDhDLVFyZVdJOHJfNV9Md2VFWmQtYXJmRzM1c2dTVl90dkdJYUc3cE5vQXVYUWFVNlh4QUVBYzVrNTNxZw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Sun, 14 Apr 2024 17:28:55 GMT",
+      "overlap_score": 0.0,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2023-2025 baseline BLS QCEW private NAICS 493, 484, and Manufacturing supersector 1013 state records with U.S. DOT BTS Freight TSI (TSIFRGHT) and May 2023-May 2025 BLS OEWS all-industry employment and CPI-U deflated wages across five leadership SOCs (11-3071, 11-3051, 13-1081, 11-1021, 11-1011).",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "0c6767f96a4f368307ceac35cd7b809236f11fd0e3fce109def8318f091b0a06"
+}

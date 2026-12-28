@@ -1,0 +1,1178 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-g-aerospace-defense-federal-awards-vs-engineering-workforce",
+  "slug": "aerospace-defense-federal-awards-vs-engineering-workforce",
+  "route_path": "/resources/aerospace-defense-federal-awards-vs-engineering-workforce/",
+  "title": "U.S. Aerospace & Defense Federal Awards vs. Engineering Workforce",
+  "meta_title": "Aerospace Awards vs. Engineering Workforce | NexQuest",
+  "meta_description": "USAspending DoD and NASA FY2021-FY2026 contract awards joined with BLS QCEW NAICS 3364 plants and May 2023-2025 OEWS pay across 5 aerospace roles.",
+  "dek": "DoD and NASA prime contract awards (NAICS 3364 and 541715, US51) climbed +59.74% from FY2021 to $167.95B in FY2025 and $176.87B in FY2026 (+68.22% nominal). Over May 2023 to May 2025, Machinists (SOC 51-4041) declined -1.26% in headcount while posting +9.33% real median wage growth.",
+  "sector": "Engineering",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "USAspending contracts (FY2021-FY2026) + BLS QCEW 3364 plants + BLS OEWS/CPI-U wages (May 2023-May 2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "usaspending-dod-nasa",
+      "name": "USAspending.gov DoD & NASA Contracts (NAICS 3364, 541715)",
+      "url": "https://api.usaspending.gov/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Federal FY2021-FY2026 place of performance"
+    },
+    {
+      "id": "bls-qcew-3364",
+      "name": "BLS QCEW Private NAICS 3364 Aerospace Mfg (2023 & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 to May 2025 state and national releases"
+    }
+  ],
+  "citation_allowlist": [
+    "https://api.usaspending.gov/",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 40,
+  "exclusion_ledger": [
+    {
+      "reason": "below_1000_ie_floor",
+      "label": "Small-Workforce Jurisdictions (<1,000 BLS IEs)",
+      "dropped_count": 11,
+      "scope": "headline_cohort",
+      "notes": "11 jurisdictions (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS IEs (17-2112) and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+  "additional_csv_files": [
+    {
+      "path": "macro_aero_reconciliation.csv",
+      "sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "label": "Download FY2021-FY2026 Awards, Agency Split & 5-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-aero-top10-states.png",
+      "path": "chart-aero-top10-states.png",
+      "sha256": "77726d12bf56fba447c35aaea00ed9c2eddc93c8f918ffab27617d809b709ace",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by FY2025 DoD and NASA prime contract awards, led by Texas at $46.82B, California at $16.61B, and Arizona at $12.42B.",
+      "caption": "Figure 1. Top 10 eligible U.S. states (n=40; >=1,000 May 2025 BLS Industrial Engineers, EMP_PRSE <=30%) ranked by FY2025 DoD and NASA aerospace/defense prime contract obligations (NAICS 3364 + 541715), led by Texas (27.88% of US51 total).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "awards_fy2025_usd",
+        "secondary_value_column": "soc_17_2112_emp",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 46819495377,
+            "secondary_value": 30980
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 16610629139,
+            "secondary_value": 32680
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 12415955248,
+            "secondary_value": 7520
+          },
+          {
+            "label": "Connecticut",
+            "row_key": "Connecticut",
+            "value": 11840567724,
+            "secondary_value": 6020
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 11666827765,
+            "secondary_value": 14050
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 8686605017,
+            "secondary_value": 5580
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 8519884936,
+            "secondary_value": 7650
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 5737957003,
+            "secondary_value": 5070
+          },
+          {
+            "label": "Washington",
+            "row_key": "Washington",
+            "value": 5524500176,
+            "secondary_value": 6130
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 5226720462,
+            "secondary_value": 5200
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-aero-awards-fy21-26.png",
+      "path": "chart-aero-awards-fy21-26.png",
+      "sha256": "59db23615f38270c7aa6ec5b2a7c58e1abe9e38d7e5912b6a607a206618f9380",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of US51 DoD and NASA prime contract awards from FY2021 ($105.14B) to FY2026 ($176.87B).",
+      "caption": "Figure 2. U.S. (50 states + DC) DoD and NASA aerospace/defense prime contract obligations by Federal Fiscal Year (FY2021 to FY2026), rising +59.74% through FY2025 and +68.22% through FY2026.",
+      "chart_data_spec": {
+        "csv_file": "macro_aero_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "amount_usd",
+        "series": [
+          {
+            "label": "FY2021 DoD+NASA Awards (US51)",
+            "row_key": "FY2021 DoD+NASA Awards (US51)",
+            "value": 105142977443
+          },
+          {
+            "label": "FY2022 DoD+NASA Awards (US51)",
+            "row_key": "FY2022 DoD+NASA Awards (US51)",
+            "value": 115276007733
+          },
+          {
+            "label": "FY2023 DoD+NASA Awards (US51)",
+            "row_key": "FY2023 DoD+NASA Awards (US51)",
+            "value": 154123398104
+          },
+          {
+            "label": "FY2024 DoD+NASA Awards (US51)",
+            "row_key": "FY2024 DoD+NASA Awards (US51)",
+            "value": 135156516236
+          },
+          {
+            "label": "FY2025 DoD+NASA Awards (US51)",
+            "row_key": "FY2025 DoD+NASA Awards (US51)",
+            "value": 167950856802
+          },
+          {
+            "label": "FY2026 DoD+NASA Awards (US51)",
+            "row_key": "FY2026 DoD+NASA Awards (US51)",
+            "value": 176869532432
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-aero-pay-spread.png",
+      "path": "chart-aero-pay-spread.png",
+      "sha256": "6c1248c1d479b13d049742368b48af5ad3f972896f4a7b4ad4c49035ba49e982",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Aerospace Engineers ($134,960 / $205,890), Mechanical Engineers ($104,110 / $164,340), Industrial Engineers ($102,440 / $159,860), Machinists ($58,750 / $80,010), and Inspectors & Testers ($48,570 / $77,860).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 5 aerospace and defense engineering and production SOC occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_aero_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Aerospace Engineers",
+            "row_key": "Aerospace Engineers",
+            "value": 134960.0,
+            "secondary_value": 205890.0
+          },
+          {
+            "label": "Mechanical Engineers",
+            "row_key": "Mechanical Engineers",
+            "value": 104110.0,
+            "secondary_value": 164340.0
+          },
+          {
+            "label": "Industrial Engineers",
+            "row_key": "Industrial Engineers",
+            "value": 102440.0,
+            "secondary_value": 159860.0
+          },
+          {
+            "label": "Machinists",
+            "row_key": "Machinists",
+            "value": 58750.0,
+            "secondary_value": 80010.0
+          },
+          {
+            "label": "Inspectors & Testers",
+            "row_key": "Inspectors & Testers",
+            "value": 48570.0,
+            "secondary_value": 77860.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "fy25_us51_awards_usd",
+      "label": "FY2025 DoD+NASA Awards (US51)",
+      "value": 167950856800,
+      "formatted": "$167.95B",
+      "format_spec": "usd_b_2",
+      "numerator": 167950856800,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "NAICS 3364 + 541715 prime contracts (US51)",
+      "formula": "sum(awards_fy2025_usd)",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": [
+        "chart-aero-awards-fy21-26.png"
+      ]
+    },
+    {
+      "id": "fy26_us51_awards_usd",
+      "label": "FY2026 DoD+NASA Awards (US51)",
+      "value": 176869532427,
+      "formatted": "$176.87B",
+      "format_spec": "usd_b_2",
+      "numerator": 176869532427,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "NAICS 3364 + 541715 prime contracts (US51)",
+      "formula": "sum(awards_fy2026_usd)",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": [
+        "chart-aero-awards-fy21-26.png"
+      ]
+    },
+    {
+      "id": "fy21_25_awards_chg_pct",
+      "label": "Awards Growth (FY2021-FY2025)",
+      "value": 59.74,
+      "formatted": "+59.74%",
+      "format_spec": "signed_pct_2",
+      "numerator": 62807879354,
+      "denominator": 105142977446,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "US51 nominal contract obligations FY21-FY25",
+      "formula": "(FY2025 - FY2021) / FY2021",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": []
+    },
+    {
+      "id": "tx_fy25_share_pct",
+      "label": "Texas Share of FY2025 Awards",
+      "value": 27.88,
+      "formatted": "27.88%",
+      "format_spec": "pct_2",
+      "numerator": 46819495377,
+      "denominator": 167950856800,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas awards share of $167.95B US51 FY2025 total",
+      "formula": "TX / sum(US51 FY2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": [
+        "chart-aero-top10-states.png"
+      ]
+    },
+    {
+      "id": "soc_51_4041_emp_chg_pct",
+      "label": "Machinists Emp (May 2023-25)",
+      "value": -1.2624,
+      "formatted": "-1.26%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3670,
+      "denominator": 290720,
+      "sample_n": 287050,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023-2025 BLS OEWS national",
+      "formula": "SOC 51-4041 emp % chg",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_4041_real_wage_chg_pct",
+      "label": "Machinists Real Wage (May 23-25)",
+      "value": 9.326,
+      "formatted": "+9.33%",
+      "format_spec": "signed_pct_2",
+      "numerator": 4741.36,
+      "denominator": 50840,
+      "sample_n": 287050,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "SOC 51-4041 real median (CPI-U +5.70%)",
+      "formula": "deflate_real (CPI-U)",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": [
+        "chart-aero-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2011_emp_chg_pct",
+      "label": "Aero Eng Emp (May 2023-25)",
+      "value": 1.5752,
+      "formatted": "+1.58%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1050,
+      "denominator": 66660,
+      "sample_n": 67710,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023-2025 BLS OEWS national",
+      "formula": "SOC 17-2011 emp % chg",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_3364_estabs_2025",
+      "label": "NAICS 3364 Estabs (2025)",
+      "value": 4749,
+      "formatted": "4,749",
+      "format_spec": "int",
+      "numerator": 4749,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private aerospace mfg plants",
+      "formula": "sum(qcew_3364_estabs_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_4041_med_2025",
+      "label": "Machinists National Median Wage (May 2025)",
+      "value": 58750,
+      "formatted": "$58,750",
+      "format_spec": "usd",
+      "numerator": 58750,
+      "denominator": 1,
+      "sample_n": 287050,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS straight-time gross median (SOC 51-4041)",
+      "formula": "sum_filter(median_2025) for SOC_51_4041",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": [
+        "chart-aero-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2011_med_2025",
+      "label": "Aerospace Engineer National Median Wage (May 2025)",
+      "value": 134960,
+      "formatted": "$134,960",
+      "format_spec": "usd",
+      "numerator": 134960,
+      "denominator": 1,
+      "sample_n": 67710,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS straight-time gross median (SOC 17-2011)",
+      "formula": "sum_filter(median_2025) for SOC_17_2011",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": [
+        "chart-aero-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2011_real_wage_chg_pct",
+      "label": "Aerospace Engineer Real Median Wage Change (2023-25)",
+      "value": -2.3248,
+      "formatted": "-2.32%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3038.98,
+      "denominator": 130720,
+      "sample_n": 67710,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 SOC 17-2011 real median wage change",
+      "formula": "deflate_real(SOC 17-2011 May 2023-2025 via CPI-U)",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_9061_emp_chg_pct",
+      "label": "Inspectors & Testers Emp Growth (2023-25)",
+      "value": 2.1792,
+      "formatted": "+2.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 12740,
+      "denominator": 584630,
+      "sample_n": 597370,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national (SOC 51-9061)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 51-9061",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "label": "Industrial Engineer Emp Growth (2023-25)",
+      "value": 9.8747,
+      "formatted": "+9.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": 32870,
+      "denominator": 332870,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national (SOC 17-2112)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2112",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "label": "Mechanical Engineer Emp Growth (2023-25)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2023 to May 2025 BLS OEWS national (SOC 17-2141)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2141",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS CPI-U (CUUR0000SA0, NSA) May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "csv_sha256": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+      "chart_files": []
+    },
+    {
+      "id": "fy21_26_awards_chg_pct",
+      "label": "US51 Awards Growth (FY2021 to FY2026)",
+      "value": 68.22,
+      "formatted": "+68.22%",
+      "format_spec": "signed_pct_2",
+      "numerator": 71726554981,
+      "denominator": 105142977446,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "US51 nominal contract obligations FY2021 to FY2026",
+      "formula": "100 * (FY2026 - FY2021) / FY2021",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_awards_per_ie_usd",
+      "label": "40-State FY2025 Awards per IE",
+      "value": 461547.0,
+      "formatted": "$461,547",
+      "format_spec": "usd",
+      "numerator": 166217073824,
+      "denominator": 360130,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "40 states (>=1,000 May 2025 IEs, RSE <=30%)",
+      "formula": "sum(awards_fy2025_usd) / sum(soc_17_2112_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 IEs, EMP_PRSE <=30%)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS IEs (17-2112) and EMP_PRSE <=30%",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "aerospace defense federal contracts",
+    "USAspending DoD NASA",
+    "NAICS 3364 541715",
+    "aerospace engineers SOC 17-2011",
+    "machinists SOC 51-4041",
+    "BLS OEWS May 2025"
+  ],
+  "measurement_technique": "Public-record cross-join of USAspending.gov FY2021-FY2026 DoD and NASA prime contract awards (NAICS 3364 + 541715), BLS QCEW private NAICS 3364 establishments, and May 2023-2025 BLS OEWS employment and CPI-U deflated wages across 5 SOCs.",
+  "variable_measured": [
+    "FY2021-FY2026 DoD & NASA Prime Contract Awards (USD)",
+    "BLS QCEW Private NAICS 3364 Establishments and Employment",
+    "May 2023 to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "fy25_us51_awards_usd",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "awards_fy2025_usd"
+    },
+    {
+      "id": "fy26_us51_awards_usd",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "awards_fy2026_usd"
+    },
+    {
+      "id": "fy21_25_awards_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "awards_fy2025_usd"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "awards_fy2021_usd"
+      }
+    },
+    {
+      "id": "fy21_26_awards_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "awards_fy2026_usd"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "awards_fy2021_usd"
+      }
+    },
+    {
+      "id": "tx_fy25_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "awards_fy2025_usd",
+      "where": {
+        "state_code": "TX"
+      }
+    },
+    {
+      "id": "qcew_3364_estabs_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3364_estabs_2025"
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "major_cohort_awards_per_ie_usd",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "awards_fy2025_usd",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "soc_17_2112_emp",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "soc_51_4041_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_4041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_4041"
+        }
+      }
+    },
+    {
+      "id": "soc_51_4041_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_51_4041"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_51_4041"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_51_4041_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_51_4041"
+      }
+    },
+    {
+      "id": "soc_17_2011_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2011"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2011_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_aero_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2011"
+      }
+    },
+    {
+      "id": "soc_17_2011_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_51_9061_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_9061"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_9061"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_aero_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cohort_reconcile_51",
+      "op": "exclusion_reconcile",
+      "scope": "headline_cohort",
+      "total_raw_rows": 51,
+      "included_rows": 40,
+      "target_value": 40
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "fy25_us51_awards",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "awards_fy2025_usd"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_3364_estabs",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_3364_estabs_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "non_us51_geo",
+      "entity": "USAspending Territory & Blank-State Isolation",
+      "note": "In FY2025, 3 non-US51 rows ($31.19M across PR, GU, and blank) are isolated from US51 totals in macro_aero_reconciliation.csv."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures straight-time gross annual wages (excluding overtime, nonproduction bonuses, equity, per diem, relocation, and benefits) across all industries rather than aerospace-only firms. Elevated relative standard error (EMP_PRSE above 30%) appears in SOC 17-2011 for AK (36.3%), HI (35.1%), IA (36.4%), LA (45.1%), MN (43.6%), NE (31.2%), and NV (38.3%); 8 states are unpublished and MI employment is suppressed."
+    },
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW 2025 NAICS 3364 Suppression",
+      "note": "QCEW 2025 private NAICS 3364 publishes all 51 establishment counts (4,749 total) while suppressing employment ('N') in 8 states (DC, HI, IA, ME, ND, RI, SD, WY); suppressed cells remain blank rather than zero."
+    },
+    {
+      "dimension": "rolling_panels",
+      "entity": "BLS Rolling Semi-Annual Panels",
+      "note": "May 2023 and May 2025 BLS state releases share 2 of 6 rolling semi-annual panels; two-year employment shifts exceeding one-third or exact carryovers are flagged in rolling_panel_flag. Contract awards reflect nominal place-of-performance obligations, not multi-year outlay timing."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:31:05Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "1a918c88168d48265efeda36a363eb97b328c842131b3f573d711d18c4eedd56",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "aerospace-defense-federal-awards-vs-engineering-workforce_verification_brief.pdf",
+    "path": "aerospace-defense-federal-awards-vs-engineering-workforce_verification_brief.pdf",
+    "sha256": "348a714073de9678fd2999082070d2659b2b031b1836b2051dd2be09f9e97d92",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied to May 2023 to May 2025 BLS OEWS national straight-time gross median annual wages across 5 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 and May 2025 state estimates share two overlapping panels; shifts exceeding one-third or exact carryovers are flagged. SOC 17-2011 (Aerospace Engineers) is unpublished in 8 states, suppresses MI employment, and carries relative standard error above 30% in 7 states."
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 350.0,
+      "detail": "AR tot_emp: 40->180 (+350.00%)"
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 77.71,
+      "detail": "AZ tot_emp: 1750->3110 (+77.71%)"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.33,
+      "detail": "HI tot_emp: 30->40 (+33.33%)"
+    },
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -70.15,
+      "detail": "IL tot_emp: 670->200 (-70.15%)"
+    },
+    {
+      "state": "LA",
+      "state_name": "Louisiana",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -40.0,
+      "detail": "LA tot_emp: 150->90 (-40.00%)"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -44.0,
+      "detail": "MN tot_emp: 250->140 (-44.00%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 116.67,
+      "detail": "NE tot_emp: 60->130 (+116.67%)"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 200.88,
+      "detail": "NJ tot_emp: 1130->3400 (+200.88%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 56.41,
+      "detail": "TN tot_emp: 390->610 (+56.41%)"
+    },
+    {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "soc_code": "17-2011",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 50.0,
+      "detail": "WI tot_emp: 80->120 (+50.00%)"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.02,
+      "detail": "MD tot_emp: 2910->3900 (+34.02%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.33,
+      "detail": "ME tot_emp: 750->1030 (+37.33%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.5,
+      "detail": "NM tot_emp: 800->1140 (+42.50%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.2,
+      "detail": "NV tot_emp: 980->1570 (+60.20%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.1,
+      "detail": "OR tot_emp: 4060->5810 (+43.10%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "17-2112",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "WY tot_emp=240 unchanged 2023->2025"
+    },
+    {
+      "state": "AK",
+      "state_name": "Alaska",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -33.33,
+      "detail": "AK tot_emp: 180->120 (-33.33%)"
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -46.67,
+      "detail": "DC tot_emp: 300->160 (-46.67%)"
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -38.0,
+      "detail": "DE tot_emp: 500->310 (-38.00%)"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "51-4041",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "HI tot_emp=260 unchanged 2023->2025"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 71.59,
+      "detail": "KY tot_emp: 3520->6040 (+71.59%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 59.01,
+      "detail": "MO tot_emp: 5270->8380 (+59.01%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 53.7,
+      "detail": "SD tot_emp: 540->830 (+53.70%)"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -38.89,
+      "detail": "VT tot_emp: 360->220 (-38.89%)"
+    },
+    {
+      "state": "WV",
+      "state_name": "West Virginia",
+      "soc_code": "51-4041",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 49.12,
+      "detail": "WV tot_emp: 1140->1700 (+49.12%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

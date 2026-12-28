@@ -1,0 +1,2237 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-b-grid-queue-megawatts-vs-electrical-workforce",
+  "slug": "us-grid-queue-megawatts-vs-electrical-workforce",
+  "route_path": "/resources/us-grid-queue-megawatts-vs-electrical-workforce/",
+  "title": "U.S. Grid Interconnection Queue vs. Electrical Workforce by State",
+  "meta_title": "U.S. Grid Queue vs. Electrical Workforce | NexQuest",
+  "meta_description": "LBNL Queued Up 2026 primary-resource and late-stage IA megawatts joined with May 2023-2025 BLS electrical workforce and CPI-U wages across 50 states and DC.",
+  "dek": "Across 8,460 state-mapped U.S. grid queue projects totaling 1,736,128.4 MW of primary-resource capacity (mw_1), 23.94% (415,714.4 MW) sits in IA Executed or Construction stages, representing 2.09 MW/EE (megawatts per May 2025 BLS all-industry Electrical Engineer) across 50 U.S. states and DC (2.06 MW/EE across the 38 contiguous major-workforce states).",
+  "sector": "Energy",
+  "published_date": "2026-12-17",
+  "modified_date": "2026-12-17",
+  "data_vintage": "LBNL Queued Up 2026 + BLS OEWS (2023-2025) + CPI-U",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "lbnl-queued-up-2026",
+      "name": "LBNL Queued Up 2026 Edition",
+      "url": "https://emp.lbl.gov/queues",
+      "retrieved_date": "2026-12-17",
+      "source_class": "public_research_lab",
+      "vintage": "Active and historical queues through December 31, 2025"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023 to May 2025, SOC 17-2071, 49-9051, 47-2111)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-17",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 to May 2025 state and national releases"
+    },
+    {
+      "id": "bls-cpi-u-may-2023-2025",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, May 2023 to May 2025)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-17",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 (304.127) to May 2025 (321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://emp.lbl.gov/queues",
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 8513,
+  "included_rows": 8460,
+  "exclusion_ledger": [
+    {
+      "reason": "foreign_mx_caiso_isolated",
+      "label": "Foreign Mexico CAISO Requests",
+      "dropped_count": 4,
+      "scope": "lbnl_active_geo",
+      "notes": "4 active CAISO projects located in Mexico (state='MX'; q_id 1660, 1824, 2224 Wind; 2162 Solar+Battery; 1,896.23 MW mw_1 / 2,182.36 MW multi-resource; 2 IA Executed totaling 1,301.0 MW) isolated from state-mapped U.S. ratios."
+    },
+    {
+      "reason": "null_or_blank_state_isolated",
+      "label": "Unassigned or Multi-State Active Rows",
+      "dropped_count": 49,
+      "scope": "lbnl_active_geo",
+      "notes": "49 active unassigned or multi-state projects (19 West, 17 MISO, 10 ERCOT, 3 PJM; 6,916.81 MW mw_1; 3 West IA Executed totaling 654.0 MW) excluded from single-state ratios."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+  "additional_csv_files": [
+    {
+      "path": "regional_summary.csv",
+      "sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "label": "Download 9-Region ISO & Historical Completion CSV"
+    },
+    {
+      "path": "workforce_macro_2023_2025.csv",
+      "sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "label": "Download May 2023-2025 BLS Macro, CPI-U & Geo Reconciliation CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-ia-mw-per-ee.png",
+      "path": "chart-ia-mw-per-ee.png",
+      "sha256": "54e28a1ac6d37394fc09a6cd046399099225c4a845fccd5f230c2e5958ada62f",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of late-stage IA Executed plus Construction primary-resource megawatts per May 2025 BLS Electrical Engineer across 38 major-workforce contiguous states, led by Nevada at 15.64 MW/EE, Oklahoma at 6.93 MW/EE, and Texas at 5.99 MW/EE.",
+      "caption": "Figure 1. Top 10 major-workforce contiguous U.S. states (>=1,000 BLS Electrical Engineers, EMP_PRSE <=30%; n=38 eligible states) ranked by late-stage IA Executed + Construction primary-resource megawatts (mw_1) per May 2025 all-industry BLS Electrical Engineer (SOC 17-2071), against the 2.06 MW/EE 38-state cohort baseline (all-51 baseline: 2.09 MW/EE; 47 covered states excluding NY: 2.21 MW/EE).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "ia_mw_per_bls_elec_eng",
+        "secondary_value_column": "ia_plus_const_mw",
+        "extra_columns": {
+          "ee_emp": "bls_elec_eng_emp"
+        },
+        "series": [
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 15.64,
+            "secondary_value": 17201.1,
+            "ee_emp": 1100
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 6.93,
+            "secondary_value": 14412.8,
+            "ee_emp": 2080
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 5.99,
+            "secondary_value": 124939.0,
+            "ee_emp": 20870
+          },
+          {
+            "label": "Kentucky",
+            "row_key": "Kentucky",
+            "value": 4.84,
+            "secondary_value": 7459.5,
+            "ee_emp": 1540
+          },
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 4.81,
+            "secondary_value": 5102.6,
+            "ee_emp": 1060
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 4.36,
+            "secondary_value": 9162.3,
+            "ee_emp": 2100
+          },
+          {
+            "label": "Idaho",
+            "row_key": "Idaho",
+            "value": 4.07,
+            "secondary_value": 4070.3,
+            "ee_emp": 1000
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 3.74,
+            "secondary_value": 9013.0,
+            "ee_emp": 2410
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 3.39,
+            "secondary_value": 13563.1,
+            "ee_emp": 4000
+          },
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 3.17,
+            "secondary_value": 8127.9,
+            "ee_emp": 2560
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-poi-vs-ia-maturity.png",
+      "path": "chart-poi-vs-ia-maturity.png",
+      "sha256": "2abb64d9b4207fed3273e5d0fdb2821cbaa95a766b5577f047478e52d67adaa9",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing total primary-resource active MW against late-stage IA Executed plus Construction MW across the 10 largest state queues, led by Texas at 437,217 MW primary-resource and 124,939 MW late-stage.",
+      "caption": "Figure 2. Top 10 states by total primary-resource active grid queue megawatts (mw_1) compared against late-stage IA Executed + Construction capacity, showing the 23.94% state-mapped late-stage share.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "poi_active_mw",
+        "secondary_value_column": "ia_plus_const_mw",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 437216.8,
+            "secondary_value": 124939.0
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 130575.6,
+            "secondary_value": 54954.1
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 89829.5,
+            "secondary_value": 8962.5
+          },
+          {
+            "label": "Oregon",
+            "row_key": "Oregon",
+            "value": 77298.2,
+            "secondary_value": 4684.6
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 74081.3,
+            "secondary_value": 10964.5
+          },
+          {
+            "label": "Michigan",
+            "row_key": "Michigan",
+            "value": 58488.5,
+            "secondary_value": 7504.1
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 58129.7,
+            "secondary_value": 13563.1
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 52451.5,
+            "secondary_value": 14412.8
+          },
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 46817.3,
+            "secondary_value": 17201.1
+          },
+          {
+            "label": "Washington",
+            "row_key": "Washington",
+            "value": 39622.6,
+            "secondary_value": 3469.5
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-regional-completion.png",
+      "path": "chart-regional-completion.png",
+      "sha256": "d06e7553df71e02e4b79cec47a459e15135bcfb6f58eeecfd5e212f9868f45a3",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of resolved-only capacity-weighted interconnection completion rates across 9 U.S. regions, ranging from ERCOT at 26.67% down to CAISO at 5.50% around the 11.33% combined resolved rate.",
+      "caption": "Figure 3. NexQuest resolved-only capacity-weighted completion rate across all 9 U.S. regions (29,010 operational + withdrawn rows in LBNL Queued Up 2026, spanning 1995-2025 dated queue-entry years plus 574 undated rows; excludes active requests): 11.33% operational vs. 88.67% withdrawn.",
+      "chart_data_spec": {
+        "csv_file": "regional_summary.csv",
+        "label_column": "region",
+        "value_column": "hist_mw_completion_pct",
+        "secondary_value_column": "hist_resolved_projects",
+        "series": [
+          {
+            "label": "ERCOT",
+            "row_key": "ERCOT",
+            "value": 26.67,
+            "secondary_value": 1771
+          },
+          {
+            "label": "Southeast",
+            "row_key": "Southeast",
+            "value": 15.71,
+            "secondary_value": 3267
+          },
+          {
+            "label": "PJM",
+            "row_key": "PJM",
+            "value": 13.27,
+            "secondary_value": 6418
+          },
+          {
+            "label": "ISO-NE",
+            "row_key": "ISO-NE",
+            "value": 12.28,
+            "secondary_value": 1210
+          },
+          {
+            "label": "SPP",
+            "row_key": "SPP",
+            "value": 10.54,
+            "secondary_value": 2145
+          },
+          {
+            "label": "MISO",
+            "row_key": "MISO",
+            "value": 10.53,
+            "secondary_value": 3778
+          },
+          {
+            "label": "NYISO",
+            "row_key": "NYISO",
+            "value": 7.11,
+            "secondary_value": 1746
+          },
+          {
+            "label": "West",
+            "row_key": "West",
+            "value": 6.73,
+            "secondary_value": 6240
+          },
+          {
+            "label": "CAISO",
+            "row_key": "CAISO",
+            "value": 5.5,
+            "secondary_value": 2435
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "all_active_projects",
+      "label": "Total Active LBNL Queue Projects",
+      "value": 8513,
+      "formatted": "8,513",
+      "format_spec": "int",
+      "numerator": 8513,
+      "denominator": 1,
+      "sample_n": 8513,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "All active LBNL requests (8,460 U.S. + 4 MX + 49 unassigned)",
+      "formula": "sum(active_projects) across 9 LBNL regions",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "all_poi_active_mw",
+      "label": "All-Active Primary Queue (mw_1)",
+      "value": 1744941.7,
+      "formatted": "1,744,941.7 MW",
+      "format_spec": "mw_1",
+      "numerator": 1744941.7,
+      "denominator": 1,
+      "sample_n": 8513,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Primary-resource capacity (mw_1) across all 8,513 active requests",
+      "formula": "sum(poi_active_mw) across 9 LBNL regions",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "us51_active_projects",
+      "label": "State-Mapped U.S. Active Projects",
+      "value": 8460,
+      "formatted": "8,460",
+      "format_spec": "int",
+      "numerator": 8460,
+      "denominator": 1,
+      "sample_n": 8460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Mapped to 50 states + DC (excl. 4 MX & 49 unassigned)",
+      "formula": "sum(active_projects) across 50 states + DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_poi_active_mw",
+      "label": "State-Mapped Primary Queue (mw_1)",
+      "value": 1736128.4,
+      "formatted": "1,736,128.4 MW",
+      "format_spec": "mw_1",
+      "numerator": 1736128.4,
+      "denominator": 1,
+      "sample_n": 8460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Primary-resource mw_1 across 8,460 state-mapped requests",
+      "formula": "sum(poi_active_mw) across 50 states + DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-poi-vs-ia-maturity.png"
+      ]
+    },
+    {
+      "id": "us51_ia_plus_const_mw",
+      "label": "Late-Stage IA+Const Capacity",
+      "value": 415714.4,
+      "formatted": "415,714.4 MW",
+      "format_spec": "mw_1",
+      "numerator": 415714.4,
+      "denominator": 1,
+      "sample_n": 2329,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "IA Executed or Construction mw_1 (2,329 U.S. projects)",
+      "formula": "sum(ia_plus_const_mw) across 50 states + DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-poi-vs-ia-maturity.png"
+      ]
+    },
+    {
+      "id": "us51_ia_share_pct",
+      "label": "Late-Stage IA+Const Share",
+      "value": 23.9449,
+      "formatted": "23.94%",
+      "format_spec": "pct_2",
+      "numerator": 415714.4,
+      "denominator": 1736128.4,
+      "sample_n": 8460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Share of 1,736,128.4 MW state-mapped mw_1 in IA+Const",
+      "formula": "100 * sum(ia_plus_const_mw) / sum(poi_active_mw)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-poi-vs-ia-maturity.png"
+      ]
+    },
+    {
+      "id": "us51_ia_mw_per_ee",
+      "label": "All-51 Late-Stage MW / EE",
+      "value": 2.0914,
+      "formatted": "2.09 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 415714.4,
+      "denominator": 198770,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "415,714.4 MW / 198,770 May 2025 BLS all-industry EEs (51)",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_elec_eng_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "major_cohort_ia_mw_per_ee",
+      "label": "38-State Cohort Late-Stage MW / EE",
+      "value": 2.0586,
+      "formatted": "2.06 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 392381.4,
+      "denominator": 190610,
+      "sample_n": 38,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "392,381.4 MW / 190,610 EEs (38 states, >=1k EE, RSE<=30%)",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_elec_eng_emp) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "all_hybrid_expanded_mw",
+      "label": "All-Active Multi-Resource Nameplate Queue (mw_1+mw_2+mw_3)",
+      "value": 1864963.3,
+      "formatted": "1,864,963.3 MW",
+      "format_spec": "mw_1",
+      "numerator": 1864963.3,
+      "denominator": 1,
+      "sample_n": 8513,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Sum of reported mw_1 + mw_2 + mw_3 capacity across all 8,513 active LBNL requests",
+      "formula": "sum(hybrid_expanded_mw) across all 9 LBNL regions",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "all_hybrid_extra_mw",
+      "label": "All-Active Secondary/Tertiary Capacity (mw_2+mw_3)",
+      "value": 120021.6,
+      "formatted": "120,021.6 MW",
+      "format_spec": "mw_1",
+      "numerator": 120021.6,
+      "denominator": 1,
+      "sample_n": 384,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Reported mw_2 + mw_3 capacity across 384 multi-MW CAISO/West requests (includes 286.13 MW from 1 Mexico CAISO project)",
+      "formula": "sum(hybrid_extra_mw) across all 9 LBNL regions",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "all_hybrid_uplift_pct",
+      "label": "All-Active Multi-Resource Uplift Over mw_1",
+      "value": 6.8783,
+      "formatted": "6.88%",
+      "format_spec": "pct_2",
+      "numerator": 120021.6,
+      "denominator": 1744941.7,
+      "sample_n": 8513,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "All-active reported mw_2 + mw_3 addition (120,021.6 MW) over 1,744,941.7 MW mw_1",
+      "formula": "100 * (sum(hybrid_expanded_mw) - sum(poi_active_mw)) / sum(poi_active_mw)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "us51_hybrid_extra_mw",
+      "label": "State-Mapped U.S. Multi-Resource Addition (mw_2+mw_3)",
+      "value": 119735.6,
+      "formatted": "119,735.6 MW",
+      "format_spec": "mw_1",
+      "numerator": 119735.6,
+      "denominator": 1,
+      "sample_n": 383,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped U.S. mw_2 + mw_3 addition across 383 U.S. multi-MW projects (excludes Mexico CAISO project q_id 2162)",
+      "formula": "sum(hybrid_expanded_mw) - sum(poi_active_mw) across 50 states and DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_hybrid_uplift_pct",
+      "label": "State-Mapped U.S. Multi-Resource Uplift Over mw_1",
+      "value": 6.8967,
+      "formatted": "6.90%",
+      "format_spec": "pct_2",
+      "numerator": 119735.6,
+      "denominator": 1736128.4,
+      "sample_n": 8460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped U.S. mw_2 + mw_3 addition (119,735.6 MW) over 1,736,128.4 MW mw_1",
+      "formula": "100 * (sum(hybrid_expanded_mw) - sum(poi_active_mw)) / sum(poi_active_mw) across 50 states and DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_early_share_pct",
+      "label": "Early-Stage Pre-IA Share of Queue",
+      "value": 76.0551,
+      "formatted": "76.06%",
+      "format_spec": "pct_2",
+      "numerator": 1320414.0,
+      "denominator": 1736128.4,
+      "sample_n": 8460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Share of 1,736,128.4 MW state-mapped primary-resource queue in pre-IA study or unexecuted phases",
+      "formula": "100 * (sum(poi_active_mw) - sum(ia_plus_const_mw)) / sum(poi_active_mw)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_poi_mw_per_ee",
+      "label": "All-51 Primary-Resource Active MW per Electrical Engineer",
+      "value": 8.7344,
+      "formatted": "8.73 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 1736128.4,
+      "denominator": 198770,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped active mw_1 (1,736,128.4 MW) divided by May 2025 BLS OEWS all-industry SOC 17-2071 sum (198,770 EEs)",
+      "formula": "sum(poi_active_mw) / sum(bls_elec_eng_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "cov48_ia_mw_per_ee",
+      "label": "48 Covered Contiguous States Late-Stage MW/EE",
+      "value": 2.1101,
+      "formatted": "2.11 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 415714.4,
+      "denominator": 197010,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Late-stage mw_1 (415,714.4 MW) divided by 197,010 EEs across 48 covered contiguous states",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_elec_eng_emp) excluding AK, HI, DC",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "ex_ny_47_ia_mw_per_ee",
+      "label": "47 Covered States (Excl. NY) Late-Stage MW/EE",
+      "value": 2.2084,
+      "formatted": "2.21 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 415714.4,
+      "denominator": 188240,
+      "sample_n": 47,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Sensitivity excluding NY (unreported NYISO IA phase) and non-covered AK/HI/DC: 415,714.4 MW divided by 188,240 EEs",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_elec_eng_emp) excluding AK, HI, DC, NY",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_poi_mw_per_lineman",
+      "label": "All-51 Primary-Resource Active MW per Power-Line Installer",
+      "value": 13.2448,
+      "formatted": "13.24",
+      "format_spec": "float2",
+      "numerator": 1736128.4,
+      "denominator": 131080,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped active mw_1 divided by May 2025 BLS OEWS SOC 49-9051 state sum (131,080 power-line installers)",
+      "formula": "sum(poi_active_mw) / sum(bls_lineman_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_ia_mw_per_lineman",
+      "label": "All-51 Late-Stage IA+Const MW per Power-Line Installer",
+      "value": 3.1715,
+      "formatted": "3.17",
+      "format_spec": "float2",
+      "numerator": 415714.4,
+      "denominator": 131080,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped late-stage IA+Const mw_1 divided by May 2025 BLS OEWS SOC 49-9051 state sum (131,080 power-line installers)",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_lineman_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "us51_poi_mw_per_electrician",
+      "label": "All-51 Primary-Resource Active MW per Electrician",
+      "value": 2.2927,
+      "formatted": "2.29",
+      "format_spec": "float2",
+      "numerator": 1736128.4,
+      "denominator": 757240,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "State-mapped active mw_1 divided by May 2025 BLS OEWS all-industry SOC 47-2111 state sum (757,240 electricians)",
+      "formula": "sum(poi_active_mw) / sum(bls_electrician_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "major_workforce_state_count",
+      "label": "Major-Workforce Eligible Contiguous States (>=1,000 EEs, RSE <=30%)",
+      "value": 38,
+      "formatted": "38",
+      "format_spec": "int",
+      "numerator": 38,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Contiguous U.S. states covered by LBNL with >=1,000 May 2025 BLS Electrical Engineers and EMP_PRSE <=30% (excludes 13 non-covered, zero-row, small-workforce, or high-RSE jurisdictions)",
+      "formula": "count(major_workforce_eligible == 'true') across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "nv_ia_mw_per_ee",
+      "label": "Nevada Late-Stage IA+Const MW per EE (#1 Major Workforce)",
+      "value": 15.64,
+      "formatted": "15.64 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 17201.1,
+      "denominator": 1100,
+      "sample_n": 1100,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Nevada IA+Const mw_1 (17,201.1 MW) divided by 1,100 May 2025 BLS EEs (18.2% EMP_PRSE)",
+      "formula": "rank_order(#1 major_workforce_eligible by ia_mw_per_bls_elec_eng)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "ok_ia_mw_per_ee",
+      "label": "Oklahoma Late-Stage IA+Const MW per EE (#2 Major Workforce)",
+      "value": 6.93,
+      "formatted": "6.93 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 14412.8,
+      "denominator": 2080,
+      "sample_n": 2080,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Oklahoma IA+Const mw_1 (14,412.8 MW) divided by 2,080 May 2025 BLS EEs",
+      "formula": "rank_order(#2 major_workforce_eligible by ia_mw_per_bls_elec_eng)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "tx_ia_mw_per_ee",
+      "label": "Texas Late-Stage IA+Const MW per EE (#3 Major Workforce)",
+      "value": 5.99,
+      "formatted": "5.99 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 124939.0,
+      "denominator": 20870,
+      "sample_n": 20870,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas IA+Const mw_1 (124,939.0 MW) divided by 20,870 May 2025 BLS EEs",
+      "formula": "rank_order(#3 major_workforce_eligible by ia_mw_per_bls_elec_eng)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": [
+        "chart-ia-mw-per-ee.png"
+      ]
+    },
+    {
+      "id": "tx_poi_share_pct",
+      "label": "Texas Share of State-Mapped Primary-Resource Queue",
+      "value": 25.1834,
+      "formatted": "25.2%",
+      "format_spec": "pct",
+      "numerator": 437216.8,
+      "denominator": 1736128.4,
+      "sample_n": 1904,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas share of state-mapped active mw_1 across ERCOT, SPP, MISO, and non-ISO West",
+      "formula": "100 * poi_active_mw[TX] / sum(poi_active_mw)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "tx_ia_share_pct",
+      "label": "Texas Share of State-Mapped Late-Stage IA+Const Queue",
+      "value": 30.054,
+      "formatted": "30.1%",
+      "format_spec": "pct",
+      "numerator": 124939.0,
+      "denominator": 415714.4,
+      "sample_n": 608,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas share of state-mapped late-stage IA Executed + Construction mw_1",
+      "formula": "100 * ia_plus_const_mw[TX] / sum(ia_plus_const_mw)",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    },
+    {
+      "id": "hist_resolved_projects",
+      "label": "Historical Resolved LBNL Queue Requests (1995-2025 + Undated)",
+      "value": 29010,
+      "formatted": "29,010",
+      "format_spec": "int",
+      "numerator": 29010,
+      "denominator": 1,
+      "sample_n": 29010,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Resolved LBNL workbook rows (4,789 operational + 24,221 withdrawn; 28,436 dated 1995-2025 + 574 undated)",
+      "formula": "sum(hist_resolved_projects) across all 9 LBNL regions",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": [
+        "chart-regional-completion.png"
+      ]
+    },
+    {
+      "id": "hist_mw_completion_pct",
+      "label": "Resolved-Only Capacity-Weighted Completion Rate (NexQuest Calculation)",
+      "value": 11.3265,
+      "formatted": "11.33%",
+      "format_spec": "pct_2",
+      "numerator": 561571.4,
+      "denominator": 4958047.6,
+      "sample_n": 29010,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Share of 4,958,047.6 MW resolved primary-resource mw_1 reaching commercial operation (excludes active requests)",
+      "formula": "100 * sum(hist_operational_mw_poi) / sum(hist_resolved_mw_poi)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": [
+        "chart-regional-completion.png"
+      ]
+    },
+    {
+      "id": "hist_mw_withdrawal_pct",
+      "label": "Resolved-Only Capacity-Weighted Withdrawal Rate (NexQuest Calculation)",
+      "value": 88.6735,
+      "formatted": "88.67%",
+      "format_spec": "pct_2",
+      "numerator": 4396476.2,
+      "denominator": 4958047.6,
+      "sample_n": 29010,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Share of 4,958,047.6 MW resolved primary-resource mw_1 withdrawn prior to operation (excludes active requests)",
+      "formula": "100 * sum(hist_withdrawn_mw_poi) / sum(hist_resolved_mw_poi)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": [
+        "chart-regional-completion.png"
+      ]
+    },
+    {
+      "id": "hist_proj_completion_pct",
+      "label": "Resolved-Only Project-Count Completion Rate (NexQuest Calculation)",
+      "value": 16.5081,
+      "formatted": "16.51%",
+      "format_spec": "pct_2",
+      "numerator": 4789,
+      "denominator": 29010,
+      "sample_n": 29010,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Share of 29,010 resolved LBNL requests reaching commercial operation (excludes active requests)",
+      "formula": "100 * sum(hist_operational_projects) / sum(hist_resolved_projects)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "caiso_uplift_share_pct",
+      "label": "CAISO Share of All-Active Reported Multi-Resource Uplift",
+      "value": 52.6044,
+      "formatted": "52.6%",
+      "format_spec": "pct",
+      "numerator": 63136.6,
+      "denominator": 120021.6,
+      "sample_n": 214,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CAISO share (63,136.6 MW across 214 multi-MW projects) of +120,021.6 MW all-active mw_2+mw_3 addition",
+      "formula": "100 * hybrid_extra_mw[CAISO] / sum(hybrid_extra_mw)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "west_uplift_share_pct",
+      "label": "Non-ISO West Share of All-Active Reported Multi-Resource Uplift",
+      "value": 47.3956,
+      "formatted": "47.4%",
+      "format_spec": "pct",
+      "numerator": 56885.0,
+      "denominator": 120021.6,
+      "sample_n": 170,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Non-ISO West share (56,885.0 MW across 170 multi-MW projects) of +120,021.6 MW all-active mw_2+mw_3 addition",
+      "formula": "100 * hybrid_extra_mw[West] / sum(hybrid_extra_mw)",
+      "csv_file": "regional_summary.csv",
+      "csv_sha256": "4ca31e712e92ee024c0fa2523b58c3d815a3778002e8149c370a449604d92d5a",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_real_wage_chg_pct",
+      "label": "National Electrical Engineer Real Median Wage Growth (May 2023 to May 2025)",
+      "value": 6.7077,
+      "formatted": "+6.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7173.9,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2071 constant-dollar median annual wage change deflated by May 2023 to May 2025 CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 17-2071 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_line_real_wage_chg_pct",
+      "label": "National Power-Line Installer Real Median Wage Growth (May 2023 to May 2025)",
+      "value": 5.5713,
+      "formatted": "+5.57%",
+      "format_spec": "signed_pct_2",
+      "numerator": 4758.98,
+      "denominator": 85420,
+      "sample_n": 131070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 49-9051 constant-dollar median annual wage change deflated by May 2023 to May 2025 CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 49-9051 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_elec_real_wage_chg_pct",
+      "label": "National Electrician Real Median Wage Change (May 2023 to May 2025)",
+      "value": -2.9357,
+      "formatted": "-2.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1808.11,
+      "denominator": 61590,
+      "sample_n": 757220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 47-2111 constant-dollar median annual wage change deflated by May 2023 to May 2025 CPI-U (+5.70%)",
+      "formula": "deflate_real(SOC 47-2111 median May 2023 to May 2025 via CPI-U CUUR0000SA0)",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_nom_wage_chg_pct",
+      "label": "National Electrical Engineer Nominal Median Wage Growth (May 2023 to May 2025)",
+      "value": 12.791,
+      "formatted": "+12.79%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13680,
+      "denominator": 106950,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2071 nominal median annual wage change from May 2023 to May 2025",
+      "formula": "100 * (median_2025 - median_2023) / median_2023 for SOC 17-2071",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_emp_chg_pct",
+      "label": "National Electrical Engineer Employment Growth (May 2023 to May 2025)",
+      "value": 7.1833,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13320,
+      "denominator": 185430,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 17-2071 employment growth from May 2023 (185,430) to May 2025 (198,750)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2071",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_line_emp_chg_pct",
+      "label": "National Power-Line Installer Employment Growth (May 2023 to May 2025)",
+      "value": 9.0705,
+      "formatted": "+9.07%",
+      "format_spec": "signed_pct_2",
+      "numerator": 10900,
+      "denominator": 120170,
+      "sample_n": 131070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 49-9051 employment growth from May 2023 (120,170) to May 2025 (131,070)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 49-9051",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_elec_emp_chg_pct",
+      "label": "National Electrician Employment Growth (May 2023 to May 2025)",
+      "value": 6.2646,
+      "formatted": "+6.26%",
+      "format_spec": "signed_pct_2",
+      "numerator": 44640,
+      "denominator": 712580,
+      "sample_n": 757220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National BLS OEWS SOC 47-2111 employment growth from May 2023 (712,580) to May 2025 (757,220)",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 47-2111",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_nat_median_2025",
+      "label": "National Electrical Engineer Median Annual Wage (May 2025)",
+      "value": 120630,
+      "formatted": "$120,630",
+      "format_spec": "usd",
+      "numerator": 120630,
+      "denominator": 1,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross annual median wage for SOC 17-2071",
+      "formula": "sum_filter(median_2025) for SOC_17_2071",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_nat_p75_2025",
+      "label": "National Electrical Engineer 75th Percentile Annual Wage (May 2025)",
+      "value": 152950,
+      "formatted": "$152,950",
+      "format_spec": "usd",
+      "numerator": 152950,
+      "denominator": 1,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross 75th percentile annual wage for SOC 17-2071",
+      "formula": "sum_filter(p75_2025) for SOC_17_2071",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "bls_ee_nat_p90_2025",
+      "label": "National Electrical Engineer 90th Percentile Annual Wage (May 2025)",
+      "value": 184300,
+      "formatted": "$184,300",
+      "format_spec": "usd",
+      "numerator": 184300,
+      "denominator": 1,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS national straight-time gross 90th percentile annual wage for SOC 17-2071",
+      "formula": "sum_filter(p90_2025) for SOC_17_2071",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS CPI-U (CUUR0000SA0, NSA) cumulative inflation from May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "csv_sha256": "1f87f6d9028ca0c2f494e089d9d6e57aad59fc84361d48eb8ad9fce1ab57907d",
+      "chart_files": []
+    },
+    {
+      "id": "ex_ny_37_ia_mw_per_ee",
+      "label": "37 Eligible States (Excl. NY) Late-Stage MW/EE",
+      "value": 2.1578,
+      "formatted": "2.16 MW/EE",
+      "format_spec": "mw_per_ee",
+      "numerator": 392381.4,
+      "denominator": 181840,
+      "sample_n": 37,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Sensitivity excluding NY (unreported NYISO IA phase) from 38-state eligible cohort: 392,381.4 MW divided by 181,840 EEs",
+      "formula": "sum(ia_plus_const_mw) / sum(bls_elec_eng_emp) [eligible, excl. NY]",
+      "csv_file": "data.csv",
+      "csv_sha256": "934665a499da8ae06a3546bd013f98d6862e5764b9efc6cd1d654505d1e05f7e",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "grid interconnection queue",
+    "LBNL Queued Up 2026",
+    "primary-resource megawatts mw_1",
+    "IA Executed capacity",
+    "May 2025 BLS OEWS",
+    "electrical engineers SOC 17-2071",
+    "power-line installers SOC 49-9051",
+    "electricians SOC 47-2111"
+  ],
+  "measurement_technique": "Public-record cross-join of LBNL Queued Up 2026 primary-resource (mw_1) and late-stage IA Executed + Construction megawatts (through December 31, 2025) with May 2023 to May 2025 BLS OEWS all-industry employment and CPI-U deflated straight-time gross annual wages.",
+  "variable_measured": [
+    "Primary-Resource Active Queue MW (mw_1)",
+    "Reported Multi-Resource Nameplate MW (mw_1+mw_2+mw_3)",
+    "Late-Stage IA Executed + Construction MW",
+    "Post-IA Completion & Resolved-Only Capacity-Weighted Completion Rates",
+    "May 2025 BLS OEWS Electrical Engineer, Power-Line Installer, and Electrician Employment",
+    "May 2023 to May 2025 CPI-U Real Median Annual Wage Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "all_active_projects",
+      "op": "sum",
+      "csv_file": "regional_summary.csv",
+      "column": "active_projects"
+    },
+    {
+      "id": "all_poi_active_mw",
+      "op": "sum",
+      "csv_file": "regional_summary.csv",
+      "column": "poi_active_mw"
+    },
+    {
+      "id": "all_hybrid_expanded_mw",
+      "op": "sum",
+      "csv_file": "regional_summary.csv",
+      "column": "hybrid_expanded_mw"
+    },
+    {
+      "id": "all_hybrid_extra_mw",
+      "op": "sum",
+      "csv_file": "regional_summary.csv",
+      "column": "hybrid_extra_mw"
+    },
+    {
+      "id": "all_hybrid_uplift_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hybrid_expanded_mw"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "poi_active_mw"
+      }
+    },
+    {
+      "id": "us51_active_projects",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "active_projects"
+    },
+    {
+      "id": "us51_poi_active_mw",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "poi_active_mw"
+    },
+    {
+      "id": "us51_hybrid_extra_mw",
+      "op": "diff",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "hybrid_expanded_mw"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      }
+    },
+    {
+      "id": "us51_hybrid_uplift_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "hybrid_expanded_mw"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      }
+    },
+    {
+      "id": "us51_ia_plus_const_mw",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "ia_plus_const_mw"
+    },
+    {
+      "id": "us51_ia_share_pct",
+      "op": "pct",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      }
+    },
+    {
+      "id": "us51_early_share_pct",
+      "op": "pct",
+      "numerator_spec": {
+        "op": "diff",
+        "a_spec": {
+          "op": "sum",
+          "csv_file": "data.csv",
+          "column": "poi_active_mw"
+        },
+        "b_spec": {
+          "op": "sum",
+          "csv_file": "data.csv",
+          "column": "ia_plus_const_mw"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      }
+    },
+    {
+      "id": "us51_poi_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp"
+      }
+    },
+    {
+      "id": "us51_ia_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp"
+      }
+    },
+    {
+      "id": "major_cohort_ia_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw",
+        "where": {
+          "major_workforce_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp",
+        "where": {
+          "major_workforce_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "cov48_ia_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw",
+        "where": {
+          "state": {
+            "not_in": [
+              "AK",
+              "HI",
+              "DC"
+            ]
+          }
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp",
+        "where": {
+          "state": {
+            "not_in": [
+              "AK",
+              "HI",
+              "DC"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ex_ny_47_ia_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw",
+        "where": {
+          "state": {
+            "not_in": [
+              "AK",
+              "HI",
+              "DC",
+              "NY"
+            ]
+          }
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp",
+        "where": {
+          "state": {
+            "not_in": [
+              "AK",
+              "HI",
+              "DC",
+              "NY"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "us51_poi_mw_per_lineman",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "bls_lineman_emp"
+      }
+    },
+    {
+      "id": "us51_ia_mw_per_lineman",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "bls_lineman_emp"
+      }
+    },
+    {
+      "id": "us51_poi_mw_per_electrician",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "poi_active_mw"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "bls_electrician_emp"
+      }
+    },
+    {
+      "id": "major_workforce_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "major_workforce_eligible": "true"
+      }
+    },
+    {
+      "id": "nv_ia_mw_per_ee",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "major_workforce_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "ia_mw_per_bls_elec_eng",
+      "target_entity": "Nevada",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "ok_ia_mw_per_ee",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "major_workforce_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "ia_mw_per_bls_elec_eng",
+      "target_entity": "Oklahoma",
+      "expected_rank": 2,
+      "descending": true
+    },
+    {
+      "id": "tx_ia_mw_per_ee",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "major_workforce_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "ia_mw_per_bls_elec_eng",
+      "target_entity": "Texas",
+      "expected_rank": 3,
+      "descending": true
+    },
+    {
+      "id": "tx_poi_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "poi_active_mw",
+      "where": {
+        "state": "TX"
+      }
+    },
+    {
+      "id": "tx_ia_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "ia_plus_const_mw",
+      "where": {
+        "state": "TX"
+      }
+    },
+    {
+      "id": "hist_resolved_projects",
+      "op": "sum",
+      "csv_file": "regional_summary.csv",
+      "column": "hist_resolved_projects"
+    },
+    {
+      "id": "hist_mw_completion_pct",
+      "op": "pct",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_operational_mw_poi"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_resolved_mw_poi"
+      }
+    },
+    {
+      "id": "hist_mw_withdrawal_pct",
+      "op": "pct",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_withdrawn_mw_poi"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_resolved_mw_poi"
+      }
+    },
+    {
+      "id": "hist_proj_completion_pct",
+      "op": "pct",
+      "numerator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_operational_projects"
+      },
+      "denominator_spec": {
+        "op": "sum",
+        "csv_file": "regional_summary.csv",
+        "column": "hist_resolved_projects"
+      }
+    },
+    {
+      "id": "caiso_uplift_share_pct",
+      "op": "pct",
+      "csv_file": "regional_summary.csv",
+      "column": "hybrid_extra_mw",
+      "where": {
+        "region": "CAISO"
+      }
+    },
+    {
+      "id": "west_uplift_share_pct",
+      "op": "pct",
+      "csv_file": "regional_summary.csv",
+      "column": "hybrid_extra_mw",
+      "where": {
+        "region": "West"
+      }
+    },
+    {
+      "id": "bls_ee_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "bls_line_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_49_9051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_49_9051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "bls_elec_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "bls_ee_nom_wage_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "bls_ee_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "bls_line_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_49_9051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_49_9051"
+        }
+      }
+    },
+    {
+      "id": "bls_elec_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      }
+    },
+    {
+      "id": "bls_ee_nat_median_2025",
+      "op": "sum_filter",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2071"
+      }
+    },
+    {
+      "id": "bls_ee_nat_p75_2025",
+      "op": "sum_filter",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "column": "p75_2025",
+      "where": {
+        "key": "SOC_17_2071"
+      }
+    },
+    {
+      "id": "bls_ee_nat_p90_2025",
+      "op": "sum_filter",
+      "csv_file": "workforce_macro_2023_2025.csv",
+      "column": "p90_2025",
+      "where": {
+        "key": "SOC_17_2071"
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "workforce_macro_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "lbnl_geo_reconcile_us51",
+      "op": "exclusion_reconcile",
+      "scope": "lbnl_active_geo",
+      "total_raw_rows": 8513,
+      "included_rows": 8460,
+      "target_value": 8460
+    },
+    {
+      "id": "ex_ny_37_ia_mw_per_ee",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ia_plus_const_mw",
+        "where": {
+          "major_workforce_eligible": "true",
+          "state": {
+            "not_in": [
+              "NY"
+            ]
+          }
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "bls_elec_eng_emp",
+        "where": {
+          "major_workforce_eligible": "true",
+          "state": {
+            "not_in": [
+              "NY"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us51_poi_active_mw",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "poi_active_mw"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_ia_plus_const_mw",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "ia_plus_const_mw"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_ee_workforce",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "bls_elec_eng_emp"
+    },
+    {
+      "dimension": "region",
+      "scope": "hybrid_multi_mw_uplift",
+      "csv_file": "regional_summary.csv",
+      "entity_column": "region",
+      "count_column": "hybrid_extra_mw"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "region",
+      "entity": "CAISO",
+      "share_pct": 52.6044,
+      "note": "Workbook multi-resource reporting asymmetry: CAISO accounts for 52.6% and non-ISO West accounts for 47.4% of the +120,021.6 MW all-active mw_2 + mw_3 addition (+119,735.6 MW across state-mapped U.S. rows, excluding 286.13 MW from 1 Mexico CAISO project). The 0.0% addition across ERCOT, MISO, PJM, SPP, Southeast, NYISO, and ISO-NE reflects blank mw_2/mw_3 columns in the public LBNL workbook (which omits imputed hybrid storage), not an absence of hybrid projects."
+    },
+    {
+      "dimension": "region",
+      "entity": "NYISO",
+      "note": "NY vs. NYISO phase-reporting reconciliation: New York state holds 187 active projects (184 in NYISO + 3 in ISO-NE; 87 blank, 59 Facility Study, 41 System Impact Study), while the NYISO region holds 190 active projects (184 in NY + 6 in PA; 89 blank, 59 Facility Study, 42 System Impact Study), with 0 rows tagged IA Executed or Construction in LBNL IA_phase_clean. Excluding NY raises the 47-state covered late-stage baseline from 2.11 to 2.21 MW/EE."
+    },
+    {
+      "dimension": "workforce_scope_and_rse",
+      "entity": "BLS OEWS Scope, RSE & Suppression",
+      "note": "BLS OEWS SOC 17-2071 (Electrical Engineers) and 47-2111 (Electricians) measure all-industry employment across semiconductors, manufacturing, construction, and utilities, whereas SOC 49-9051 is concentrated in electric power infrastructure. Elevated EMP_PRSE/MEAN_PRSE values are disclosed per state in data.csv (RI EE 33.7%, WY EE 29.0%, DE EE 25.8%, NV EE 18.2% / Linemen 23.8%, AZ Linemen MEAN_PRSE 11.3%). May 2025 SOC 17-2071 wages are suppressed ('*') in Georgia and Rhode Island (0 top-coded '#' cells across all three SOCs); in the May 2023 to May 2025 comparison, Vermont's May 2023 SOC 17-2071 estimate is unpublished."
+    },
+    {
+      "dimension": "historical_attrition",
+      "entity": "Post-IA & Resolved-Only Attrition",
+      "note": "Per LBNL Queued Up 2026 Sheet 27 (IAs signed 2000-2022, status as of end of 2025), 43% of post-IA capacity (309 GW) reached operation while 41% (296 GW) withdrew (15% active, 1% suspended). Separately, NexQuest's resolved-only calculation across 29,010 operational + withdrawn rows yields 11.33% completion (88.67% withdrawal) and is right-censored because active projects are excluded."
+    },
+    {
+      "dimension": "panel_overlap_and_timing",
+      "entity": "Temporal Offset & BLS Rolling Panels",
+      "note": "A 7-month temporal offset separates LBNL active queues (through December 31, 2025) from May 2025 BLS OEWS workforce counts. Alaska and Hawaii sit outside LBNL's contiguous U.S. sample (7 ISOs/RTOs and 50 non-ISO balancing areas), and DC holds 0 active utility-scale rows. May 2023 to May 2025 BLS state comparisons share 2 of 6 rolling semi-annual panels; two-year employment shifts exceeding one-third or exact carryover (MO 17-2071 at 2,410) are flagged in data_flag in data.csv and logged in reproducible_queries.json."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-18T00:09:32Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "34f9edff23d44a862071174ec4ba7f3e5c5b5a95e571a912f3ea0f3fa311c3d9",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-grid-queue-megawatts-vs-electrical-workforce_verification_brief.pdf",
+    "path": "us-grid-queue-megawatts-vs-electrical-workforce_verification_brief.pdf",
+    "sha256": "d66984a6a552fd44f69352160decbe5e8b7374c47c07b3f207ff3f704f963eed",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "simpson_survival_checks": [
+    {
+      "id": "early_stage_exceeds_late_stage_within_regions",
+      "confounder": "ISO/Region (excluding NYISO where LBNL IA phase is unreported)",
+      "headline_direction": "positive",
+      "min_effect": 0.5,
+      "subgroups": [
+        {
+          "stratum": "ERCOT",
+          "n": 1796,
+          "effect": 41.52
+        },
+        {
+          "stratum": "West",
+          "n": 1603,
+          "effect": 68.08
+        },
+        {
+          "stratum": "MISO",
+          "n": 1646,
+          "effect": 72.62
+        },
+        {
+          "stratum": "SPP",
+          "n": 683,
+          "effect": 50.3
+        },
+        {
+          "stratum": "Southeast",
+          "n": 957,
+          "effect": 40.42
+        },
+        {
+          "stratum": "PJM",
+          "n": 1134,
+          "effect": 46.48
+        },
+        {
+          "stratum": "CAISO",
+          "n": 432,
+          "effect": -0.18
+        },
+        {
+          "stratum": "ISO-NE",
+          "n": 72,
+          "effect": -17.74
+        }
+      ]
+    },
+    {
+      "id": "historical_withdrawal_exceeds_completion_within_regions",
+      "confounder": "ISO/Region (resolved operational + withdrawn rows)",
+      "headline_direction": "positive",
+      "min_effect": 0.5,
+      "subgroups": [
+        {
+          "stratum": "ERCOT",
+          "n": 1771,
+          "effect": 46.66
+        },
+        {
+          "stratum": "West",
+          "n": 6240,
+          "effect": 86.54
+        },
+        {
+          "stratum": "MISO",
+          "n": 3778,
+          "effect": 78.94
+        },
+        {
+          "stratum": "SPP",
+          "n": 2145,
+          "effect": 78.92
+        },
+        {
+          "stratum": "Southeast",
+          "n": 3267,
+          "effect": 68.58
+        },
+        {
+          "stratum": "PJM",
+          "n": 6418,
+          "effect": 73.46
+        },
+        {
+          "stratum": "CAISO",
+          "n": 2435,
+          "effect": 89.0
+        },
+        {
+          "stratum": "NYISO",
+          "n": 1746,
+          "effect": 85.78
+        },
+        {
+          "stratum": "ISO-NE",
+          "n": 1210,
+          "effect": 75.44
+        }
+      ]
+    }
+  ],
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied to May 2023 to May 2025 BLS OEWS national and state Electrical Engineer, Power-Line Installer, and Electrician straight-time gross median annual wages."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 and May 2025 state estimates share two overlapping panels; two-year employment shifts exceeding one-third (33.33%) or exact carryovers are flagged explicitly. Vermont SOC 17-2071 is unpublished in the May 2023 state release."
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.74,
+      "detail": "DC tot_emp: 530->330 (-37.74%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.41,
+      "detail": "FL tot_emp: 6710->9220 (+37.41%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.91,
+      "detail": "GA tot_emp: 4050->5950 (+46.91%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2071",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MO tot_emp=2410 unchanged 2023->2025"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.6,
+      "detail": "MT tot_emp: 570->790 (+38.60%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.79,
+      "detail": "NC tot_emp: 5260->7090 (+34.79%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.84,
+      "detail": "NM tot_emp: 1720->2560 (+48.84%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.87,
+      "detail": "SC tot_emp: 2460->3490 (+41.87%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.43,
+      "detail": "SD tot_emp: 350->530 (+51.43%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.93,
+      "detail": "TN tot_emp: 1980->2830 (+42.93%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.54,
+      "detail": "TX tot_emp: 14540->20870 (+43.54%)"
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 65.52,
+      "detail": "AZ tot_emp: 2030->3360 (+65.52%)"
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "DC tot_emp: 300->150 (-50.00%)"
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.48,
+      "detail": "DE tot_emp: 230->330 (+43.48%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.75,
+      "detail": "GA tot_emp: 3380->4960 (+46.75%)"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 106.9,
+      "detail": "HI tot_emp: 290->600 (+106.90%)"
+    },
+    {
+      "state": "LA",
+      "state_name": "Louisiana",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 78.72,
+      "detail": "LA tot_emp: 1410->2520 (+78.72%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 36.7,
+      "detail": "NE tot_emp: 1090->1490 (+36.70%)"
+    },
+    {
+      "state": "OK",
+      "state_name": "Oklahoma",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.82,
+      "detail": "OK tot_emp: 2370->3290 (+38.82%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.06,
+      "detail": "UT tot_emp: 720->1030 (+43.06%)"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -34.15,
+      "detail": "VT tot_emp: 410->270 (-34.15%)"
+    },
+    {
+      "state": "WV",
+      "state_name": "West Virginia",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.18,
+      "detail": "WV tot_emp: 880->1260 (+43.18%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "49-9051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.55,
+      "detail": "WY tot_emp: 470->670 (+42.55%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "47-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.39,
+      "detail": "IA tot_emp: 7450->10310 (+38.39%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record",
+      "public_research_lab"
+    ]
+  },
+  "publishable": false
+}

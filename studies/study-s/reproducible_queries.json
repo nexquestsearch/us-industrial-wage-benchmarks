@@ -1,0 +1,83 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-executive-search-technical-leadership-pay-compression",
+  "pinned_utc": "2026-12-24T00:58:49Z",
+  "public_record_only": true,
+  "snapshots": [
+    {
+      "source_id": "bls-oews-may-2025-state",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "POINT_IN_TIME",
+      "seasonality": "NA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 499,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS state release for 5 leadership and 5 IC engineering SOCs."
+    },
+    {
+      "source_id": "bls-oews-may-2023-state",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "POINT_IN_TIME",
+      "seasonality": "NA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 499,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS state release for 5 leadership and 5 IC engineering SOCs."
+    },
+    {
+      "source_id": "bls-oews-may-2025-nat",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "POINT_IN_TIME",
+      "seasonality": "NA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 10,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS national detailed estimates for 5 leadership and 5 IC engineering SOCs."
+    },
+    {
+      "source_id": "bls-oews-may-2023-nat",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "POINT_IN_TIME",
+      "seasonality": "NA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 10,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS national detailed estimates for 5 leadership and 5 IC engineering SOCs."
+    },
+    {
+      "source_id": "bls-cpi-u-cuur0000sa0",
+      "provider": "bls",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+      "retrieved_utc": "2026-12-24T00:55:42Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "bls_cpi_u_2023_2026.json",
+      "archive_sha256": "91b99220cb7c227b2892d693c4ee192e3d7d3f110375b52221a99ee94846694e",
+      "row_count": 47,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA); 2025 M10 value is '-' in BLS feed."
+    }
+  ]
+}

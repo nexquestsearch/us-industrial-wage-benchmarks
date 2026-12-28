@@ -1,0 +1,10 @@
+region,active_projects,us51_projects,non_us51_projects,poi_active_mw,hybrid_expanded_mw,hybrid_extra_mw,hybrid_uplift_pct,multi_mw_project_count,ia_plus_const_projects,ia_plus_const_mw,ia_share_pct,hist_operational_projects,hist_withdrawn_projects,hist_resolved_projects,hist_operational_mw_poi,hist_withdrawn_mw_poi,hist_resolved_mw_poi,hist_mw_completion_pct,hist_mw_withdrawal_pct,region_note
+ERCOT,1796,1786,10,408107.6,408107.6,0.0,0.0,0,578,119339.2,29.24,613,1158,1771,95296.2,261989.9,357286.1,26.67,73.33,Includes 10 NULL_OR_BLANK unassigned/multi-state rows; mw_2/mw_3 blank in public workbook
+West,1603,1584,19,391716.0,448601.0,56885.0,14.52,170,358,62514.3,15.96,963,5277,6240,63945.8,885687.2,949633.0,6.73,93.27,Includes 19 NULL_OR_BLANK projects; mw_2/mw_3 populated (+14.52%)
+MISO,1646,1629,17,350212.6,350212.6,0.0,0.0,0,309,47934.0,13.69,515,3263,3778,73289.0,622888.2,696177.2,10.53,89.47,Includes 17 NULL_OR_BLANK unassigned/multi-state rows; mw_2/mw_3 blank in public workbook
+SPP,683,683,0,151152.0,151152.0,0.0,0.0,0,212,37566.9,24.85,299,1846,2145,45090.3,382862.9,427953.2,10.54,89.46,mw_2/mw_3 blank in public LBNL workbook
+Southeast,957,957,0,143819.8,143819.8,0.0,0.0,0,252,42840.2,29.79,529,2738,3267,112436.5,603408.5,715845.0,15.71,84.29,mw_2/mw_3 blank in public LBNL workbook
+PJM,1134,1131,3,130610.8,130610.8,0.0,0.0,0,343,34956.5,26.76,1192,5226,6418,97617.3,638117.3,735734.6,13.27,86.73,Includes 3 NULL_OR_BLANK unassigned/multi-state rows; mw_2/mw_3 blank in public workbook
+CAISO,432,428,4,127580.5,190717.1,63136.6,49.49,214,237,63910.0,50.09,235,2200,2435,32566.5,559319.2,591885.7,5.5,94.5,"Includes 4 FOREIGN_MX projects (1,896.2 MW mw_1 / 2,182.4 MW multi-MW); mw_2/mw_3 populated (+49.49%)"
+NYISO,190,190,0,27119.2,27119.2,0.0,0.0,0,0,0.0,0.0,215,1531,1746,24796.9,324101.3,348898.2,7.11,92.89,"190 active rows (184 NY + 6 PA); LBNL IA_phase_clean tags 0 as IA Executed or Construction (89 blank, 59 Facility Study, 42 SIS)"
+ISO-NE,72,72,0,14623.2,14623.2,0.0,0.0,0,45,8608.6,58.87,228,982,1210,16532.9,118101.7,134634.6,12.28,87.72,mw_2/mw_3 blank in public LBNL workbook

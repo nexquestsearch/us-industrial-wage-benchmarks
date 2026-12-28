@@ -1,0 +1,17 @@
+record_type,key,label,soc_or_series,year,amount_usd,secondary_usd,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+usaspending_fy,WATER_US51_FY2021,FY2021 Water Grants (US51),CFDA_66458_66468_15507,2021,2821933372,48100000,53,2,,,,,,,0,0,0,"Non-US51 rows isolated in secondary_usd: PR, VI."
+usaspending_fy,WATER_US51_FY2022,FY2022 Water Grants (US51),CFDA_66458_66468_15507,2022,5517401950,7081000,53,2,,,,,,,0,0,0,"Non-US51 rows isolated in secondary_usd: PR, VI."
+usaspending_fy,WATER_US51_FY2023,FY2023 Water Grants (US51),CFDA_66458_66468_15507,2023,8321788096,126906694,53,2,,,,,,,0,0,0,"Non-US51 rows isolated in secondary_usd: PR, VI."
+usaspending_fy,WATER_US51_FY2024,FY2024 Water Grants (US51),CFDA_66458_66468_15507,2024,9774047700,674502000,53,2,,,,,,,0,0,0,"Non-US51 rows isolated in secondary_usd: PR, GU."
+usaspending_fy,WATER_US51_FY2025,FY2025 Water Grants (US51),CFDA_66458_66468_15507,2025,10596946597,116766000,53,2,,,,,,,0,0,0,"Non-US51 rows isolated in secondary_usd: PR, VI."
+usaspending_fy,WATER_US51_FY2026,"FY2026 Water Grants (US51, Partial)",CFDA_66458_66468_15507,2026,4022905624,2773000,49,1,,,,,,,0,0,0,Partial/in-progress fiscal year obligation snapshot; excluded from full-year growth headline.
+bls_national_soc,SOC_17_2081,Environmental Engineers,17-2081,2025,,,39880,38340,-3.86,100090,107110,162220,5.7,1.242,1,1,1,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2051,Civil Engineers,17-2051,2025,,,327950,367840,12.16,95890,100840,163220,5.7,-0.5097,0,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_3022,Civil Engineering Techs,17-3022,2025,,,63560,68520,7.8,60700,64950,98980,5.7,1.2306,1,1,3,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_51_8031,Water/Wastewater Operators,51-8031,2025,,,120710,128490,6.45,54890,60020,91060,5.7,3.4485,1,1,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_3025,Environmental Eng Techs,17-3025,2025,,,13780,12190,-11.54,54000,59920,96660,5.7,4.9782,5,4,11,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 to May 2025),CUUR0000SA0,2025,,,,,,304.127,321.465,,5.7,,0,0,0,Applied exclusively to May 2023 to May 2025 BLS OEWS straight-time median wages.
+fhwa_nhcci_proxy,FHWA_NHCCI_2021_2025,FHWA NHCCI Heavy-Civil Cost Proxy (2021-2025),NHCCI_NSA,2025,,,,,,2.0593,3.2254,,56.63,,0,0,0,Sensitivity context only: highway/heavy-civil bid price index (not a water-only deflator).
+qcew_sector,QCEW_2213_LOCAL,QCEW NAICS 2213 Local Gov (own_code=3),2213_OWN3,2025,,,7213,7189,1.99,158355,161506,,,,9,1,0,Municipal water/sewage utilities; suppressed N cells excluded from emp sum.
+qcew_sector,QCEW_2213_PRIV,QCEW NAICS 2213 Private (own_code=5),2213_OWN5,2025,,,6606,6897,0.9,47734,48164,,,,17,0,0,Private water/sewage operators; 17 suppressed N cells in 2025 kept blank.
+qcew_sector,QCEW_237110_PRIV,QCEW NAICS 237110 Private (own_code=5),237110_OWN5,2025,,,12897,13018,7.76,203824,219638,,,,5,0,0,Water & sewer line construction contractors; 5 suppressed N cells in 2025 kept blank.

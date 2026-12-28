@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "manufacturing-capex-vs-controls-automation-workforce",
+  "verified_utc": "2026-12-24T00:03:16Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-c30-capex-vs-eng-growth.png": "389123b1ccff2e40026221d53580bf57a8249bf8bd4e164795986857c378acd5",
+    "chart-controls-pay-spread.png": "85611fb90c64c880a30a9a9a78baf05905a5d1b469420841043fd7a7ccddf887",
+    "chart-mfg-gdp-per-ie.png": "43d246ff728958287c04c59af43c5fa49e7c0fd6f444c307813cb43ecf7c7876",
+    "data.csv": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+    "index.html": "d9b36dae7f10aea2dff582d965a79f0f7646ad4eb4dec1f2f2cedc660a6a3863",
+    "macro_c30_reconciliation.csv": "b3612203ced8dcee5c9983af34ce508a3ea17e69293d4f826f61743f63982d41",
+    "manufacturing-capex-vs-controls-automation-workforce_verification_brief.pdf": "81193e2e031a58190b32289828640b173ab473bfdaf9f84d286e87bbbee4f060",
+    "novelty_receipt.json": "31fdc1efd6e2c4b2c29baf7d8dedffdf6484dd714e22ea8d3431ef46b90f4dd4",
+    "reproducible_queries.json": "f220e3330add1715b66de23ed376b018e056d776245f1b6e6579d3357a3bf063",
+    "research_manifest.json": "492efd4037c4150e5b627de9113912bcc4877eb201423cdc05c15e3f7daa4a00",
+    "study.md": "16adfeca503708abe2752de487c0db2019e81d40c1cd4abafa6e457895c1e89a"
+  },
+  "bundle_sha256": "09fbe443f7fb57721bc1ea6a86fd5f3d8ff2e788f88036c8cc297d56d63cdade",
+  "passed": true,
+  "receipt_sha256": "172c1575af4dc82453951b68163678e9307958ed23f37b7a06f9df87433fb521"
+}

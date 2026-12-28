@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-nuclear-mining-critical-minerals-engineering-workforce",
+  "topic_title": "U.S. Nuclear Power and Critical-Minerals Mining Engineering Workforce",
+  "sector": "Energy & Mining",
+  "checked_utc": "2026-12-24T00:41:00Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "nuclear engineer shortage reactor operators BLS 2025 2026",
+    "mining geological engineers critical minerals workforce decline",
+    "US nuclear power generation SMR engineering hiring"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 212 221113",
+    "EIA nuclear net generation 2025",
+    "BLS OEWS 17-2161 17-2151 51-8011",
+    "FRED IPMINE critical minerals"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 26,
+  "max_overlap_score": 0.1875,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "DOE Selects Michigan Tech for $1M Critical Minerals Workforce Prize - Michigan Technological University",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dLRFg2MjNoOFBhTUNUZWRnSHhraWVOa0pYOXVHaUlVZFA3Tm9Hc1hRWUZrYWt1d0p2NlJyc1M2eEZnb2pKbmJqS2E0SG10WkZjNmNpcHVnZU5mLWp1VjFDbTVNdk9aQ3pmMF9oLXhEcW5XalZxbWpVRHZXMGF1dl96LXRHVF9zWkVzc2l0d3lVLW5iVGlEY1AtRGQxdnRwV3ZvSEZNMA?oc=5",
+      "source": "Michigan Technological University",
+      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "Energy Department gives $16 million to universities to support workforce development for critical minerals - Elko Daily Free Press",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFcwdDZMME5rTm9XOHc3VG1fS1ZreDBNMUl3NEtPZ2ZjWXdkNWExcHlTNlg3WEtUM2lmS2ZsdDA3VmNEbzZIdXZnaGJ3VTJKdTR4RVVzSmZKOWtuLUtQSG5kMzk0Q3g4VjdjR1VPbkNrLUI0Y042TVlWb3RqdDVuUDZjN1lmZ2lyMW9kcURHc29TNWhDS3dUN1hPbG81V0E?oc=5",
+      "source": "Elko Daily Free Press",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "Missouri S&T awarded $1 million PROSPECT Planning Prize to expand critical minerals workforce - Missouri S&T",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWFp2YzIwb05pN1Fybkdpc3NSbmM4NFlHUTNJemFXcldXdFFFcUJiWFRmOFhoV3g5UU5Qb2VLODNHVFc1R1FqNUFxWkhWYzlRUkU5YjJfQXFuZE5yY0Q1bHhVSlQxQmJiOS1HZTdOeE1tOWZMSnBYNk5PYUpJNGpndlZSWGpEWjFqbDJDUmZpOVJDdUhBOHVJNmw0bEJoVVpSNXlMdzNUUWoyaXFMV0hjbG1XY0E5dDc4Rnl5eFBPQQ?oc=5",
+      "source": "Missouri S&T",
+      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "Montana Tech awarded $1 million U.S. Department of Energy PROSPECT Planning Prize to advance critical minerals workforce - Montana Tech",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMU5vUDh1VVBnQzVIRE5naGJlenMtQVZ4YXlKVjZrcEFZRGpwYVk4OHJSMmt0V00yVUktTzA2UnBrU0RuTjNaejdsSkJZcFg5b05VUDBDMkZjRDZIS2VISWxqd2VwM0N6dXhwQmc0cGxoRnpld1hsbVprRzJ0RlFKOWw2WlRKVWlEODFMeFhKWVdONllNYTUwSEIwTi1kRU04eklLZnRMSlBLeTBDaWFhUmVOT3BmQWhSaVFyU2t5bXdkZkt3SU9wWmxYTkJwSVo2emh2T3FIajhDNldlSW1HVHJvNm5DLTBUNTJCZml0bGw1VWljZnJjcXRXUnpFaXlzU1FOVA?oc=5",
+      "source": "Montana Tech",
+      "published": "Tue, 08 Dec 2026 20:07:12 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "New Mexico Tech Receives $1M Award from Energy Department to Help Rebuild America\u2019s Critical Minerals Workforce - New Mexico Tech",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV1haRlZOWEFUd1dpd3I4QWUzLUN2UTJaeEpac0tTS1RPVm5xdHRnYXhzS1VmSkV1djZCUVA3TjVlRU1fZ2JUeFNBeFRoWUd1ck9Ib3F1N2NRSGZ2VFNyUF9VcmU0MXhXaTFQZld4R3RkMlFTQnc1eklzTVRTRHdSa0ROb1l4YTlSOWdybl90WTZ5V28wdlcwV2pXelJ2ZDJEX3hDV2dLQ0lfbUJoclFLTnYzb085SHBtdkpNZWtDWjJlY2g2MDdBTlRQZ1NzLXoxUjJmY2RzVQ?oc=5",
+      "source": "New Mexico Tech",
+      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "Penn State Secures DOE Grant to Train Critical Minerals Workforce - AZoM",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdFBLZ0duVVhyYzVtVzd0SUtFNkJRQ1BJUDBOQUdXc0ZvYzR3VFIzbG8xOTBGT2plNmlNUGdid1BTc0hVdC0xejZSbU1vbGx6R0hBdGlR?oc=5",
+      "source": "AZoM",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "SD Mines earns federal dollars to boost critical minerals workforce - The Rapid City Post",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1BIVG85WVU5TWVib2V2NUV1TWxlTlRrZ3AtTE5POGZRMS1qOGUzZnFFR0dCYU4wamFRdkhrQVBtMHZDM3ZCUnFaNUh3eGhlMy1JTXpqR3ExZU1zcHdVeDBLTUVXanRwWkZQRFF4YklXRWtCU01zeDcxLWo4TnllZ2RyR21PaXpMM1lxY1B4NjNGTFBEczRiLUU4R2cxaHlCTWM5eUdB?oc=5",
+      "source": "The Rapid City Post",
+      "published": "Fri, 04 Dec 2026 20:20:17 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "SDSM&T selected for federal critical minerals workforce initiative - NewsCenter1",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmw4enZ0bFBVdDZYNjhzbWhlRm41Q1Myem9qTnlmTnpHS0RmUGhuTDJIMUdqN2w2WVF4YV81TnFhU0dEZG0zaDZLbVFVUW41TGV1UjNfa3loQWJsUkR6RWpwYWdYbmJZbkdJRWtfNzJSaHFvb3RiUnNYUGU1ZVg2aXEwdVJKVkpQbnRtQXNueXl2elRvcFZmNlpBNXdtYlI1ZE5DZkFpaw?oc=5",
+      "source": "NewsCenter1",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "mining geological engineers critical minerals workforce decline",
+      "title": "University of Utah gets $5M federal grant to bolster mining engineering, supply chain workforce - KSL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYU5UdmpSTk9aMmlQSGt5RlJJSEowall2ZmlWMF9oU0dSb0xWVlFxeVhqNGw0cFh6RERrMmtzQVZWbWtWUC1pNlFiNFpSYzJYSGkzVGVEbUwyVk9oRldBVDNNQnduOWJVTmFvYzh6V0JDNzd0RjFveElGSnhqU0FYQXRoaUgzRWJCRThvVFhycnhieWtnR3RtWU1vcUxqV29HTUZLOU00WEkyQy1QYkltS0hZOW5uSE9faUdVRnJQRmd1aF9uejZERVVn?oc=5",
+      "source": "KSL",
+      "published": "Mon, 21 Dec 2026 13:24:34 GMT",
+      "overlap_score": 0.1875,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "Are nuclear power plants the key to powering our digital world? - Argonne National Laboratory (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0x4WUljY3p5TTZScXdoQl9PdHhlc01kR0lLbEV6RW5tMU1FdmpYSU9rRlAxa0hDaHlLWkZpcHN1ck9EMkkwRGVoZzB1UkpKU1RQY3p6eEkwN0FFTnlrdzBmVzBBb0wzOVp5M09GLWhlN1oyanRoOUJHN1pjeTRDMENDZVpOLWNKVFBFbV9jWEFXWngz?oc=5",
+      "source": "Argonne National Laboratory (.gov)",
+      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.125,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "Hyundai E&C signs 5-year deal with US nuclear developer FANCO on next-generation SMR - KED Global",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GQTI5UjhuTnRHdG9ZVzV2NGpRelItZ3pfWXRPTTdnbTd5SU9GWkE2U1l3VVVaRjVnaE5sX2N6WFg1TkUzOWdIV2d3QjZBZUE3WUszbC1zeFVURXdLZGZsMGlHU25yd25qSkl4dXRYT0I?oc=5",
+      "source": "KED Global",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.125,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "New nuclear requires strong governance to avoid making old mistakes - Michigan Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnh3ZHdab29LT1pjWmlKM1FuWGdiRFpWNkExNUp5c1NyUmxvMnZERVVpZUZWNGY1NWhQMkIzZGpGd1F2QzZHUEVpcHVIRUNNa1F5QVVqV1RwOXl4aVp2bXlGbUZtbDVXaDZrVFFtRHhEbDVoMGhBczZaOGVkQVlwa0ZsZ3VjQ3JxaEctQkV5NVJ3U2RNQ0tveVU4R19hbDJnVjJNNFJaRXg?oc=5",
+      "source": "Michigan Engineering News",
+      "published": "Mon, 01 Dec 2025 08:00:00 GMT",
+      "overlap_score": 0.125,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "Atomic Advantage: Canada's generational opportunity in a new Nuclear Age - RBC",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDRCUzZpNUpQRGh4cHZ1d01icjJ5SkFtd01OWWF3alM3Z0pJZExGYnE4OVFrZWRVclI0TWJVT0ZCS1dQQkIxQUlETmJOOURHd1RiNmZxVEtwLXNXQkJCVmpYSFBKUDhiR01ZU010eDdPeTZWQldmWVpmVWM2Zkh3eXUzM0hIUE1OckR2cWduY1AwOGQwY2M1U0FIR1FGaDZsbE1OWUttVG43dWlRQ01udjZ1VmJTZDZuN1pMeA?oc=5",
+      "source": "RBC",
+      "published": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "GE Vernova Hitachi Nuclear Energy and AFRY to collaborate in the deployment of the BWRX-300 small modular reactor - GE Vernova",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWRWTG9KclJzLXJ1eHhMdm9YcVZ4QS1TQkNJeDhIUFFTNlpScks1SXNOOXcybFlpaXVFU2ZnVmVZWVV5RjBvcWU1Q1d4X0R1dklpd1VZOE9oZFB0ZFphWXBvVFNYTTQ3LVRzSjdsWXhIWUpBcHExUkp4WlVsZ0VxZzVOQmFWcHJxOGxDTnN5N2RjdE53S1E?oc=5",
+      "source": "GE Vernova",
+      "published": "Tue, 07 Apr 2026 07:00:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US nuclear power generation SMR engineering hiring",
+      "title": "Hyundai EC Expands Footprint as a Partner in U.S. Next-Generation SMR Construction | News - Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORlV2QWFmZGdYbEpSZGc2MkRSeUhHQm05eW1ZR2tjLVhuTjVnUFpOQkQyaFdNM0Njc29tMmZOOVZLWktKVUpCTU5IblNWU2lEbEctZ0MyTXJLZlY2X0k2aE12eG1RSHBUNjhyUmdBbzhqS2w2NUdYbnhBTFNJTXUyOXd1MU1mZHMtaE1DS2tDUEJsZ1NYMEYxWE90VFJpbXhzRlJrTnJTMmtxR2l1VjdCLTAxaTFCTkdMMmZua3FPSUgxSGtrWXhxRXFmMWNWdXAzZXZPdnRLQzdaQmxBNFo5QWZR?oc=5",
+      "source": "Hyundai Motor Group",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0625,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins 2023-2025 baseline BLS QCEW private NAICS 212 and 221113 state records with EIA operational nuclear net generation (fueltypeid=NUC), May 2023-May 2025 BLS OEWS employment and CPI-U deflated wages across five nuclear and mining SOCs (17-2161, 17-2151, 17-2141, 19-4051, 51-8011), and FRED IPMINE.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "4983d6fb5dd662fe523175cf6af3457a3796c8c62367dbe18c967ef1fbd51d40"
+}

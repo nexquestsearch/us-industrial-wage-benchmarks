@@ -1,0 +1,1160 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-k-us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce",
+  "slug": "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce",
+  "route_path": "/resources/us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce/",
+  "title": "U.S. Semiconductor Production vs. Cleanroom & Electronics Engineering Workforce",
+  "meta_title": "Semiconductor Output vs. Workforce | NexQuest",
+  "meta_description": "FRED IPG3344S semiconductor output joined with BLS QCEW NAICS 3344 and 334413 plants plus May 2023-2025 OEWS pay across 6 cleanroom and fab roles.",
+  "dek": "U.S. semiconductor and electronic component output (FRED IPG3344S) climbed +28.11% from 2021 to 2025 while private NAICS 3344 employment moved -3.09% over 2023 to 2025. Semiconductor Processing Technicians (51-9141) surged +18.94% nationally even as Materials Engineers (17-2131) contracted -7.55%.",
+  "sector": "Manufacturing",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "FRED IPG3344S (2021-Nov 2026) + BLS QCEW 3344/334413 (2023-2025) + OEWS/CPI-U (May 2023-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-3344",
+      "name": "BLS QCEW Private NAICS 3344 & 334413 (2023 baseline & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "fred-ipg3344s",
+      "name": "Federal Reserve / FRED IPG3344S, IPG334S & TLMFGCONS",
+      "url": "https://fred.stlouisfed.org/series/IPG3344S",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Nov 2026 (SA / SAAR)"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 & May 2025, 6 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://fred.stlouisfed.org/series/IPG3344S",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 38,
+  "exclusion_ledger": [
+    {
+      "reason": "below_ee_floor_or_qcew_suppressed",
+      "label": "Small-Workforce or Suppressed States (<1,000 EEs or 3344 N)",
+      "dropped_count": 13,
+      "scope": "headline_cohort",
+      "notes": "13 jurisdictions (AK, AR, DC, DE, HI, LA, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS Electrical Engineers (17-2071) or suppress NAICS 3344 employment and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "526c03ae51e831e58372749f9d385f9a6a1a2dc819400bb00053dee9ccbd0d93",
+  "additional_csv_files": [
+    {
+      "path": "macro_semi_reconciliation.csv",
+      "sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "label": "Download IPG3344S, C30 Context, QCEW & 6-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-semi-top10-states.png",
+      "path": "chart-semi-top10-states.png",
+      "sha256": "b8a8d85cd174fc6cc2be7d025b1838fc92036a1f4a9052fc2206b1371660952c",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by 2025 BLS QCEW NAICS 3344 semiconductor and electronic component employment, led by California (85,161), Texas (50,335), and Oregon (28,338).",
+      "caption": "Figure 1. Top 10 of 38 eligible states (>=1,000 May 2025 BLS Electrical Engineers, disclosed NAICS 3344) by 2025 private NAICS 3344 employment, led by California (22.26% of disclosed total).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_3344_emp_2025",
+        "secondary_value_column": "soc_17_2071_emp_2025",
+        "series": [
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 85161,
+            "secondary_value": 24230
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 50335,
+            "secondary_value": 20870
+          },
+          {
+            "label": "Oregon",
+            "row_key": "Oregon",
+            "value": 28338,
+            "secondary_value": 2540
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 23135,
+            "secondary_value": 5370
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 17482,
+            "secondary_value": 9220
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 16851,
+            "secondary_value": 8770
+          },
+          {
+            "label": "Massachusetts",
+            "row_key": "Massachusetts",
+            "value": 12989,
+            "secondary_value": 5040
+          },
+          {
+            "label": "Michigan",
+            "row_key": "Michigan",
+            "value": 11944,
+            "secondary_value": 10840
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 11646,
+            "secondary_value": 5460
+          },
+          {
+            "label": "Minnesota",
+            "row_key": "Minnesota",
+            "value": 10100,
+            "secondary_value": 3150
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-semi-output-vs-mfg-capex.png",
+      "path": "chart-semi-output-vs-mfg-capex.png",
+      "sha256": "ee7f015fdb9fea954a52fc05165a1a731395f67d73b0bf2e164fe86a9075c5a0",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of FRED IPG3344S industrial production index from 2021 (92.29) through 2025 (118.23) and 2026 Jan-Nov partial (128.68).",
+      "caption": "Figure 2. FRED IPG3344S semiconductor and electronic component industrial production index (2017=100, SA), rising +28.11% from 2021 to 2025, with 2026 Jan-Nov partial average at 128.68.",
+      "chart_data_spec": {
+        "csv_file": "macro_semi_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "index_or_usd",
+        "series": [
+          {
+            "label": "2021 IPG3344S Annual Avg",
+            "row_key": "2021 IPG3344S Annual Avg",
+            "value": 92.29
+          },
+          {
+            "label": "2022 IPG3344S Annual Avg",
+            "row_key": "2022 IPG3344S Annual Avg",
+            "value": 100.0
+          },
+          {
+            "label": "2023 IPG3344S Annual Avg",
+            "row_key": "2023 IPG3344S Annual Avg",
+            "value": 103.29
+          },
+          {
+            "label": "2024 IPG3344S Annual Avg",
+            "row_key": "2024 IPG3344S Annual Avg",
+            "value": 109.8
+          },
+          {
+            "label": "2025 IPG3344S Annual Avg",
+            "row_key": "2025 IPG3344S Annual Avg",
+            "value": 118.23
+          },
+          {
+            "label": "2026 IPG3344S (Jan-Nov, Partial)",
+            "row_key": "2026 IPG3344S (Jan-Nov, Partial)",
+            "value": 128.68
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-semi-pay-spread.png",
+      "path": "chart-semi-pay-spread.png",
+      "sha256": "2756cbc03415c8db1e723160c7007a416cd1eb4b3d3b01468005c1f1486843c4",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Electronics Engineers ($130,220 / $206,960), Chemical Engineers ($125,040 / $182,880), Electrical Engineers ($120,630 / $184,300), Materials Engineers ($112,860 / $175,720), Electrical/Electronic Techs ($78,190 / $115,700), and Semiconductor Processing Techs ($51,430 / $82,540).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 6 semiconductor, cleanroom, electronics, and materials engineering and processing occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_semi_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Electronics Engineers",
+            "row_key": "Electronics Engineers",
+            "value": 130220.0,
+            "secondary_value": 206960.0
+          },
+          {
+            "label": "Chemical Engineers",
+            "row_key": "Chemical Engineers",
+            "value": 125040.0,
+            "secondary_value": 182880.0
+          },
+          {
+            "label": "Electrical Engineers",
+            "row_key": "Electrical Engineers",
+            "value": 120630.0,
+            "secondary_value": 184300.0
+          },
+          {
+            "label": "Materials Engineers",
+            "row_key": "Materials Engineers",
+            "value": 112860.0,
+            "secondary_value": 175720.0
+          },
+          {
+            "label": "Electrical/Electronic Techs",
+            "row_key": "Electrical/Electronic Techs",
+            "value": 78190.0,
+            "secondary_value": 115700.0
+          },
+          {
+            "label": "Semiconductor Proc. Techs",
+            "row_key": "Semiconductor Proc. Techs",
+            "value": 51430.0,
+            "secondary_value": 82540.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "ipg3344s_21_25_chg_pct",
+      "label": "Semiconductor Production Growth (2021-2025)",
+      "value": 28.11,
+      "formatted": "+28.11%",
+      "format_spec": "signed_pct_2",
+      "numerator": 25.94,
+      "denominator": 92.29,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED IPG3344S semiconductor production index 2021-2025",
+      "formula": "(IPG3344S_2025 - IPG3344S_2021) / IPG3344S_2021",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": [
+        "chart-semi-output-vs-mfg-capex.png"
+      ]
+    },
+    {
+      "id": "qcew_3344_emp_2025",
+      "label": "QCEW 3344 Disclosed Emp (2025)",
+      "value": 382590,
+      "formatted": "382,590",
+      "format_spec": "int",
+      "numerator": 382590,
+      "denominator": 1,
+      "sample_n": 46,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private NAICS 3344 disclosed employment",
+      "formula": "sum(qcew_3344_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "526c03ae51e831e58372749f9d385f9a6a1a2dc819400bb00053dee9ccbd0d93",
+      "chart_files": [
+        "chart-semi-top10-states.png"
+      ]
+    },
+    {
+      "id": "qcew_3344_emp_chg_pct",
+      "label": "QCEW 3344 Emp Change (2023-2025)",
+      "value": -3.09,
+      "formatted": "-3.09%",
+      "format_spec": "signed_pct_2",
+      "numerator": -12208,
+      "denominator": 394798,
+      "sample_n": 46,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "QCEW 3344 disclosed employment 2023-2025",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for QCEW 3344",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "ca_3344_share_pct",
+      "label": "California Share of Disclosed 3344 Emp",
+      "value": 22.26,
+      "formatted": "22.26%",
+      "format_spec": "pct_2",
+      "numerator": 85161,
+      "denominator": 382590,
+      "sample_n": 46,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "California share of disclosed QCEW 3344 employment",
+      "formula": "CA / sum(qcew_3344_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "526c03ae51e831e58372749f9d385f9a6a1a2dc819400bb00053dee9ccbd0d93",
+      "chart_files": [
+        "chart-semi-top10-states.png"
+      ]
+    },
+    {
+      "id": "soc_51_9141_emp_chg_pct",
+      "label": "Semiconductor Proc Techs Emp (May 2023-25)",
+      "value": 18.9414,
+      "formatted": "+18.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": 5010,
+      "denominator": 26450,
+      "sample_n": 31460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Semiconductor processing technicians OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 51-9141",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_9141_real_wage_chg_pct",
+      "label": "Semiconductor Proc Techs Real Wage (May 2023 baseline to 2025)",
+      "value": 6.1203,
+      "formatted": "+6.12%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2806.16,
+      "denominator": 45850,
+      "sample_n": 31460,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Semiconductor technicians median wage real CPI-U change",
+      "formula": "deflate_real(SOC 51-9141 via CPI-U)",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2131_emp_chg_pct",
+      "label": "Materials Engineers Emp (May 2023-25)",
+      "value": -7.5518,
+      "formatted": "-7.55%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1860,
+      "denominator": 24630,
+      "sample_n": 22770,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Materials Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2131",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2072_emp_chg_pct",
+      "label": "Electronics Engineers Emp (May 2023-25)",
+      "value": 0.5082,
+      "formatted": "+0.51%",
+      "format_spec": "signed_pct_2",
+      "numerator": 490,
+      "denominator": 96410,
+      "sample_n": 96900,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Electronics Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2072",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2072_med_2025",
+      "label": "Electronics Engineer Median Wage (May 2025)",
+      "value": 130220,
+      "formatted": "$130,220",
+      "format_spec": "usd",
+      "numerator": 130220,
+      "denominator": 1,
+      "sample_n": 96900,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS straight-time gross median (SOC 17-2072)",
+      "formula": "sum_filter(median_2025) for SOC_17_2072",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": [
+        "chart-semi-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "label": "Electrical Engineers Emp (May 2023-25)",
+      "value": 7.1833,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13320,
+      "denominator": 185430,
+      "sample_n": 198750,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Electrical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2071",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3023_emp_chg_pct",
+      "label": "Electrical/Electronic Techs Emp (May 2023-25)",
+      "value": -2.3506,
+      "formatted": "-2.35%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2290,
+      "denominator": 97420,
+      "sample_n": 95130,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Electrical/Electronic Techs OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3023",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "label": "Chemical Engineers Emp (May 2023-25)",
+      "value": -0.3311,
+      "formatted": "-0.33%",
+      "format_spec": "signed_pct_2",
+      "numerator": -70,
+      "denominator": 21140,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Chemical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2041",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "tlmfgcons_21_25_chg_pct",
+      "label": "Census C30 Total Mfg Construction (2021-2025)",
+      "value": 162.81,
+      "formatted": "+162.81%",
+      "format_spec": "signed_pct_2",
+      "numerator": 133416.33,
+      "denominator": 81948.5,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 manufacturing construction SAAR 2021-2025",
+      "formula": "(TLMFGCONS_2025 - TLMFGCONS_2021) / TLMFGCONS_2021",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "csv_sha256": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 EEs, Disclosed 3344)",
+      "value": 38,
+      "formatted": "38",
+      "format_spec": "int",
+      "numerator": 38,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Electrical Engineers (17-2071) and disclosed 3344 emp",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "526c03ae51e831e58372749f9d385f9a6a1a2dc819400bb00053dee9ccbd0d93",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "semiconductor manufacturing workforce",
+    "FRED IPG3344S",
+    "NAICS 3344 334413",
+    "semiconductor processing technicians 51-9141",
+    "electronics engineers 17-2072",
+    "materials engineers 17-2131"
+  ],
+  "measurement_technique": "Public-record cross-join of FRED IPG3344S semiconductor industrial production, Census C30 TLMFGCONS total manufacturing construction context, BLS QCEW private NAICS 3344 and 334413 establishments and employment, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated wages across 6 SOCs.",
+  "variable_measured": [
+    "FRED IPG3344S Semiconductor Industrial Production Index (2017=100, SA)",
+    "BLS QCEW Private NAICS 3344 & 334413 Establishments and Employment",
+    "May 2023 to May 2025 BLS OEWS Employment and Real Median Wages (6 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "ipg3344s_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "index_or_usd",
+        "where": {
+          "key": "IPG3344S_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "index_or_usd",
+        "where": {
+          "key": "IPG3344S_2021"
+        }
+      }
+    },
+    {
+      "id": "qcew_3344_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3344_emp_2025"
+    },
+    {
+      "id": "qcew_3344_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "QCEW_3344_PRIV"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "QCEW_3344_PRIV"
+        }
+      }
+    },
+    {
+      "id": "ca_3344_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "qcew_3344_emp_2025",
+      "where": {
+        "state_code": "CA"
+      }
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "tlmfgcons_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "TLMFGCONS_2021_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "TLMFGCONS_2021_2025"
+        }
+      }
+    },
+    {
+      "id": "soc_51_9141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_9141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_9141"
+        }
+      }
+    },
+    {
+      "id": "soc_51_9141_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_51_9141"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_51_9141"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2131_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2131"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2131"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2072_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2072"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2072"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2072_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_semi_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2072"
+      }
+    },
+    {
+      "id": "soc_17_2071_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2071"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3023_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3023"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3023"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_semi_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "qcew_3344_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_3344_emp_2025"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_3344_estabs_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_3344_estabs_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 3344 & 334413 Suppression",
+      "note": "Private NAICS 3344 suppresses employment ('N') in 5 states (AK, DC, HI, LA, ND); narrow NAICS 334413 suppresses 19 states. Suppressed cells stay blank in data.csv rather than zero."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures straight-time gross annual wages (excluding overtime, bonuses, equity, per diem, relocation, and benefits) across all industries. SOC 51-9141 is national-only for headlines (30 states unpublished, 3 suppressed, 5 with EMP_PRSE above 30 relative standard error: AR (43.7%), FL (30.7%), MD (46.1%), NC (38.9%), UT (41.5%)). Chemical Engineers (17-2041) exceed EMP_PRSE 30 in AZ (39.2%), IN (31.0%), MS (38.3%), VA (34.7%), WI (30.7%); Materials Engineers (17-2131) exceed EMP_PRSE 30 in MT (39.3%), WY (32.6%); Electrical Engineers (17-2071) in RI (33.7%); Electronics Engineers (17-2072) in AK (35.5%)."
+    },
+    {
+      "dimension": "macro_proxy_scope",
+      "entity": "Census C30 TLMFGCONS Scope",
+      "note": "FRED TLMFGCONS (2025 annual avg 215,364.83 million USD SAAR, +162.81% vs 2021) covers total U.S. manufacturing construction across all sectors rather than semiconductor fabs exclusively."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:42:24Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "3b54b2926f67c53f5d2ff339566f7a2ad4cd60bd638d8ae63e1addb30be2b9fd",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce_verification_brief.pdf",
+    "path": "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce_verification_brief.pdf",
+    "sha256": "c0ad307f01a6f1c8ca180c690f6f2a288ee83b5dac6dbdc7cba25986e6cab65a",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied exclusively to May 2023 to May 2025 BLS OEWS straight-time gross median wages across 6 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 baseline to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 baseline and May 2025 state estimates share two overlapping panels; two-year shifts exceeding one-third or exact carryovers are flagged. SOC 51-9141 (Semiconductor Processing Techs) is reported nationally only for headlines because 30 states are unpublished, 3 suppress employment, and 5 exceed the BLS relative standard error threshold (EMP_PRSE > 30)."
+    },
+    {
+      "state": "DC",
+      "state_name": "District of Columbia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.74,
+      "detail": "DC tot_emp: 530->330 (-37.74%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.41,
+      "detail": "FL tot_emp: 6710->9220 (+37.41%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.91,
+      "detail": "GA tot_emp: 4050->5950 (+46.91%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2071",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MO tot_emp=2410 unchanged 2023->2025"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 38.6,
+      "detail": "MT tot_emp: 570->790 (+38.60%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.79,
+      "detail": "NC tot_emp: 5260->7090 (+34.79%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.84,
+      "detail": "NM tot_emp: 1720->2560 (+48.84%)"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.87,
+      "detail": "SC tot_emp: 2460->3490 (+41.87%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.43,
+      "detail": "SD tot_emp: 350->530 (+51.43%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.93,
+      "detail": "TN tot_emp: 1980->2830 (+42.93%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2071",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.54,
+      "detail": "TX tot_emp: 14540->20870 (+43.54%)"
+    },
+    {
+      "state": "AK",
+      "state_name": "Alaska",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.93,
+      "detail": "AK tot_emp: 290->180 (-37.93%)"
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -65.91,
+      "detail": "AR tot_emp: 440->150 (-65.91%)"
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -39.48,
+      "detail": "AZ tot_emp: 3470->2100 (-39.48%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 127.27,
+      "detail": "ID tot_emp: 220->500 (+127.27%)"
+    },
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -43.2,
+      "detail": "IL tot_emp: 1690->960 (-43.20%)"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 75.51,
+      "detail": "KY tot_emp: 490->860 (+75.51%)"
+    },
+    {
+      "state": "MA",
+      "state_name": "Massachusetts",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 114.13,
+      "detail": "MA tot_emp: 2760->5910 (+114.13%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -59.34,
+      "detail": "MO tot_emp: 1820->740 (-59.34%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -51.52,
+      "detail": "MS tot_emp: 330->160 (-51.52%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.97,
+      "detail": "NC tot_emp: 1560->2090 (+33.97%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -34.21,
+      "detail": "NE tot_emp: 380->250 (-34.21%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.04,
+      "detail": "NM tot_emp: 810->1110 (+37.04%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -52.0,
+      "detail": "NV tot_emp: 750->360 (-52.00%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 105.95,
+      "detail": "OR tot_emp: 840->1730 (+105.95%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 35.71,
+      "detail": "SD tot_emp: 140->190 (+35.71%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "17-2072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.72,
+      "detail": "UT tot_emp: 1140->1570 (+37.72%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "17-2072",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "WY tot_emp=110 unchanged 2023->2025"
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -36.73,
+      "detail": "AR tot_emp: 490->310 (-36.73%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 46.32,
+      "detail": "MO tot_emp: 950->1390 (+46.32%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -35.64,
+      "detail": "MS tot_emp: 1010->650 (-35.64%)"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 40.0,
+      "detail": "MT tot_emp: 100->140 (+40.00%)"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 63.04,
+      "detail": "NJ tot_emp: 1380->2250 (+63.04%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-3023",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.55,
+      "detail": "OH tot_emp: 2370->3260 (+37.55%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

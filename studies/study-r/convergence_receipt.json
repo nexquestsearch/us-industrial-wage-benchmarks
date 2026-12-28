@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-quality-continuous-improvement-manufacturing-engineering-pay",
+  "verified_utc": "2026-12-24T00:54:48Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-dgorder-2021-2026.png": "9b12fd62527892d02afd8b7987c71ce17f8823d89b882d7ec288f71f50b1f4ad",
+    "chart-mfg-workers-per-ie-tech.png": "6a67f1c87b1c7daec8bb47abf0f8dfc20a90f959f935f1d31c20f8079b8bf20b",
+    "chart-quality-ci-pay-spread.png": "71c1106d15179a3c6f792dc8774fd4b7b75394f47a5040cc7e1029d58418085b",
+    "data.csv": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+    "index.html": "5c39351882286708ef3be127305ddd950319af06a8b9dc7dba315dba47b035b9",
+    "macro_quality_ci_reconciliation.csv": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+    "novelty_receipt.json": "b27d1abb082a45b39ba7a7b33b46a517d840acf16c93d0e3a196dde57809579f",
+    "reproducible_queries.json": "0f43473fa624dfcb503f5297a4678a3b6e92b7a5576a6e73a68cc00ef9d337b1",
+    "research_manifest.json": "4b829fb5045fe9b424f5588510bfd968d2787290545f39838ab17bffa517d03a",
+    "study.md": "76a675ceb4aac9385f83b69614e905c093fa938dab3bfa05ab18990e4383a34a",
+    "us-quality-continuous-improvement-manufacturing-engineering-pay_verification_brief.pdf": "1bcafc1616e79250110df8602433a10ab9091b36d10ed8a34c5f10826731cdf0"
+  },
+  "bundle_sha256": "511835d060a6fb8536e43fa6533278a87477b9dd98af34b8391ab816105eed1f",
+  "passed": true,
+  "receipt_sha256": "627905839b55329cf80a84d42feb4795412ae3cd358ce53e198625fdfb3f38fb"
+}

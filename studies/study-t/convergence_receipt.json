@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-industrial-technical-workforce-outlook-50-state-index",
+  "verified_utc": "2026-12-24T01:04:39Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-composite-top10-states.png": "099b6352d4d45497f0bd968b7379a8123b83442ca2e672d05af67a029aa9976c",
+    "chart-engineering-pillar-top10.png": "72dac10c97d756c21b663cc0c8c8b1bfed81e0eb2dd7354ed13047a68d9ed57e",
+    "chart-pillar-leader-vs-median.png": "d57a389de4195f57ae0acf38f3520f8e856db5fdb04f3123c17fe7d8f1c4fcb7",
+    "data.csv": "9b27336ca995730d88e3c828dac1e00930565afed835bda9b8ca72ffcd0eaca2",
+    "index.html": "3402302c78aee10ac0b1c813662d43d3dcb932c98077f4c64e499ff29246b9d9",
+    "macro_index_reconciliation.csv": "51a1402153319889fc97962cc40b05bc09931604fe0006b8a2ad299ea4b60527",
+    "novelty_receipt.json": "6c46468f38185129ca0bf775d0381bd4473c2fbeb03dcab2470fc9d82ac5d958",
+    "reproducible_queries.json": "d679b9a7c1a5b008b2ffa405075860d3faff431d31343ddd556727973b33f4e8",
+    "research_manifest.json": "742e4ee53cec51c7700c81a07293f198df2410e3cd3ac95c91adb625c58780d9",
+    "study.md": "84a9da9f92c0d3ea117dcf71aaa0ce9933913809191920b04b5ddb7f54c53501",
+    "us-industrial-technical-workforce-outlook-50-state-index_verification_brief.pdf": "88c128ca9e922f5feae4064c5b3d25e5857fdb3d23be71b2d13e9bc87f12e277"
+  },
+  "bundle_sha256": "939aae0016c9bfde0988539392b3d075467d3eb9aa9c513c42857ff7fb984e8e",
+  "passed": true,
+  "receipt_sha256": "9757407bbbf128b92ea711d704d2f80ff7471ad52b0cb22c2b61a6d2ac1a086f"
+}

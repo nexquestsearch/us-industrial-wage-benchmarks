@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-renewable-solar-wind-workforce-vs-clean-generation",
+  "verified_utc": "2026-12-24T00:50:37Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-clean-gen-fuel-growth.png": "f7a8a55847775777bad584b7c8536514d25dd6470d8dc0d7e49c6d68b60f4386",
+    "chart-renewables-pay-spread.png": "47290a70cd16b26ace88586834f5121e0d28a87f994e55550714bb565af34d27",
+    "chart-wind-solar-top10-states.png": "599defbac0158a8e358131f54f3459b93dd9dc3f3450b7b7b901ecdd49dad43f",
+    "data.csv": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+    "index.html": "e9440600de7e984263375b75c41bb492a4f19655d13f3eea8b575d9722b0d999",
+    "macro_renewables_reconciliation.csv": "c509b1007338ebf43c1869f5600cb9d7e35fc04e7b4e964307aa7058dce81a96",
+    "novelty_receipt.json": "c85d2153ca3349baf0c376aa548a0af94ec5b49b90d2e4ae5408881b609f9a77",
+    "reproducible_queries.json": "ccc2b4485396c9153540f0ae63cbfcf7777b0754abf38356d01a32a6783aa005",
+    "research_manifest.json": "58d5623356722d1e8c02f8f38cb35473d41fc938993f6e4429ce25178dd146fa",
+    "study.md": "65604daa1dda4c23166db6f183e8e323c223992e5dc66e4f35191fbf891f337f",
+    "us-renewable-solar-wind-workforce-vs-clean-generation_verification_brief.pdf": "fb0f368d278f38c86c9f9f78dbfedbf1f73b45d94044d6309a063e7f74995f02"
+  },
+  "bundle_sha256": "a479c9f9ada9df926f1baaa20c2b46531415d5a3c873af474e09d5d9e32e9f9d",
+  "passed": true,
+  "receipt_sha256": "46777036b3636791477d0b806dd1a6fff9bac31bf2592bfe042adee71002f2b6"
+}

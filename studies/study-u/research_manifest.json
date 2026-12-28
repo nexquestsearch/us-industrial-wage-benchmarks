@@ -1,0 +1,946 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-u-us-infrastructure-construction-cost-inflation-vs-workforce-wages",
+  "slug": "us-infrastructure-construction-cost-inflation-vs-workforce-wages",
+  "route_path": "/resources/us-infrastructure-construction-cost-inflation-vs-workforce-wages/",
+  "title": "U.S. Construction Cost Inflation vs. Craft & Engineering Wages (2021-2026)",
+  "meta_title": "Construction Cost Inflation vs. Craft & Eng Pay | NexQuest",
+  "meta_description": "Public-record study comparing FHWA NHCCI (+56.63%) and nonresidential spending (+54.94%) against BLS OEWS craft and engineering real wages.",
+  "dek": "FHWA NHCCI highway bid-item costs rose +56.63% from 2021 to 2025 while nonresidential spending (FRED TLNRESCONS) climbed +54.94%. Across 33 eligible states, heavy and nonresidential construction averages 2.85 workers per Civil Engineer and Construction Manager, yet 4 of 6 core roles posted negative real straight-time median pay growth.",
+  "sector": "Construction & Infrastructure",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "FHWA NHCCI (2021-2026 Q1) + FRED C30/PPI (2021-Nov 2026) + BLS QCEW (2025) + OEWS/CPI-U (May 2023 baseline-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "fhwa-nhcci",
+      "name": "FHWA National Highway Construction Cost Index (NHCCI)",
+      "url": "https://www.fhwa.dot.gov/policy/otps/nhcci/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to 2026 Q1"
+    },
+    {
+      "id": "fred-tlnrescons",
+      "name": "FRED TLNRESCONS: Total Nonresidential Construction Spending",
+      "url": "https://fred.stlouisfed.org/series/TLNRESCONS",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Oct 2026 SAAR"
+    },
+    {
+      "id": "fred-tlpblcons",
+      "name": "FRED TLPBLCONS: Total Public Construction Spending",
+      "url": "https://fred.stlouisfed.org/series/TLPBLCONS",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Oct 2026 SAAR"
+    },
+    {
+      "id": "fred-wpusi012011",
+      "name": "FRED WPUSI012011: PPI Construction Materials",
+      "url": "https://fred.stlouisfed.org/series/WPUSI012011",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Nov 2026 NSA"
+    },
+    {
+      "id": "bls-qcew-2362-237",
+      "name": "BLS QCEW Data Files (NAICS 2362 & 237)",
+      "url": "https://www.bls.gov/cew/downloadable-data-files.htm",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline to 2025"
+    },
+    {
+      "id": "bls-oews",
+      "name": "BLS OEWS State & National Releases (May 2023 baseline & May 2025)",
+      "url": "https://www.bls.gov/oes/tables.htm",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Items (CUUR0000SA0)",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.fhwa.dot.gov/policy/otps/nhcci/",
+    "https://fred.stlouisfed.org/series/TLNRESCONS",
+    "https://fred.stlouisfed.org/series/TLPBLCONS",
+    "https://fred.stlouisfed.org/series/WPUSI012011",
+    "https://www.bls.gov/cew/downloadable-data-files.htm",
+    "https://www.bls.gov/oes/tables.htm",
+    "https://data.bls.gov/timeseries/CUUR0000SA0"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 33,
+  "exclusion_ledger": [
+    {
+      "reason": "below_civil_eng_floor_or_suppressed",
+      "label": "Small-Workforce or Suppressed States (<1,000 Civil Engs or CM/QCEW N)",
+      "dropped_count": 18,
+      "scope": "headline_cohort",
+      "notes": "18 jurisdictions (AK, AR, CT, DC, DE, IN, MA, ME, MO, NC, ND, RI, SC, SD, UT, VT, WI, WY) fall below 1,000 May 2025 Civil Engineers (17-2051) or suppress CM/QCEW 2362/237 employment (2362 N=5, 237 N=16). All 51 jurisdictions remain published in data.csv. Structural Ironworkers (47-2221) EMP_PRSE > 30 flags (8 states) are disclosed as caveats."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "6d5087edcf9e87fc0ab257c7af6fc5f4cb722e8cd7a09929f8ed5502392df578",
+  "additional_csv_files": [
+    {
+      "path": "macro_construction_inflation_reconciliation.csv",
+      "sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "label": "Download NHCCI, C30 Spending, PPI & 6-SOC Construction OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-nonres-workers-per-eng-cm.png",
+      "path": "chart-nonres-workers-per-eng-cm.png",
+      "sha256": "2ab4f59e95e2b842f3fcaf24a2d0d40cbd74963fe839d54d184a76e04ab4acc6",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart showing top 10 states by NAICS 2362+237 workers per Civil Engineer and Construction Manager, led by Oklahoma (7.33), West Virginia (6.98), and Louisiana (6.92).",
+      "caption": "Figure 1. Top 10 of 33 eligible states (>=1,000 May 2025 Civil Engineers, disclosed NAICS 2362+237) by nonresidential & heavy-civil workers per resident Civil Engineer + CM (cohort avg: 2.85).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "heavy_nonres_workers_per_eng_cm",
+        "secondary_value_column": "core_eng_cm_emp_2025",
+        "series": [
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 7.33,
+            "secondary_value": 4160
+          },
+          {
+            "label": "West Virginia",
+            "row_key": "West Virginia",
+            "value": 6.98,
+            "secondary_value": 1900
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 6.92,
+            "secondary_value": 9310
+          },
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 6.05,
+            "secondary_value": 3410
+          },
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 5.42,
+            "secondary_value": 3830
+          },
+          {
+            "label": "Kentucky",
+            "row_key": "Kentucky",
+            "value": 4.45,
+            "secondary_value": 5680
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 3.94,
+            "secondary_value": 5570
+          },
+          {
+            "label": "Tennessee",
+            "row_key": "Tennessee",
+            "value": 3.62,
+            "secondary_value": 11650
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 3.55,
+            "secondary_value": 93930
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 3.52,
+            "secondary_value": 5840
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-nhcci-inflation-2021-2026.png",
+      "path": "chart-nhcci-inflation-2021-2026.png",
+      "sha256": "4ece148fe57ec707ddf978aa763d914d162d9c34e51740e7fd3feadcddeddb18",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of FHWA NHCCI annual averages from 2021 (2.0593) through 2025 (3.2254) and 2026 Q1 partial (3.1348), a +56.63% rise from 2021 to 2025.",
+      "caption": "Figure 2. FHWA National Highway Construction Cost Index (NHCCI, 2003 Q1=1.0000), 2021 to 2026 Q1 partial (+56.63% from 2021 to 2025; 2026 Q1: 3.1348).",
+      "chart_data_spec": {
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "value_num",
+        "series": [
+          {
+            "label": "FHWA NHCCI (2021)",
+            "row_key": "FHWA NHCCI (2021)",
+            "value": 2.0593
+          },
+          {
+            "label": "FHWA NHCCI (2022)",
+            "row_key": "FHWA NHCCI (2022)",
+            "value": 2.6014
+          },
+          {
+            "label": "FHWA NHCCI (2023)",
+            "row_key": "FHWA NHCCI (2023)",
+            "value": 3.0142
+          },
+          {
+            "label": "FHWA NHCCI (2024)",
+            "row_key": "FHWA NHCCI (2024)",
+            "value": 3.2369
+          },
+          {
+            "label": "FHWA NHCCI (2025)",
+            "row_key": "FHWA NHCCI (2025)",
+            "value": 3.2254
+          },
+          {
+            "label": "FHWA NHCCI (2026, Q1 partial)",
+            "row_key": "FHWA NHCCI (2026, Q1 partial)",
+            "value": 3.1348
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-construction-pay-spread.png",
+      "path": "chart-construction-pay-spread.png",
+      "sha256": "2452ed2a2e020c5eb61501ff50b4fc6117915fec019c3b139d8ac1c56e927e06",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Pay spread chart comparing May 2025 national median and p90 annual wages for Construction Managers ($114,990 median), Civil Engineers ($100,840), Cost Estimators, Electricians, Operating Engineers, and Structural Ironworkers.",
+      "caption": "Figure 3. May 2025 national BLS OEWS straight-time annual median vs. p90 wages across 6 construction and skilled-craft SOCs, alongside CPI-U deflated real wage change (May 2023 baseline to May 2025).",
+      "chart_data_spec": {
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Construction Managers",
+            "row_key": "Construction Managers",
+            "value": 114990.0,
+            "secondary_value": 189440.0
+          },
+          {
+            "label": "Civil Engineers",
+            "row_key": "Civil Engineers",
+            "value": 100840.0,
+            "secondary_value": 163220.0
+          },
+          {
+            "label": "Cost Estimators",
+            "row_key": "Cost Estimators",
+            "value": 78740.0,
+            "secondary_value": 130820.0
+          },
+          {
+            "label": "Electricians",
+            "row_key": "Electricians",
+            "value": 63190.0,
+            "secondary_value": 108510.0
+          },
+          {
+            "label": "Structural Ironworkers",
+            "row_key": "Structural Ironworkers",
+            "value": 62780.0,
+            "secondary_value": 108260.0
+          },
+          {
+            "label": "Operating Engineers",
+            "row_key": "Operating Engineers",
+            "value": 59850.0,
+            "secondary_value": 101090.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "nhcci_21_25_chg_pct",
+      "label": "FHWA NHCCI Highway Cost Inflation (2021-2025)",
+      "value": 56.626,
+      "formatted": "+56.63%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1.1661,
+      "denominator": 2.0593,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FHWA NHCCI quarterly average 2021 to 2025",
+      "formula": "(NHCCI_2025 - NHCCI_2021) / NHCCI_2021",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": [
+        "chart-nhcci-inflation-2021-2026.png"
+      ]
+    },
+    {
+      "id": "tlnrescons_21_25_chg_pct",
+      "label": "Nonresidential Construction Spending Growth (2021-2025)",
+      "value": 54.9429,
+      "formatted": "+54.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": 464189.92,
+      "denominator": 844858.58,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED TLNRESCONS nonresidential spending 2021 to 2025",
+      "formula": "(TLNRESCONS_2025 - TLNRESCONS_2021) / TLNRESCONS_2021",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "tlpblcons_21_25_chg_pct",
+      "label": "Public Construction Spending Growth (2021-2025)",
+      "value": 50.1449,
+      "formatted": "+50.14%",
+      "format_spec": "signed_pct_2",
+      "numerator": 179532.58,
+      "denominator": 358027.5,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED TLPBLCONS public spending 2021 to 2025",
+      "formula": "(TLPBLCONS_2025 - TLPBLCONS_2021) / TLPBLCONS_2021",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "wpusi_21_25_chg_pct",
+      "label": "PPI Construction Materials Inflation (2021-2025)",
+      "value": 11.3708,
+      "formatted": "+11.37%",
+      "format_spec": "signed_pct_2",
+      "numerator": 34.5,
+      "denominator": 303.41,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED WPUSI012011 construction materials PPI 2021 to 2025",
+      "formula": "(WPUSI012011_2025 - WPUSI012011_2021) / WPUSI012011_2021",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "cohort_workers_per_eng_cm",
+      "label": "33-State Heavy+Nonres Workers per Civil Eng+CM",
+      "value": 2.8541,
+      "formatted": "2.85",
+      "format_spec": "float2",
+      "numerator": 1737197,
+      "denominator": 608660,
+      "sample_n": 33,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "33 eligible states NAICS 2362+237 workers per Civil Eng and CM",
+      "formula": "sum(qcew_nonres_heavy_emp_2025) / sum(core_eng_cm_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "6d5087edcf9e87fc0ab257c7af6fc5f4cb722e8cd7a09929f8ed5502392df578",
+      "chart_files": [
+        "chart-nonres-workers-per-eng-cm.png"
+      ]
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 Civil Engs, Disclosed 2362+237)",
+      "value": 33,
+      "formatted": "33",
+      "format_spec": "int",
+      "numerator": 33,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 Civil Engineers, disclosed CM, and disclosed 2362+237 emp",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "6d5087edcf9e87fc0ab257c7af6fc5f4cb722e8cd7a09929f8ed5502392df578",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 baseline to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 baseline (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "soc_11_9021_real_wage_chg_pct",
+      "label": "Construction Managers Real Pay (23-25)",
+      "value": 3.7065,
+      "formatted": "+3.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3888.09,
+      "denominator": 104900.0,
+      "sample_n": 380360,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Construction Managers real median (May 2023 baseline-2025)",
+      "formula": "deflate_real(11-9021, CPI-U)",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2051_real_wage_chg_pct",
+      "label": "Civil Engineers Real Pay (23-25)",
+      "value": -0.5097,
+      "formatted": "-0.51%",
+      "format_spec": "signed_pct_2",
+      "numerator": -488.74,
+      "denominator": 95890.0,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Civil Engineers real median (May 2023 baseline-2025)",
+      "formula": "deflate_real(17-2051, CPI-U)",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "soc_47_2111_real_wage_chg_pct",
+      "label": "Electricians Real Pay (23-25)",
+      "value": -2.9357,
+      "formatted": "-2.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1808.11,
+      "denominator": 61590.0,
+      "sample_n": 757220,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Electricians real median (May 2023 baseline-2025)",
+      "formula": "deflate_real(47-2111, CPI-U)",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "soc_47_2073_real_wage_chg_pct",
+      "label": "Operating Engineers Real Pay (23-25)",
+      "value": 0.8227,
+      "formatted": "+0.82%",
+      "format_spec": "signed_pct_2",
+      "numerator": 462.03,
+      "denominator": 56160.0,
+      "sample_n": 478090,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Operating Engineers real median (May 2023 baseline-2025)",
+      "formula": "deflate_real(47-2073, CPI-U)",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    },
+    {
+      "id": "soc_47_2221_real_wage_chg_pct",
+      "label": "Structural Ironworkers Real Pay (23-25)",
+      "value": -5.3633,
+      "formatted": "-5.36%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3366.0,
+      "denominator": 62760.0,
+      "sample_n": 68380,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Structural Ironworkers real median (May 2023 baseline-2025)",
+      "formula": "deflate_real(47-2221, CPI-U)",
+      "csv_file": "macro_construction_inflation_reconciliation.csv",
+      "csv_sha256": "3e6b80a05b10b49ff2240fbc80cf52e8c8cef74287ece6c465b366b4b536e202",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "construction cost inflation",
+    "FHWA NHCCI highway index",
+    "nonresidential construction spending",
+    "civil engineer wages 17-2051",
+    "construction manager pay 11-9021",
+    "electricians operating engineers pay"
+  ],
+  "measurement_technique": "Public-record cross-join of FHWA NHCCI bid-price index, Census C30 / FRED nonresidential and public spending, BLS PPI construction materials, BLS QCEW NAICS 2362+237 staffing, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated straight-time median wages across 6 construction and engineering SOCs.",
+  "variable_measured": [
+    "FHWA NHCCI Quarterly Highway Bid Cost Index (2021-2026 Q1)",
+    "FRED TLNRESCONS & TLPBLCONS Spending and WPUSI012011 Materials PPI",
+    "BLS QCEW Private NAICS 2362+237 Workers per Civil Engineer + Construction Manager",
+    "May 2023 baseline to May 2025 BLS OEWS Employment and Real Median Wages (6 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "nhcci_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "NHCCI_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "NHCCI_2021"
+        }
+      }
+    },
+    {
+      "id": "tlnrescons_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "TLNRESCONS_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "TLNRESCONS_2021"
+        }
+      }
+    },
+    {
+      "id": "tlpblcons_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "TLPBLCONS_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "TLPBLCONS_2021"
+        }
+      }
+    },
+    {
+      "id": "wpusi_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "WPUSI012011_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "WPUSI012011_2021"
+        }
+      }
+    },
+    {
+      "id": "cohort_workers_per_eng_cm",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_nonres_heavy_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "core_eng_cm_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_11_9021_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_11_9021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_11_9021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2051_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_47_2111_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_47_2111"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_47_2073_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_47_2073"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_47_2073"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_47_2221_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_47_2221"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_47_2221"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_construction_inflation_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "qcew_nonres_heavy_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_nonres_heavy_emp_2025"
+    },
+    {
+      "dimension": "state",
+      "scope": "soc_17_2051_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "soc_17_2051_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "bls_scope_and_wages",
+      "entity": "BLS OEWS All-Industry Straight-Time Scope",
+      "note": "All BLS OEWS employment and wage series reflect all-industry straight-time gross annual wages and exclude overtime, prevailing-wage fringe packages, per diem, bonuses, and equity."
+    },
+    {
+      "dimension": "nhcci_basis",
+      "entity": "FHWA NHCCI Highway Bid-Price Scope",
+      "note": "FHWA NHCCI measures highway and heavy-civil bid-item price movements; it is a public infrastructure cost benchmark and not a general building-cost index."
+    },
+    {
+      "dimension": "fred_saar_nominal",
+      "entity": "FRED Construction Spending Series",
+      "note": "FRED construction spending series (TLNRESCONS, TLPBLCONS, TLMFGCONS, TTLCONS) are nominal seasonally adjusted annual rates (SAAR) in USD millions per month."
+    },
+    {
+      "dimension": "rolling_panels",
+      "entity": "BLS Rolling Semi-Annual Panels",
+      "note": "May 2023 baseline and May 2025 BLS OEWS releases share 2 of 6 rolling semi-annual panels; short-term state fluctuations of 33 or more percent are flagged."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T01:50:52Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "80eb6b94aceba46eb234bdc0a31fcc4247ed843947c9ab7a15d05be7898e7ceb",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-infrastructure-construction-cost-inflation-vs-workforce-wages_verification_brief.pdf",
+    "path": "us-infrastructure-construction-cost-inflation-vs-workforce-wages_verification_brief.pdf",
+    "sha256": "b5983930bd9fe68884f572c1208d6fc63ebe61190a9d64f8513d9fe96889e8c2",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "index_series": "CUUR0000SA0",
+    "base_period": "May 2023",
+    "end_period": "May 2025",
+    "base_value": 304.127,
+    "end_value": 321.465,
+    "change_pct": 5.7009,
+    "method": "real_end = nominal_end / (CPI_end / CPI_base)"
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.5,
+      "detail": "ID tot_emp: 1970->2630 (+33.50%)"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.57,
+      "detail": "MN tot_emp: 3500->4710 (+34.57%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 47.69,
+      "detail": "OH tot_emp: 7150->10560 (+47.69%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.26,
+      "detail": "TN tot_emp: 4070->5790 (+42.26%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 50.8,
+      "detail": "UT tot_emp: 3760->5670 (+50.80%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

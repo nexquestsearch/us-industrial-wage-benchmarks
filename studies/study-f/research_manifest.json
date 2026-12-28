@@ -1,0 +1,1243 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-f-cgmp-plant-quality-engineering-scarcity",
+  "slug": "biotech-food-cgmp-plant-quality-engineering-scarcity",
+  "route_path": "/resources/biotech-food-cgmp-plant-quality-engineering-scarcity/",
+  "title": "Biotech, Pharma, Food & Medical-Device cGMP Plant & Quality Engineering Scarcity",
+  "meta_title": "cGMP Plant & Quality Engineering Supply | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 3254, 311, and 3391 joined with May 2023-2025 OEWS engineering and science supply plus openFDA data across all 51 jurisdictions.",
+  "dek": "Across 51 U.S. jurisdictions, regulated-manufacturing employers operate 65,015 private establishments (2025 BLS QCEW NAICS 3254, 311, and 3391) employing 2,449,928 disclosed workers. Across the 40 eligible states, that averages 6.61 workers and 0.174 establishments per May 2025 all-industry Industrial Engineer (SOC 17-2112). Nationally from May 2023-May 2025, Biochemists & Biophysicists (SOC 19-1021) grew +1.96% in headcount while posting +12.17% real median wage growth.",
+  "sector": "Biotech & Manufacturing",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + May 2023-2025 OEWS + openFDA",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 3254, 311, 3391)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline annual private-sector (`own_code=5`) state releases"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, SOC 17-2031, 17-2112, 19-4031, 11-3051, 19-1021)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state and national releases"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465); Nov 2026 latest 336.04"
+    },
+    {
+      "id": "openfda-apis",
+      "name": "openFDA Device Registration-Listing & Enforcement APIs",
+      "url": "https://open.fda.gov/apis/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Live snapshot + 2023-2026 baseline enforcement report counts"
+    },
+    {
+      "id": "openfda-device-reg-docs",
+      "name": "openFDA Device Registration and Listing Reference",
+      "url": "https://open.fda.gov/apis/device/registrationlisting/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Live US device registration-listing counts"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://www.bls.gov/cpi/",
+    "https://open.fda.gov/apis/",
+    "https://open.fda.gov/apis/device/registrationlisting/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_states_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions remain in data.csv; 11 states (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY) are flagged headline_eligible='false' due to suppressed NAICS 3254 QCEW employment (AK, HI, ND, SD) or <1,000 May 2025 IEs."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+  "additional_csv_files": [
+    {
+      "path": "macro_cgmp_2023_2025.csv",
+      "sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "label": "Download National OEWS, CPI-U & openFDA Reconciliation CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-cgmp-emp-per-ie.png",
+      "path": "chart-cgmp-emp-per-ie.png",
+      "sha256": "e6c5cb0f9789a8d88f26d937918c30b76cbc3b5c65852d6da271ea9a6487e08b",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of pharma, food, and medical-device employment per Industrial Engineer across the top 10 eligible U.S. states, led by Nebraska at 41.52 and Arkansas at 31.42.",
+      "caption": "Figure 1. Top 10 of 40 eligible U.S. states (complete QCEW 3254+311+3391 disclosure and >=1,000 May 2025 all-industry Industrial Engineers, EMP_PRSE at or below 30.0) ranked by regulated-manufacturing workers per Industrial Engineer (SOC 17-2112), against the 6.61 cohort baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "cgmp_emp_per_ie",
+        "secondary_value_column": "qcew_cgmp_emp_total",
+        "extra_columns": {
+          "ie_emp": "ie_emp_2025"
+        },
+        "series": [
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 41.52,
+            "secondary_value": 48161,
+            "ie_emp": 1160
+          },
+          {
+            "label": "Arkansas",
+            "row_key": "Arkansas",
+            "value": 31.42,
+            "secondary_value": 53735,
+            "ie_emp": 1710
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 18.13,
+            "secondary_value": 65255,
+            "ie_emp": 3600
+          },
+          {
+            "label": "Idaho",
+            "row_key": "Idaho",
+            "value": 16.79,
+            "secondary_value": 22333,
+            "ie_emp": 1330
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 12.67,
+            "secondary_value": 43724,
+            "ie_emp": 3450
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 12.22,
+            "secondary_value": 83957,
+            "ie_emp": 6870
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 11.04,
+            "secondary_value": 18884,
+            "ie_emp": 1710
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 11.01,
+            "secondary_value": 55831,
+            "ie_emp": 5070
+          },
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 10.89,
+            "secondary_value": 26673,
+            "ie_emp": 2450
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 10.17,
+            "secondary_value": 22075,
+            "ie_emp": 2170
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-cgmp-sector-mix.png",
+      "path": "chart-cgmp-sector-mix.png",
+      "sha256": "228660a4d334c649af5393eed17459bd63259415a9b16a0a06c98d4d70f3fe94",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Food Manufacturing employment against combined Pharma and Medical Equipment employment across the 10 largest regulated-manufacturing states.",
+      "caption": "Figure 2. Top 10 U.S. states by total disclosed 2025 QCEW employment across NAICS 311 (Food Manufacturing) versus combined NAICS 3254 + 3391 (Pharmaceutical, Medicine & Medical Equipment Manufacturing).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_311_emp",
+        "secondary_value_column": "qcew_pharma_med_emp",
+        "series": [
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 166660,
+            "secondary_value": 97856
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 112088,
+            "secondary_value": 32665
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 98300,
+            "secondary_value": 42478
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 82538,
+            "secondary_value": 33792
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 60316,
+            "secondary_value": 37367
+          },
+          {
+            "label": "North Carolina",
+            "row_key": "North Carolina",
+            "value": 61441,
+            "secondary_value": 34434
+          },
+          {
+            "label": "Wisconsin",
+            "row_key": "Wisconsin",
+            "value": 81993,
+            "secondary_value": 13136
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 46474,
+            "secondary_value": 40455
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 74165,
+            "secondary_value": 10426
+          },
+          {
+            "label": "New Jersey",
+            "row_key": "New Jersey",
+            "value": 43231,
+            "secondary_value": 40726
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-biochem-vs-ie-wage-shift.png",
+      "path": "chart-biochem-vs-ie-wage-shift.png",
+      "sha256": "7ed9b73a15bd9cdf1e9fa087bb1b6d19472b654164abc1a20f660ac8449cc42c",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 inflation-adjusted median wage changes across five regulated manufacturing occupations, from Biochemists at +12.17% down to Industrial Engineers at -2.48%.",
+      "caption": "Figure 3. Inflation-adjusted national median annual wage change (May 2023-May 2025 baseline, deflated via BLS CPI-U CUUR0000SA0 at +5.70%) across five core cGMP-adjacent engineering, science, and plant-operations occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "real_chg_pct",
+        "secondary_value_column": "emp_chg_pct",
+        "series": [
+          {
+            "label": "19-1021",
+            "row_key": "19-1021",
+            "value": 12.17,
+            "secondary_value": 1.96
+          },
+          {
+            "label": "17-2031",
+            "row_key": "17-2031",
+            "value": 2.72,
+            "secondary_value": 21.53
+          },
+          {
+            "label": "11-3051",
+            "row_key": "11-3051",
+            "value": 1.96,
+            "secondary_value": 10.48
+          },
+          {
+            "label": "19-4031",
+            "row_key": "19-4031",
+            "value": 0.67,
+            "secondary_value": 2.97
+          },
+          {
+            "label": "17-2112",
+            "row_key": "17-2112",
+            "value": -2.48,
+            "secondary_value": 9.87
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "us51_est_total",
+      "label": "US51 Regulated-Mfg Establishments (3254+311+3391)",
+      "value": 65015,
+      "formatted": "65,015",
+      "format_spec": "int",
+      "numerator": 65015,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private establishments across NAICS 3254, 311, and 3391",
+      "formula": "sum(qcew_cgmp_estabs_total) across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_emp_cgmp_dis",
+      "label": "US51 Disclosed Regulated-Mfg Emp (3254+311+3391)",
+      "value": 2449928,
+      "formatted": "2,449,928",
+      "format_spec": "int",
+      "numerator": 2449928,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Excludes suppressed NAICS 3254 employment in AK, HI, ND, SD (disclosure_code='N')",
+      "formula": "sum disclosed QCEW 3254 + 311 + 3391 emp across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "elig_emp_per_ie",
+      "label": "Eligible-40 cGMP-Adj Workers per IE",
+      "value": 6.6123,
+      "formatted": "6.61",
+      "format_spec": "float2",
+      "numerator": 2381288,
+      "denominator": 360130,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2,381,288 QCEW workers / 360,130 May 2025 all-industry IEs (40 states)",
+      "formula": "sum(qcew_cgmp_emp_total) / sum(ie_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": [
+        "chart-cgmp-emp-per-ie.png"
+      ]
+    },
+    {
+      "id": "elig_est_per_ie",
+      "label": "Eligible-40 Establishments per IE",
+      "value": 0.1737,
+      "formatted": "0.174",
+      "format_spec": "float3",
+      "numerator": 62564,
+      "denominator": 360130,
+      "sample_n": 40,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "62,564 estabs / 360,130 May 2025 all-industry IEs (40 states)",
+      "formula": "sum(qcew_cgmp_estabs_total) / sum(ie_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "nat_biochem_real_chg_pct",
+      "label": "National Biochemist Real Median Wage Chg (2023-2025)",
+      "value": 12.1703,
+      "formatted": "+12.17%",
+      "format_spec": "signed_pct_2",
+      "numerator": 13078.23,
+      "denominator": 107460,
+      "sample_n": 33830,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-1021 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 19-1021 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": [
+        "chart-biochem-vs-ie-wage-shift.png"
+      ]
+    },
+    {
+      "id": "nat_ie_real_chg_pct",
+      "label": "National IE Real Median Wage Chg (2023-2025)",
+      "value": -2.4804,
+      "formatted": "-2.48%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2465.03,
+      "denominator": 99380,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2112 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2112 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": [
+        "chart-biochem-vs-ie-wage-shift.png"
+      ]
+    },
+    {
+      "id": "us51_fda_dev_reg_sum",
+      "label": "US51 openFDA Device Registration-Listing Records",
+      "value": 155482,
+      "formatted": "155,482",
+      "format_spec": "int",
+      "numerator": 155482,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Live openFDA US device listings (distinct from QCEW NAICS 3391 establishments)",
+      "formula": "sum(fda_device_reg_listings) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_fda_enf_sum",
+      "label": "US51 openFDA Enforcement Reports (2023-2026)",
+      "value": 19528,
+      "formatted": "19,528",
+      "format_spec": "int",
+      "numerator": 19528,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2023-2026 Drug + Food + Device recall/enforcement reports (reporting state, not plant defect rate)",
+      "formula": "sum(fda_enf_total_2023_2026) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "eligible_state_count",
+      "label": "Eligible States (Complete QCEW & >=1,000 IEs)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Excludes 11 QCEW-suppressed or <1,000-IE states (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY)",
+      "formula": "count(headline_eligible == 'true') across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_est_3254",
+      "label": "US51 NAICS 3254 (Pharma & Medicine) Estabs",
+      "value": 7786,
+      "formatted": "7,786",
+      "format_spec": "int",
+      "numerator": 7786,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 3254 establishments",
+      "formula": "sum(qcew_3254_estabs) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_est_311",
+      "label": "US51 NAICS 311 (Food Mfg) Estabs",
+      "value": 42761,
+      "formatted": "42,761",
+      "format_spec": "int",
+      "numerator": 42761,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 311 establishments",
+      "formula": "sum(qcew_311_estabs) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_est_3391",
+      "label": "US51 NAICS 3391 (Medical Equipment) Estabs",
+      "value": 14468,
+      "formatted": "14,468",
+      "format_spec": "int",
+      "numerator": 14468,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 3391 establishments",
+      "formula": "sum(qcew_3391_estabs) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_emp_3254_dis",
+      "label": "US51 NAICS 3254 Disclosed Emp",
+      "value": 349888,
+      "formatted": "349,888",
+      "format_spec": "int",
+      "numerator": 349888,
+      "denominator": 1,
+      "sample_n": 47,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "47 disclosed states (excludes suppressed AK, HI, ND, SD)",
+      "formula": "sum(qcew_3254_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_emp_311",
+      "label": "US51 NAICS 311 Food Mfg Emp",
+      "value": 1775010,
+      "formatted": "1,775,010",
+      "format_spec": "int",
+      "numerator": 1775010,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 311 employment (0 suppressed)",
+      "formula": "sum(qcew_311_emp) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_emp_3391",
+      "label": "US51 NAICS 3391 Medical Equip Emp",
+      "value": 325030,
+      "formatted": "325,030",
+      "format_spec": "int",
+      "numerator": 325030,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 3391 employment (0 suppressed)",
+      "formula": "sum(qcew_3391_emp) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "r1_cgmp_per_ie",
+      "label": "Highest Eligible cGMP Workers/IE (Nebraska)",
+      "value": 41.52,
+      "formatted": "41.52",
+      "format_spec": "float2",
+      "numerator": 48161,
+      "denominator": 1160,
+      "sample_n": 1160,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Nebraska: 48,161 QCEW workers / 1,160 IEs",
+      "formula": "rank_order(#1 eligible by cgmp_emp_per_ie)",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": [
+        "chart-cgmp-emp-per-ie.png"
+      ]
+    },
+    {
+      "id": "nat_bio_emp_chg_pct",
+      "label": "National Bioengineer Emp Chg (2023-2025)",
+      "value": 21.5321,
+      "formatted": "+21.53%",
+      "format_spec": "signed_pct_2",
+      "numerator": 4160,
+      "denominator": 19320,
+      "sample_n": 23480,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2031 headcount (19,320 to 23,480)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2031",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_biochem_emp_chg_pct",
+      "label": "National Biochemist Emp Chg (2023-2025)",
+      "value": 1.959,
+      "formatted": "+1.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": 650,
+      "denominator": 33180,
+      "sample_n": 33830,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-1021 headcount (33,180 to 33,830)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 19-1021",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_bio_real_chg_pct",
+      "label": "National Bioengineer Real Wage Chg (2023-2025)",
+      "value": 2.7213,
+      "formatted": "+2.72%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2741.2,
+      "denominator": 100730,
+      "sample_n": 23480,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2031 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2031 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_ipm_real_chg_pct",
+      "label": "National IPM Real Wage Chg (2023-2025)",
+      "value": 1.9587,
+      "formatted": "+1.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2291.04,
+      "denominator": 116970,
+      "sample_n": 246250,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 11-3051 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 11-3051 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "nat_chemtech_real_chg_pct",
+      "label": "National Chem Tech Real Wage Chg (2023-2025)",
+      "value": 0.6747,
+      "formatted": "+0.67%",
+      "format_spec": "signed_pct_2",
+      "numerator": 382.91,
+      "denominator": 56750,
+      "sample_n": 57540,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-4031 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 19-4031 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "csv_sha256": "6a8390a095de976d71de80c1594375ac6c20b96592d1e7fcf53ba4f3ef6b91d1",
+      "chart_files": []
+    },
+    {
+      "id": "us51_fda_drug_enf",
+      "label": "US51 openFDA Drug Enforcement Reports (2023-2026)",
+      "value": 3178,
+      "formatted": "3,178",
+      "format_spec": "int",
+      "numerator": 3178,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2023-2026 openFDA drug recall/enforcement reports across US51",
+      "formula": "sum(fda_drug_enf_2023_2026) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_fda_food_enf",
+      "label": "US51 openFDA Food Enforcement Reports (2023-2026)",
+      "value": 6295,
+      "formatted": "6,295",
+      "format_spec": "int",
+      "numerator": 6295,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2023-2026 openFDA food recall/enforcement reports across US51",
+      "formula": "sum(fda_food_enf_2023_2026) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    },
+    {
+      "id": "us51_fda_dev_enf",
+      "label": "US51 openFDA Device Enforcement Reports (2023-2026)",
+      "value": 10055,
+      "formatted": "10,055",
+      "format_spec": "int",
+      "numerator": 10055,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2023-2026 openFDA device recall/enforcement reports across US51",
+      "formula": "sum(fda_device_enf_2023_2026) across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "ccb75b2ba9635ee598d72769be6ce4bfa8d0435d043956c202b8e1699802522c",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "biotech manufacturing workforce",
+    "pharmaceutical NAICS 3254",
+    "food manufacturing NAICS 311",
+    "medical device NAICS 3391",
+    "bioengineers SOC 17-2031",
+    "industrial engineers SOC 17-2112",
+    "biochemists SOC 19-1021",
+    "openFDA device registration"
+  ],
+  "measurement_technique": "Public-record cross-join of 2023-2025 BLS QCEW private-sector state establishments and employment (NAICS 3254, 311, 3391) with May 2023-May 2025 BLS OEWS employment/wages across 5 core SOCs, CPI-U constant-dollar deflation, and live openFDA registration-listing and enforcement report records.",
+  "variable_measured": [
+    "QCEW NAICS 3254 + 311 + 3391 Establishments and Employment per Industrial Engineer",
+    "Food Manufacturing (311) vs. Pharma + Medical Equipment (3254 + 3391) State Mix",
+    "May 2023-May 2025 CPI-U Real Median Wage Change Across 5 Core Regulated-Plant SOCs",
+    "openFDA US Device Registration-Listing Records and 2023-2026 Enforcement Reports"
+  ],
+  "recompute_spec": [
+    {
+      "id": "us51_est_total",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_cgmp_estabs_total"
+    },
+    {
+      "id": "us51_est_3254",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3254_estabs"
+    },
+    {
+      "id": "us51_est_311",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_311_estabs"
+    },
+    {
+      "id": "us51_est_3391",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3391_estabs"
+    },
+    {
+      "id": "us51_emp_3254_dis",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3254_emp"
+    },
+    {
+      "id": "us51_emp_311",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_311_emp"
+    },
+    {
+      "id": "us51_emp_3391",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3391_emp"
+    },
+    {
+      "id": "us51_emp_cgmp_dis",
+      "op": "sum_filter",
+      "csv_file": "macro_cgmp_2023_2025.csv",
+      "column": "count_total",
+      "where": {
+        "metric_id": "US51_CGMP_EMP_DIS"
+      }
+    },
+    {
+      "id": "eligible_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      }
+    },
+    {
+      "id": "elig_emp_per_ie",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_cgmp_emp_total",
+        "where": {
+          "headline_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ie_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "elig_est_per_ie",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_cgmp_estabs_total",
+        "where": {
+          "headline_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ie_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "r1_cgmp_per_ie",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "cgmp_emp_per_ie",
+      "target_entity": "Nebraska",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "us51_fda_dev_reg_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "fda_device_reg_listings"
+    },
+    {
+      "id": "us51_fda_enf_sum",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "fda_enf_total_2023_2026"
+    },
+    {
+      "id": "us51_fda_drug_enf",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "fda_drug_enf_2023_2026"
+    },
+    {
+      "id": "us51_fda_food_enf",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "fda_food_enf_2023_2026"
+    },
+    {
+      "id": "us51_fda_dev_enf",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "fda_device_enf_2023_2026"
+    },
+    {
+      "id": "nat_biochem_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "SOC_19_1021"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "SOC_19_1021"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ie_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "SOC_17_2112"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "SOC_17_2112"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_bio_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "SOC_17_2031"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "SOC_17_2031"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_ipm_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "SOC_11_3051"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_chemtech_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "SOC_19_4031"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "SOC_19_4031"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_bio_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2031"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2031"
+        }
+      }
+    },
+    {
+      "id": "nat_biochem_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_19_1021"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_19_1021"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_cgmp_2023_2025.csv",
+        "column": "median_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us51_qcew_estabs",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_cgmp_estabs_total"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_fda_dev_reg",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "fda_device_reg_listings"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_fda_enf",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "fda_enf_total_2023_2026"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW Suppressed Cells (disclosure_code='N')",
+      "note": "Four states (AK, HI, ND, SD) carry BLS QCEW disclosure_code='N' suppression in 2025 NAICS 3254 (Pharmaceutical & Medicine Mfg). Suppressed employment and wage fields remain blank in data.csv (never replaced with 0), and those states are excluded from the 40-state headline ratio cohort. NAICS 311 and 3391 have 0 suppressed states in 2025."
+    },
+    {
+      "dimension": "openfda_separation",
+      "entity": "openFDA Listings & Enforcement vs. QCEW Establishments",
+      "note": "openFDA US device registration-listing records (155,482 US51; 157,172 total) are explicitly distinct from BLS QCEW NAICS 3391 establishments (14,468) because a single facility may hold multiple device listings or importer records. openFDA 2023-2026 recall/enforcement reports (19,528 US51: Drug 3,178, Food 6,295, Device 10,055) track firm reporting-state records and voluntary recalls, NOT plant inspection findings or defect rates."
+    },
+    {
+      "dimension": "oews_scope_and_gaps",
+      "entity": "BLS OEWS All-Industry Scope & State Gaps",
+      "note": "BLS OEWS SOC 17-2112 (Industrial Engineers) is published across all 51 jurisdictions (0 suppressed, 0 EMP_PRSE above 30.0) and reflects all-industry employment across discrete manufacturing, logistics, aerospace, and life sciences rather than cGMP plants alone. SOC 17-2031 (Bioengineers) and 19-1021 (Biochemists) are unpublished or suppressed in smaller states; SOC 11-3051 (Industrial Production Managers) omits Wisconsin in the May 2025 state release. All gaps remain blank in data.csv."
+    },
+    {
+      "dimension": "observational_scope",
+      "entity": "Cross-Record Observational Scope & Rolling Panels",
+      "note": "May 2023-May 2025 BLS OEWS comparisons share 2 of 6 rolling semi-annual panels, and wage figures reflect straight-time gross annual pay (excluding overtime, nonproduction bonuses, equity, and benefits). Staffing ratios and openFDA counts report statistical association across public government records rather than causal proof of recall risk or hiring delays."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:05:52Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "1beb6bd077696067526d788a0973399899ca4befef0c0830c1a131871e8d0a6e",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "biotech-food-cgmp-plant-quality-engineering-scarcity_verification_brief.pdf",
+    "path": "biotech-food-cgmp-plant-quality-engineering-scarcity_verification_brief.pdf",
+    "sha256": "db657ddfde4434653819f6db2bdcf8b2ba7c4fb26867600ab8276e473eabcf6d",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

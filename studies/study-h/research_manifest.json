@@ -1,0 +1,1176 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-h-architecture-vs-commercial-building",
+  "slug": "us-architecture-licensing-vs-commercial-building-activity",
+  "route_path": "/resources/us-architecture-licensing-vs-commercial-building-activity/",
+  "title": "U.S. Architecture Workforce vs. Commercial & Nonresidential Building Activity",
+  "meta_title": "Architecture Supply vs. Building Spend | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 541310, 541330, and 2362 joined with May 2023-2025 OEWS architects and drafters plus Census C30 spending across 51 jurisdictions.",
+  "dek": "While Census C30 nonresidential construction spending rose +9.74% from the 2023 baseline average ($1192.86B) to 2025 ($1309.05B), national May 2023-May 2025 Architect employment (SOC 17-1011) fell -3.96% (111,170 to 106,770). Over the same May 2023-May 2025 window, Architectural and Civil Drafters (SOC 17-3011) fell -6.64% (111,070 to 103,700).",
+  "sector": "Architecture & Construction",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 BLS QCEW + May 2023-2025 OEWS + C30",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 541310, 541330, 2362)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline private-sector (`own_code=5`)"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, SOC 17-1011, 17-3011, 17-2051, 17-2141)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "census-c30",
+      "name": "Census C30 Value of Construction Put in Place",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Through Oct-26p SAAR"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://www.census.gov/construction/c30/c30index.html",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions remain in data.csv; 9 (AK, DE, MS, ND, NH, SD, VT, WV, WY) are flagged headline_eligible='false' due to suppressed NAICS 2362 (AK, DE, ND, VT, WY) or <500 May 2025 Architects."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+  "additional_csv_files": [
+    {
+      "path": "macro_building_design_2023_2025.csv",
+      "sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "label": "Download National OEWS, CPI-U & Census C30 CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-nonres-per-architect.png",
+      "path": "chart-nonres-per-architect.png",
+      "sha256": "8f57dc68d48edd15eccdd141cd696032b33a71aa3b35e2d3d783e7b615e3d5aa",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of NAICS 2362 Nonresidential Building Construction employment per Architect across the top 10 eligible U.S. states, led by Nevada at 19.60.",
+      "caption": "Figure 1. Top 10 of 42 eligible U.S. jurisdictions (disclosed 2025 BLS QCEW NAICS 2362 and >=500 May 2025 Architects) ranked by Nonresidential Building Construction workers per Architect (SOC 17-1011), against the 8.56 cohort baseline.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "nonres_2362_emp_per_arch",
+        "secondary_value_column": "qcew_2362_emp",
+        "extra_columns": {
+          "arch_emp": "arch_emp_2025"
+        },
+        "series": [
+          {
+            "label": "Nevada",
+            "row_key": "Nevada",
+            "value": 19.6,
+            "secondary_value": 10390,
+            "arch_emp": 530
+          },
+          {
+            "label": "Kentucky",
+            "row_key": "Kentucky",
+            "value": 17.08,
+            "secondary_value": 10761,
+            "arch_emp": 630
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 17.04,
+            "secondary_value": 133253,
+            "arch_emp": 7820
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 17.01,
+            "secondary_value": 24328,
+            "arch_emp": 1430
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 16.67,
+            "secondary_value": 25841,
+            "arch_emp": 1550
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 16.52,
+            "secondary_value": 16355,
+            "arch_emp": 990
+          },
+          {
+            "label": "South Carolina",
+            "row_key": "South Carolina",
+            "value": 16.01,
+            "secondary_value": 16492,
+            "arch_emp": 1030
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 15.06,
+            "secondary_value": 9792,
+            "arch_emp": 650
+          },
+          {
+            "label": "Wisconsin",
+            "row_key": "Wisconsin",
+            "value": 14.69,
+            "secondary_value": 18064,
+            "arch_emp": 1230
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 14.58,
+            "secondary_value": 17501,
+            "arch_emp": 1200
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-arch-drafter-contraction.png",
+      "path": "chart-arch-drafter-contraction.png",
+      "sha256": "c4cbd9f0f458b629f6ebc925e4b1d031e2e59a6d4367fc3d9ad6f59a2ddba003",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 national employment changes across Civil Engineers, Mechanical Engineers, Architects, and Architectural and Civil Drafters.",
+      "caption": "Figure 2. National employment change (May 2023-May 2025 baseline) across four distinct BLS OEWS building-design occupations, contrasting Civil and Mechanical engineering expansion against Architect and Architectural/Civil Drafter contraction.",
+      "chart_data_spec": {
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "emp_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "17-2051",
+            "row_key": "17-2051",
+            "value": 12.16,
+            "secondary_value": 367840
+          },
+          {
+            "label": "17-2141",
+            "row_key": "17-2141",
+            "value": 5.52,
+            "secondary_value": 296810
+          },
+          {
+            "label": "17-1011",
+            "row_key": "17-1011",
+            "value": -3.96,
+            "secondary_value": 106770
+          },
+          {
+            "label": "17-3011",
+            "row_key": "17-3011",
+            "value": -6.64,
+            "secondary_value": 103700
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-c30-sector-vs-arch-services.png",
+      "path": "chart-c30-sector-vs-arch-services.png",
+      "sha256": "ce8988ab404c29bb389f282300eac8f3ee03ce6118efa45002f8f29723240203",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart comparing Nonresidential Building Construction employment against Architectural Services employment across the top 10 U.S. states.",
+      "caption": "Figure 3. Top 10 states by disclosed 2025 BLS QCEW NAICS 2362 (Nonresidential Building Construction) employment compared against NAICS 541310 (Architectural Services) employment.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_2362_emp",
+        "secondary_value_column": "qcew_541310_emp",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 133253,
+            "secondary_value": 18038
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 84306,
+            "secondary_value": 28174
+          },
+          {
+            "label": "Florida",
+            "row_key": "Florida",
+            "value": 56009,
+            "secondary_value": 11975
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 40748,
+            "secondary_value": 22039
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 31333,
+            "secondary_value": 6767
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 30577,
+            "secondary_value": 5810
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 30068,
+            "secondary_value": 5742
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 28451,
+            "secondary_value": 8670
+          },
+          {
+            "label": "Virginia",
+            "row_key": "Virginia",
+            "value": 26073,
+            "secondary_value": 4258
+          },
+          {
+            "label": "Arizona",
+            "row_key": "Arizona",
+            "value": 25841,
+            "secondary_value": 3673
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "us51_541310_est",
+      "label": "US51 Architectural Services Estabs (NAICS 541310)",
+      "value": 29995,
+      "formatted": "29,995",
+      "format_spec": "int",
+      "numerator": 29995,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 541310 establishments (0 suppressed)",
+      "formula": "sum(qcew_541310_estabs) across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "us51_2362_emp_dis",
+      "label": "US51 Disclosed Nonres Building Emp (NAICS 2362)",
+      "value": 916748,
+      "formatted": "916,748",
+      "format_spec": "int",
+      "numerator": 916748,
+      "denominator": 1,
+      "sample_n": 46,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "46 disclosed jurisdictions (excludes suppressed AK, DE, ND, VT, WY)",
+      "formula": "sum(qcew_2362_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "elig_nonres_per_arch",
+      "label": "Eligible-42 NAICS 2362 Emp per Architect",
+      "value": 8.5636,
+      "formatted": "8.56",
+      "format_spec": "float2",
+      "numerator": 898146,
+      "denominator": 104880,
+      "sample_n": 42,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "898,146 NAICS 2362 workers / 104,880 May 2025 Architects (42 states)",
+      "formula": "sum(qcew_2362_emp) / sum(arch_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": [
+        "chart-nonres-per-architect.png"
+      ]
+    },
+    {
+      "id": "elig_drafter_to_arch",
+      "label": "Eligible-42 Drafters per Architect",
+      "value": 0.9621,
+      "formatted": "0.962",
+      "format_spec": "float3",
+      "numerator": 100900,
+      "denominator": 104880,
+      "sample_n": 42,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "100,900 SOC 17-3011 / 104,880 SOC 17-1011 (42 states)",
+      "formula": "sum(drafter_emp_2025) / sum(arch_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "nat_arch_emp_chg_pct",
+      "label": "National Architect Emp Chg (2023-2025)",
+      "value": -3.9579,
+      "formatted": "-3.96%",
+      "format_spec": "signed_pct_2",
+      "numerator": -4400,
+      "denominator": 111170,
+      "sample_n": 106770,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-1011 headcount (111,170 to 106,770)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-1011",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": [
+        "chart-arch-drafter-contraction.png"
+      ]
+    },
+    {
+      "id": "nat_drafter_emp_chg_pct",
+      "label": "National Drafter Emp Chg (2023-2025)",
+      "value": -6.6355,
+      "formatted": "-6.64%",
+      "format_spec": "signed_pct_2",
+      "numerator": -7370,
+      "denominator": 111070,
+      "sample_n": 103700,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-3011 headcount (111,070 to 103,700)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-3011",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": [
+        "chart-arch-drafter-contraction.png"
+      ]
+    },
+    {
+      "id": "c30_nonres_chg_pct",
+      "label": "C30 Nonresidential Spending Growth (2023-2025)",
+      "value": 9.7405,
+      "formatted": "+9.74%",
+      "format_spec": "signed_pct_2",
+      "numerator": 116190.8,
+      "denominator": 1192857.7,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 total nonresidential annual average SAAR (2023-2025 baseline)",
+      "formula": "100 * (C30_nonres_2025 - C30_nonres_2023) / C30_nonres_2023",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_chg_pct",
+      "label": "C30 Office incl. Data Centers Growth (2023-2025)",
+      "value": 17.7532,
+      "formatted": "+17.75%",
+      "format_spec": "signed_pct_2",
+      "numerator": 18308.7,
+      "denominator": 103129.0,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data-center buildings SAAR (2023-2025 baseline)",
+      "formula": "100 * (C30_office_2025 - C30_office_2023) / C30_office_2023",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "eligible_state_count",
+      "label": "Eligible Jurisdictions (Disclosed 2362 & >=500 Architects)",
+      "value": 42,
+      "formatted": "42",
+      "format_spec": "int",
+      "numerator": 42,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Excludes 9 suppressed or <500-architect jurisdictions (AK, DE, MS, ND, NH, SD, VT, WV, WY)",
+      "formula": "count(headline_eligible == 'true') across US51",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "us51_541310_emp",
+      "label": "US51 Architectural Services Emp (NAICS 541310)",
+      "value": 201704,
+      "formatted": "201,704",
+      "format_spec": "int",
+      "numerator": 201704,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 541310 employment (0 suppressed)",
+      "formula": "sum(qcew_541310_emp) across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "us51_541330_emp",
+      "label": "US51 Engineering Services Emp (NAICS 541330)",
+      "value": 1202396,
+      "formatted": "1,202,396",
+      "format_spec": "int",
+      "numerator": 1202396,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 541330 employment (0 suppressed)",
+      "formula": "sum(qcew_541330_emp) across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "us51_2362_est",
+      "label": "US51 Nonres Building Estabs (NAICS 2362)",
+      "value": 65587,
+      "formatted": "65,587",
+      "format_spec": "int",
+      "numerator": 65587,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 2362 establishments",
+      "formula": "sum(qcew_2362_estabs) across 51 U.S. jurisdictions",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": []
+    },
+    {
+      "id": "r1_nonres_per_arch",
+      "label": "Highest NAICS 2362 Emp/Architect (Nevada)",
+      "value": 19.6,
+      "formatted": "19.60",
+      "format_spec": "float2",
+      "numerator": 10390,
+      "denominator": 530,
+      "sample_n": 530,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Nevada: 10,390 NAICS 2362 / 530 Architects",
+      "formula": "rank_order(#1 eligible by nonres_2362_emp_per_arch)",
+      "csv_file": "data.csv",
+      "csv_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "chart_files": [
+        "chart-nonres-per-architect.png"
+      ]
+    },
+    {
+      "id": "nat_arch_real_chg_pct",
+      "label": "National Architect Real Median Wage Chg (2023-2025)",
+      "value": 0.6595,
+      "formatted": "+0.66%",
+      "format_spec": "signed_pct_2",
+      "numerator": 615.4,
+      "denominator": 93310,
+      "sample_n": 106770,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-1011 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-1011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "nat_drafter_real_chg_pct",
+      "label": "National Drafter Real Median Wage Chg (2023-2025)",
+      "value": 1.233,
+      "formatted": "+1.23%",
+      "format_spec": "signed_pct_2",
+      "numerator": 762.24,
+      "denominator": 61820,
+      "sample_n": 103700,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-3011 real median wage change (2023-2025 baseline; CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-3011 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "nat_civil_emp_chg_pct",
+      "label": "National Civil Engineer Emp Chg (2023-2025)",
+      "value": 12.1634,
+      "formatted": "+12.16%",
+      "format_spec": "signed_pct_2",
+      "numerator": 39890,
+      "denominator": 327950,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2051 headcount (327,950 to 367,840)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2051",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "nat_mech_emp_chg_pct",
+      "label": "National Mechanical Engineer Emp Chg (2023-2025)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2141 headcount (281,290 to 296,810)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2141",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_nonres_2023_b",
+      "label": "C30 Nonresidential (2023 Baseline Avg SAAR)",
+      "value": 1192857700000.0,
+      "formatted": "$1192.86B",
+      "format_spec": "usd_b_2",
+      "numerator": 1192857700000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 total nonresidential 2023 baseline avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_NONRES_2023_USD",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_nonres_2025_b",
+      "label": "C30 Nonresidential (2025 Avg SAAR)",
+      "value": 1309048500000.0,
+      "formatted": "$1309.05B",
+      "format_spec": "usd_b_2",
+      "numerator": 1309048500000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 total nonresidential 2025 avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_NONRES",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2023_b",
+      "label": "C30 Office incl. Data Centers (2023 Baseline SAAR)",
+      "value": 103129000000.0,
+      "formatted": "$103.13B",
+      "format_spec": "usd_b_2",
+      "numerator": 103129000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2023 baseline avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_2023_USD",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2025_b",
+      "label": "C30 Office incl. Data Centers (2025 Avg SAAR)",
+      "value": 121437700000.0,
+      "formatted": "$121.44B",
+      "format_spec": "usd_b_2",
+      "numerator": 121437700000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2025 avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_2026_b",
+      "label": "C30 Office incl. Data Centers (2026 Jan-Oct SAAR)",
+      "value": 140470100000.0,
+      "formatted": "$140.47B",
+      "format_spec": "usd_b_2",
+      "numerator": 140470100000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers 2026 Jan-Oct avg SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_2026_USD",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    },
+    {
+      "id": "c30_office_latest_b",
+      "label": "C30 Office incl. Data Centers (Oct-26p SAAR)",
+      "value": 170901000000.0,
+      "formatted": "$170.90B",
+      "format_spec": "usd_b_2",
+      "numerator": 170901000000.0,
+      "denominator": 1,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Census C30 Office incl. data centers Oct-26p SAAR",
+      "formula": "sum_filter(value_usd) for C30_OFFICE_LATEST_USD",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "csv_sha256": "17bbde9e44a1e2536e83860d68f5396329bf798e4a514bd594e7913c5185a4a9",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "architects SOC 17-1011",
+    "architectural drafters SOC 17-3011",
+    "NAICS 541310",
+    "NAICS 541330",
+    "NAICS 2362",
+    "Census C30 office data center"
+  ],
+  "measurement_technique": "Public-record cross-join of 2025 BLS QCEW private state records (NAICS 541310, 541330, 2362) with May 2023-May 2025 BLS OEWS employment/wages and Census C30 SAAR spending.",
+  "variable_measured": [
+    "NAICS 2362 Workers per Employed Architect",
+    "Architectural and Civil Drafter to Architect Ratio",
+    "May 2023-May 2025 Building-Design Employment Change",
+    "Census C30 Nonresidential & Office SAAR Spending"
+  ],
+  "recompute_spec": [
+    {
+      "id": "us51_541310_est",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_541310_estabs"
+    },
+    {
+      "id": "us51_541310_emp",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_541310_emp"
+    },
+    {
+      "id": "us51_541330_emp",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_541330_emp"
+    },
+    {
+      "id": "us51_2362_est",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2362_estabs"
+    },
+    {
+      "id": "us51_2362_emp_dis",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2362_emp"
+    },
+    {
+      "id": "eligible_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      }
+    },
+    {
+      "id": "elig_nonres_per_arch",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_2362_emp",
+        "where": {
+          "headline_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "arch_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "elig_drafter_to_arch",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "drafter_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "arch_emp_2025",
+        "where": {
+          "headline_eligible": "true"
+        }
+      }
+    },
+    {
+      "id": "r1_nonres_per_arch",
+      "op": "rank_order",
+      "csv_file": "data.csv",
+      "where": {
+        "headline_eligible": "true"
+      },
+      "entity_column": "state_name",
+      "sort_column": "nonres_2362_emp_per_arch",
+      "target_entity": "Nevada",
+      "expected_rank": 1,
+      "descending": true
+    },
+    {
+      "id": "nat_arch_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_1011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_1011"
+        }
+      }
+    },
+    {
+      "id": "nat_drafter_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_3011"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_3011"
+        }
+      }
+    },
+    {
+      "id": "nat_civil_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2051"
+        }
+      }
+    },
+    {
+      "id": "nat_mech_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "nat_arch_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_1011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_1011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_drafter_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_3011"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_3011"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "c30_nonres_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "C30_NONRES"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "C30_NONRES"
+        }
+      }
+    },
+    {
+      "id": "c30_office_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "C30_OFFICE"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_building_design_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "C30_OFFICE"
+        }
+      }
+    },
+    {
+      "id": "c30_nonres_2023_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_NONRES_2023_USD"
+      }
+    },
+    {
+      "id": "c30_nonres_2025_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_NONRES"
+      }
+    },
+    {
+      "id": "c30_office_2023_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_2023_USD"
+      }
+    },
+    {
+      "id": "c30_office_2025_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE"
+      }
+    },
+    {
+      "id": "c30_office_2026_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_2026_USD"
+      }
+    },
+    {
+      "id": "c30_office_latest_b",
+      "op": "sum_filter",
+      "csv_file": "macro_building_design_2023_2025.csv",
+      "column": "value_usd",
+      "where": {
+        "metric_id": "C30_OFFICE_LATEST_USD"
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "us51_541310_emp",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_541310_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "us51_arch_emp",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "arch_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "oews_vs_ncarb_licensure",
+      "entity": "Employed Architects vs. State Licenses (NCARB)",
+      "note": "The public NCARB licensure count URL returned HTTP 404 during data collection. Rather than estimate or scrape gated pages, this study relies strictly on official .gov BLS OEWS SOC 17-1011 employment (106,770 nationally in May 2025). OEWS tracks employed architects, NOT total active state licenses or nonresident reciprocal registrations."
+    },
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 2362 Suppression",
+      "note": "Five states (AK, DE, ND, VT, WY) carry disclosure_code='N' suppression in 2025 NAICS 2362 (Nonresidential Building Construction). Those cells remain blank in data.csv (never replaced with 0). NAICS 541310 and 541330 have 0 suppressed jurisdictions in 2025."
+    },
+    {
+      "dimension": "oews_rse_disclosure",
+      "entity": "BLS OEWS Sampling Error (EMP_PRSE > 30.0)",
+      "note": "Two jurisdictions carry elevated May 2025 BLS OEWS sampling error (EMP_PRSE above 30.0) in SOC 17-3011 (Architectural and Civil Drafters): District of Columbia (32.2%) and Alaska (36.4%). Both remain flagged high_drafter_emp_prse in data.csv and are excluded from the headline ratio cohort."
+    },
+    {
+      "dimension": "c30_office_definition",
+      "entity": "Census C30 Office Category Includes Data Centers",
+      "note": "Per Census C30 methodology, the Office construction series (Oct-26p SAAR) includes data-center buildings alongside traditional offices, which drives part of the 2023-2026 baseline Office expansion. Cross-record ratios report statistical association rather than causal proof of design bottlenecks."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:30:10Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "e64f66abd411c6e9e9c6d9d79ae63804e1bc4ffea1b709fe110a91545fd6bbff",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-architecture-licensing-vs-commercial-building-activity_verification_brief.pdf",
+    "path": "us-architecture-licensing-vs-commercial-building-activity_verification_brief.pdf",
+    "sha256": "753d39eda822f8af7408c2e81e69a7170a1fbbb73dd479268904480a20b85b1e",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

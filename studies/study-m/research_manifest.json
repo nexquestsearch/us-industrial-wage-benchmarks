@@ -1,0 +1,1087 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-m-us-automotive-ev-plastics-manufacturing-workforce",
+  "slug": "us-automotive-ev-plastics-manufacturing-workforce",
+  "route_path": "/resources/us-automotive-ev-plastics-manufacturing-workforce/",
+  "title": "U.S. Automotive Parts & Plastics Output vs. Engineering & Molding Workforce",
+  "meta_title": "Auto Parts & Plastics Workforce | NexQuest",
+  "meta_description": "FRED IPG3361T3S vehicle output joined with BLS QCEW NAICS 3361, 3363, and 3261 plants plus May 2023-2025 OEWS pay across 5 molding and engineering roles.",
+  "dek": "Motor vehicle and parts output (FRED IPG3361T3S) cooled -7.72% from its 2023 baseline peak to 2025 while private NAICS 3363 parts employment fell -6.87% and NAICS 3261 plastics fell -4.49%. Over May 2023 baseline to May 2025, Molding & Casting Operators (51-4072) posted +7.94% real median wage growth.",
+  "sector": "Manufacturing",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "FRED IPG3361T3S (2021-Nov 2026) + BLS QCEW 3361/3363/3261 (2023-2025) + OEWS/CPI-U (May 2023-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "fred-ipg3361t3s",
+      "name": "Federal Reserve / FRED IPG3361T3S (Motor Vehicles & Parts)",
+      "url": "https://fred.stlouisfed.org/series/IPG3361T3S",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Nov 2026 (SA, 2017=100)"
+    },
+    {
+      "id": "bls-qcew-auto-plastics",
+      "name": "BLS QCEW Private NAICS 3361, 3363 & 3261 (2023 baseline & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 baseline & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    }
+  ],
+  "citation_allowlist": [
+    "https://fred.stlouisfed.org/series/IPG3361T3S",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 40,
+  "exclusion_ledger": [
+    {
+      "reason": "below_ie_floor_or_qcew_suppressed",
+      "label": "Small-Workforce or Suppressed States (<1,000 IEs or 3363 N)",
+      "dropped_count": 11,
+      "scope": "headline_cohort",
+      "notes": "11 jurisdictions (AK, DC, DE, HI, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS Industrial Engineers (17-2112) or suppress NAICS 3363 employment and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "f9c6e65373210fcc80e28f6ec3df504ab87879827c3134eb7f9261db6a8ba0cd",
+  "additional_csv_files": [
+    {
+      "path": "macro_auto_plastics_reconciliation.csv",
+      "sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "label": "Download IPG3361T3S, QCEW 3361/3363/3261 & 5-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-auto-parts-top10-states.png",
+      "path": "chart-auto-parts-top10-states.png",
+      "sha256": "7f007e315a3796febd67acee3405ad41efbec03704a0db5dc63a0470b7d167ab",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by 2025 BLS QCEW NAICS 3363 motor vehicle parts employment, led by Michigan (111,465), Ohio (62,025), and Indiana (52,146).",
+      "caption": "Figure 1. Top 10 of 40 eligible states (>=1,000 May 2025 BLS Industrial Engineers, disclosed NAICS 3363) by 2025 private motor vehicle parts employment, led by Michigan (21.39% of disclosed total).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_3363_emp_2025",
+        "secondary_value_column": "soc_17_2112_emp_2025",
+        "series": [
+          {
+            "label": "Michigan",
+            "row_key": "Michigan",
+            "value": 111465,
+            "secondary_value": 30990
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 62025,
+            "secondary_value": 23480
+          },
+          {
+            "label": "Indiana",
+            "row_key": "Indiana",
+            "value": 52146,
+            "secondary_value": 11680
+          },
+          {
+            "label": "Tennessee",
+            "row_key": "Tennessee",
+            "value": 38791,
+            "secondary_value": 7440
+          },
+          {
+            "label": "Kentucky",
+            "row_key": "Kentucky",
+            "value": 32261,
+            "secondary_value": 6070
+          },
+          {
+            "label": "Alabama",
+            "row_key": "Alabama",
+            "value": 29218,
+            "secondary_value": 7650
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 23517,
+            "secondary_value": 30980
+          },
+          {
+            "label": "South Carolina",
+            "row_key": "South Carolina",
+            "value": 21585,
+            "secondary_value": 7960
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 21206,
+            "secondary_value": 18640
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 20440,
+            "secondary_value": 8940
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-auto-ipg-2021-2026.png",
+      "path": "chart-auto-ipg-2021-2026.png",
+      "sha256": "63751b569e7e0f8e40b5e20ba6dbab05fc64ee6907a8fbebf1e6503ea4848f0c",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of FRED IPG3361T3S index from 2021 (88.91) through 2023 baseline (105.31), 2025 (97.18), and 2026 Jan-Nov partial (99.63).",
+      "caption": "Figure 2. FRED IPG3361T3S motor vehicles and parts industrial production index (2017=100, SA), changing -7.72% from the 2023 baseline peak (105.31) to 2025 (97.18).",
+      "chart_data_spec": {
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "index_value",
+        "series": [
+          {
+            "label": "2021 IPG3361T3S Annual Avg",
+            "row_key": "2021 IPG3361T3S Annual Avg",
+            "value": 88.91
+          },
+          {
+            "label": "2022 IPG3361T3S Annual Avg",
+            "row_key": "2022 IPG3361T3S Annual Avg",
+            "value": 100.0
+          },
+          {
+            "label": "2023 IPG3361T3S Annual Avg",
+            "row_key": "2023 IPG3361T3S Annual Avg",
+            "value": 105.31
+          },
+          {
+            "label": "2024 IPG3361T3S Annual Avg",
+            "row_key": "2024 IPG3361T3S Annual Avg",
+            "value": 99.84
+          },
+          {
+            "label": "2025 IPG3361T3S Annual Avg",
+            "row_key": "2025 IPG3361T3S Annual Avg",
+            "value": 97.18
+          },
+          {
+            "label": "2026 IPG3361T3S (Jan-Nov, Partial)",
+            "row_key": "2026 IPG3361T3S (Jan-Nov, Partial)",
+            "value": 99.63
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-auto-plastics-pay-spread.png",
+      "path": "chart-auto-plastics-pay-spread.png",
+      "sha256": "80219088a4472dd6f94cf7084b79e96b6186157dc881338a298041f27d4954b9",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Chemical Engineers ($125,040 / $182,880), Mechanical Engineers ($104,110 / $164,340), Industrial Engineers ($102,440 / $159,860), Machine Tool Setters ($47,180 / $74,450), and Molding & Casting Ops ($44,350 / $61,600).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 5 automotive, plastics, molding, and engineering occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Chemical Engineers",
+            "row_key": "Chemical Engineers",
+            "value": 125040.0,
+            "secondary_value": 182880.0
+          },
+          {
+            "label": "Mechanical Engineers",
+            "row_key": "Mechanical Engineers",
+            "value": 104110.0,
+            "secondary_value": 164340.0
+          },
+          {
+            "label": "Industrial Engineers",
+            "row_key": "Industrial Engineers",
+            "value": 102440.0,
+            "secondary_value": 159860.0
+          },
+          {
+            "label": "Machine Tool Setters",
+            "row_key": "Machine Tool Setters",
+            "value": 47180.0,
+            "secondary_value": 74450.0
+          },
+          {
+            "label": "Molding & Casting Ops",
+            "row_key": "Molding & Casting Ops",
+            "value": 44350.0,
+            "secondary_value": 61600.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "ipg3361t3s_23_25_chg_pct",
+      "label": "Motor Vehicle Output Change (2023 baseline to 2025)",
+      "value": -7.7201,
+      "formatted": "-7.72%",
+      "format_spec": "signed_pct_2",
+      "numerator": -8.13,
+      "denominator": 105.31,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED IPG3361T3S vehicle production index 2023-2025",
+      "formula": "(IPG3361T3S_2025 - IPG3361T3S_2023) / IPG3361T3S_2023",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": [
+        "chart-auto-ipg-2021-2026.png"
+      ]
+    },
+    {
+      "id": "qcew_3363_emp_2025",
+      "label": "QCEW 3363 Parts Disclosed Emp (2025)",
+      "value": 521135,
+      "formatted": "521,135",
+      "format_spec": "int",
+      "numerator": 521135,
+      "denominator": 1,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private NAICS 3363 disclosed employment",
+      "formula": "sum(qcew_3363_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "f9c6e65373210fcc80e28f6ec3df504ab87879827c3134eb7f9261db6a8ba0cd",
+      "chart_files": [
+        "chart-auto-parts-top10-states.png"
+      ]
+    },
+    {
+      "id": "qcew_3363_emp_chg_pct",
+      "label": "QCEW 3363 Parts Emp Change (2023 baseline to 2025)",
+      "value": -6.8692,
+      "formatted": "-6.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": -38438,
+      "denominator": 559573,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "QCEW 3363 parts disclosed employment 2023-2025",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for QCEW 3363",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_3261_emp_chg_pct",
+      "label": "QCEW 3261 Plastics Emp Change (2023 baseline to 2025)",
+      "value": -4.4915,
+      "formatted": "-4.49%",
+      "format_spec": "signed_pct_2",
+      "numerator": -26783,
+      "denominator": 596299,
+      "sample_n": 43,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "QCEW 3261 plastics disclosed employment 2023-2025",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for QCEW 3261",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "mi_3363_share_pct",
+      "label": "Michigan Share of Disclosed 3363 Emp",
+      "value": 21.3889,
+      "formatted": "21.39%",
+      "format_spec": "pct_2",
+      "numerator": 111465,
+      "denominator": 521135,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Michigan share of disclosed QCEW 3363 employment",
+      "formula": "MI / sum(qcew_3363_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "f9c6e65373210fcc80e28f6ec3df504ab87879827c3134eb7f9261db6a8ba0cd",
+      "chart_files": [
+        "chart-auto-parts-top10-states.png"
+      ]
+    },
+    {
+      "id": "soc_51_4072_emp_chg_pct",
+      "label": "Molding & Casting Ops Emp (May 2023 baseline to 2025)",
+      "value": -5.3529,
+      "formatted": "-5.35%",
+      "format_spec": "signed_pct_2",
+      "numerator": -8510,
+      "denominator": 158980,
+      "sample_n": 150470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Molding operators OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 51-4072",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_4072_real_wage_chg_pct",
+      "label": "Molding & Casting Ops Real Wage (May 2023 baseline to 2025)",
+      "value": 7.9445,
+      "formatted": "+7.94%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3088.01,
+      "denominator": 38870,
+      "sample_n": 150470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Molding operators median wage real CPI-U change",
+      "formula": "deflate_real(SOC 51-4072 via CPI-U)",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_4081_real_wage_chg_pct",
+      "label": "Machine Tool Setters Real Wage (May 2023 baseline to 2025)",
+      "value": 7.2966,
+      "formatted": "+7.30%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3035.38,
+      "denominator": 41600,
+      "sample_n": 124590,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Machine setters median wage real CPI-U change",
+      "formula": "deflate_real(SOC 51-4081 via CPI-U)",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "label": "Industrial Engineers Emp (May 2023 baseline to 2025)",
+      "value": 9.8747,
+      "formatted": "+9.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": 32870,
+      "denominator": 332870,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Industrial Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2112",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "label": "Mechanical Engineers Emp (May 2023 baseline to 2025)",
+      "value": 5.5174,
+      "formatted": "+5.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 15520,
+      "denominator": 281290,
+      "sample_n": 296810,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Mechanical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2141",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "label": "Chemical Engineers Emp (May 2023 baseline to 2025)",
+      "value": -0.3311,
+      "formatted": "-0.33%",
+      "format_spec": "signed_pct_2",
+      "numerator": -70,
+      "denominator": 21140,
+      "sample_n": 21070,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Chemical Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2041",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 baseline to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_auto_plastics_reconciliation.csv",
+      "csv_sha256": "86f01ba4efeb9014058f17453cea0a4768b97add990e99d4364e0112d891a5d1",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 IEs, Disclosed 3363)",
+      "value": 40,
+      "formatted": "40",
+      "format_spec": "int",
+      "numerator": 40,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Industrial Engineers (17-2112) and disclosed 3363 emp",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "f9c6e65373210fcc80e28f6ec3df504ab87879827c3134eb7f9261db6a8ba0cd",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "automotive parts manufacturing workforce",
+    "plastics manufacturing NAICS 3261",
+    "FRED IPG3361T3S",
+    "molding casting operators 51-4072",
+    "BLS QCEW NAICS 3361 3363",
+    "industrial engineers 17-2112"
+  ],
+  "measurement_technique": "Public-record cross-join of FRED IPG3361T3S motor vehicle and parts industrial production, BLS QCEW private NAICS 3361, 3363, and 3261 establishments and employment, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated wages across 5 SOCs.",
+  "variable_measured": [
+    "FRED IPG3361T3S Motor Vehicle & Parts Industrial Production Index (2017=100, SA)",
+    "BLS QCEW Private NAICS 3361, 3363 & 3261 Establishments and Employment",
+    "May 2023 baseline to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "ipg3361t3s_23_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "index_value",
+        "where": {
+          "key": "IPG3361T3S_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "index_value",
+        "where": {
+          "key": "IPG3361T3S_2023"
+        }
+      }
+    },
+    {
+      "id": "qcew_3363_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_3363_emp_2025"
+    },
+    {
+      "id": "qcew_3363_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "QCEW_3363_PRIV"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "QCEW_3363_PRIV"
+        }
+      }
+    },
+    {
+      "id": "qcew_3261_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "QCEW_3261_PRIV"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "QCEW_3261_PRIV"
+        }
+      }
+    },
+    {
+      "id": "mi_3363_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "qcew_3363_emp_2025",
+      "where": {
+        "state_code": "MI"
+      }
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "soc_51_4072_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_4072"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_4072"
+        }
+      }
+    },
+    {
+      "id": "soc_51_4072_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_51_4072"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_51_4072"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_51_4081_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_51_4081"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_51_4081"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2141_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2141"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2041_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2041"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_auto_plastics_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "qcew_3363_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_3363_emp_2025"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_3261_estabs_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_3261_estabs_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 3361, 3363 & 3261 Suppression",
+      "note": "Private NAICS 3361 suppresses employment ('N') in 20 states; NAICS 3363 suppresses 3 states (AK, DE, HI); NAICS 3261 suppresses 8 states. All suppressed cells stay blank in data.csv rather than zero."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures all-industry occupation employment and straight-time gross annual wages (excluding overtime, bonuses, equity, per diem, relocation, and benefits). Elevated relative standard error (EMP_PRSE above 30) affects SOC 51-4072 in VT (44.1%), SOC 51-4081 in ID (33.4%), TN (38.2%), WY (37.7%), and SOC 17-2041 in AZ (39.2%), IN (31.0%), MS (38.3%), VA (34.7%), WI (30.7%)."
+    },
+    {
+      "dimension": "rolling_panels",
+      "entity": "BLS Rolling Semi-Annual Panels",
+      "note": "May 2023 baseline and May 2025 BLS state releases share 2 of 6 rolling semi-annual panels; shifts exceeding one-third or exact carryovers are flagged in rolling_panel_flag."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:46:11Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "977a0dc68dacb0b7a39d86b6f07bc2441eddb3cd041aa15acbf0b55d41ee824e",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-automotive-ev-plastics-manufacturing-workforce_verification_brief.pdf",
+    "path": "us-automotive-ev-plastics-manufacturing-workforce_verification_brief.pdf",
+    "sha256": "9af7467e370a1883bf9bd79873f64640fe832ccdeb76c3774f82d51860e0b183",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied exclusively to May 2023 to May 2025 BLS OEWS straight-time gross median wages across 5 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 baseline to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 baseline and May 2025 state estimates share two overlapping panels; two-year shifts exceeding one-third or exact carryovers are flagged. Elevated relative standard error (EMP_PRSE above 30) affects SOC 51-4072 in VT (44.1%) and SOC 51-4081 in 3 states."
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.02,
+      "detail": "MD tot_emp: 2910->3900 (+34.02%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.33,
+      "detail": "ME tot_emp: 750->1030 (+37.33%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.5,
+      "detail": "NM tot_emp: 800->1140 (+42.50%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.2,
+      "detail": "NV tot_emp: 980->1570 (+60.20%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.1,
+      "detail": "OR tot_emp: 4060->5810 (+43.10%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "17-2112",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "WY tot_emp=240 unchanged 2023->2025"
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -42.86,
+      "detail": "DE tot_emp: 210->120 (-42.86%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.04,
+      "detail": "FL tot_emp: 2300->3290 (+43.04%)"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "51-4072",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "HI tot_emp=140 unchanged 2023->2025"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 51.03,
+      "detail": "IA tot_emp: 2430->3670 (+51.03%)"
+    },
+    {
+      "state": "KS",
+      "state_name": "Kansas",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -38.92,
+      "detail": "KS tot_emp: 2030->1240 (-38.92%)"
+    },
+    {
+      "state": "LA",
+      "state_name": "Louisiana",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -55.0,
+      "detail": "LA tot_emp: 200->90 (-55.00%)"
+    },
+    {
+      "state": "MT",
+      "state_name": "Montana",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -62.07,
+      "detail": "MT tot_emp: 290->110 (-62.07%)"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 74.19,
+      "detail": "NH tot_emp: 620->1080 (+74.19%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "51-4072",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "TN tot_emp=3730 unchanged 2023->2025"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "51-4072",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -40.0,
+      "detail": "WY tot_emp: 100->60 (-40.00%)"
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -34.58,
+      "detail": "AR tot_emp: 2400->1570 (-34.58%)"
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 36.43,
+      "detail": "AZ tot_emp: 1290->1760 (+36.43%)"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -40.54,
+      "detail": "CO tot_emp: 370->220 (-40.54%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -36.75,
+      "detail": "FL tot_emp: 4000->2530 (-36.75%)"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.09,
+      "detail": "KY tot_emp: 4140->5510 (+33.09%)"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "MD tot_emp: 800->400 (-50.00%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -57.14,
+      "detail": "ME tot_emp: 700->300 (-57.14%)"
+    },
+    {
+      "state": "MI",
+      "state_name": "Michigan",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.88,
+      "detail": "MI tot_emp: 6590->9350 (+41.88%)"
+    },
+    {
+      "state": "MO",
+      "state_name": "Missouri",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 153.33,
+      "detail": "MO tot_emp: 2850->7220 (+153.33%)"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.97,
+      "detail": "ND tot_emp: 790->490 (-37.97%)"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -37.5,
+      "detail": "NH tot_emp: 960->600 (-37.50%)"
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "SD tot_emp: 240->120 (-50.00%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -48.33,
+      "detail": "TN tot_emp: 1800->930 (-48.33%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 52.98,
+      "detail": "TX tot_emp: 6890->10540 (+52.98%)"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.5,
+      "detail": "VT tot_emp: 80->110 (+37.50%)"
+    },
+    {
+      "state": "WV",
+      "state_name": "West Virginia",
+      "soc_code": "51-4081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 368.29,
+      "detail": "WV tot_emp: 410->1920 (+368.29%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

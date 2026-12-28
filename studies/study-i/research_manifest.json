@@ -1,0 +1,1207 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-i-us-water-infrastructure-funding-vs-environmental-civil-engineers",
+  "slug": "us-water-infrastructure-funding-vs-environmental-civil-engineers",
+  "route_path": "/resources/us-water-infrastructure-funding-vs-environmental-civil-engineers/",
+  "title": "U.S. Water Infrastructure Funding vs. Environmental & Civil Engineering Workforce",
+  "meta_title": "Water Grants vs. Engineering Workforce | NexQuest",
+  "meta_description": "USAspending EPA SRF and WaterSMART FY2021-FY2026 grants joined with BLS QCEW NAICS 2213 and 237110 plus May 2023-2025 OEWS pay across 5 water roles.",
+  "dek": "Federal water infrastructure grants (EPA Clean Water and Drinking Water SRF plus Reclamation WaterSMART, US51) surged +275.52% nominal from FY2021 to $10.60B in FY2025. Over May 2023 to May 2025, Environmental Engineers (SOC 17-2081) contracted -3.86% and Environmental Engineering Technicians (SOC 17-3025) fell -11.54%.",
+  "sector": "Engineering",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "USAspending (FY2021-FY2026) + BLS QCEW 2213/237110 + OEWS/CPI-U (May 2023-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "usaspending-water-grants",
+      "name": "USAspending.gov EPA SRF & WaterSMART Grants (66.458, 66.468, 15.507)",
+      "url": "https://api.usaspending.gov/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "Federal FY2021-FY2026 place of performance (FY2026 partial)"
+    },
+    {
+      "id": "bls-qcew-water",
+      "name": "BLS QCEW NAICS 2213 (Local Gov & Private) + 237110 (2023 & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    },
+    {
+      "id": "fhwa-nhcci",
+      "name": "FHWA National Highway Construction Cost Index (NHCCI)",
+      "url": "https://www.fhwa.dot.gov/policy/otps/nhcci/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to 2025 annual average (heavy-civil proxy)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://api.usaspending.gov/",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://www.fhwa.dot.gov/policy/otps/nhcci/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 48,
+  "exclusion_ledger": [
+    {
+      "reason": "below_1000_civil_eng_floor",
+      "label": "Small-Workforce Jurisdictions (<1,000 BLS Civil Eng)",
+      "dropped_count": 3,
+      "scope": "headline_cohort",
+      "notes": "3 jurisdictions (DE, VT, WY) fall below 1,000 May 2025 BLS Civil Engineers (17-2051) and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+  "additional_csv_files": [
+    {
+      "path": "macro_water_reconciliation.csv",
+      "sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "label": "Download FY2021-FY2026 Grants, QCEW Ownership, NHCCI & 5-SOC OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-water-top10-states.png",
+      "path": "chart-water-top10-states.png",
+      "sha256": "02540ebad9638652c2efc39e0ade44fed5c93243fd7d224bd4a98a1fd02f0879",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by FY2025 federal water infrastructure grants, led by North Carolina ($958.8M), New York ($913.8M), and California ($835.4M).",
+      "caption": "Figure 1. Top 10 of 48 eligible U.S. states (>=1,000 May 2025 BLS Civil Engineers, EMP_PRSE <=30%) ranked by FY2025 federal water grant obligations (EPA SRF + WaterSMART), led by North Carolina (9.05% of US51 total).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "grants_fy2025_usd",
+        "secondary_value_column": "soc_17_2051_emp_2025",
+        "series": [
+          {
+            "label": "North Carolina",
+            "row_key": "North Carolina",
+            "value": 958753800,
+            "secondary_value": 12810
+          },
+          {
+            "label": "New York",
+            "row_key": "New York",
+            "value": 913848000,
+            "secondary_value": 17500
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 835390519,
+            "secondary_value": 55180
+          },
+          {
+            "label": "Illinois",
+            "row_key": "Illinois",
+            "value": 580962000,
+            "secondary_value": 13910
+          },
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 426676205,
+            "secondary_value": 34870
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 336704000,
+            "secondary_value": 15870
+          },
+          {
+            "label": "Tennessee",
+            "row_key": "Tennessee",
+            "value": 307167000,
+            "secondary_value": 5790
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 298858000,
+            "secondary_value": 10560
+          },
+          {
+            "label": "Massachusetts",
+            "row_key": "Massachusetts",
+            "value": 289028000,
+            "secondary_value": 9450
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 270558000,
+            "secondary_value": 9400
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-water-grants-fy21-26.png",
+      "path": "chart-water-grants-fy21-26.png",
+      "sha256": "7c8560e9927d7446c5e3cea8da6b163b423b0e123c7170879877b0a2893df507",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of US51 federal water infrastructure grants from FY2021 ($2.82B) to FY2025 ($10.60B) and partial FY2026 ($4.02B).",
+      "caption": "Figure 2. U.S. (50 states + DC) federal water grant obligations by Federal Fiscal Year (FY2021 to FY2026), rising +275.52% nominal through FY2025. FY2026 is a partial/in-progress fiscal year snapshot.",
+      "chart_data_spec": {
+        "csv_file": "macro_water_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "amount_usd",
+        "series": [
+          {
+            "label": "FY2021 Water Grants (US51)",
+            "row_key": "FY2021 Water Grants (US51)",
+            "value": 2821933372
+          },
+          {
+            "label": "FY2022 Water Grants (US51)",
+            "row_key": "FY2022 Water Grants (US51)",
+            "value": 5517401950
+          },
+          {
+            "label": "FY2023 Water Grants (US51)",
+            "row_key": "FY2023 Water Grants (US51)",
+            "value": 8321788096
+          },
+          {
+            "label": "FY2024 Water Grants (US51)",
+            "row_key": "FY2024 Water Grants (US51)",
+            "value": 9774047700
+          },
+          {
+            "label": "FY2025 Water Grants (US51)",
+            "row_key": "FY2025 Water Grants (US51)",
+            "value": 10596946597
+          },
+          {
+            "label": "FY2026 Water Grants (US51, Partial)",
+            "row_key": "FY2026 Water Grants (US51, Partial)",
+            "value": 4022905624
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-water-pay-spread.png",
+      "path": "chart-water-pay-spread.png",
+      "sha256": "7c36e897b2906bf917ca221c4c73f055c856bd91d4158c413191c9dfb2498b49",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Environmental Engineers ($107,110 / $162,220), Civil Engineers ($100,840 / $163,220), Civil Engineering Techs ($64,950 / $98,980), Water/Wastewater Operators ($60,020 / $91,060), and Environmental Eng Techs ($59,920 / $96,660).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 5 water infrastructure engineering, technical, and plant-operations occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_water_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Environmental Engineers",
+            "row_key": "Environmental Engineers",
+            "value": 107110.0,
+            "secondary_value": 162220.0
+          },
+          {
+            "label": "Civil Engineers",
+            "row_key": "Civil Engineers",
+            "value": 100840.0,
+            "secondary_value": 163220.0
+          },
+          {
+            "label": "Civil Engineering Techs",
+            "row_key": "Civil Engineering Techs",
+            "value": 64950.0,
+            "secondary_value": 98980.0
+          },
+          {
+            "label": "Water/Wastewater Operators",
+            "row_key": "Water/Wastewater Operators",
+            "value": 60020.0,
+            "secondary_value": 91060.0
+          },
+          {
+            "label": "Environmental Eng Techs",
+            "row_key": "Environmental Eng Techs",
+            "value": 59920.0,
+            "secondary_value": 96660.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "fy25_us51_grants_usd",
+      "label": "FY2025 Federal Water Grants (US51)",
+      "value": 10596946598,
+      "formatted": "$10.60B",
+      "format_spec": "usd_b_2",
+      "numerator": 10596946598,
+      "denominator": 1,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EPA SRF and Reclamation WaterSMART grants (US51)",
+      "formula": "sum(grants_fy2025_usd)",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": [
+        "chart-water-grants-fy21-26.png"
+      ]
+    },
+    {
+      "id": "fy21_25_grants_chg_pct",
+      "label": "Water Grant Growth (FY2021-FY2025)",
+      "value": 275.52,
+      "formatted": "+275.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7775013226,
+      "denominator": 2821933372,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "US51 nominal water grant obligations FY21-FY25",
+      "formula": "(FY2025 - FY2021) / FY2021",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": [
+        "chart-water-grants-fy21-26.png"
+      ]
+    },
+    {
+      "id": "nc_fy25_share_pct",
+      "label": "North Carolina Share of FY2025 Grants",
+      "value": 9.05,
+      "formatted": "9.05%",
+      "format_spec": "pct_2",
+      "numerator": 958753800,
+      "denominator": 10596946598,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Carolina water grants share of US51 FY2025",
+      "formula": "NC / sum(US51 FY2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": [
+        "chart-water-top10-states.png"
+      ]
+    },
+    {
+      "id": "soc_17_2081_emp_chg_pct",
+      "label": "Environmental Eng Emp (May 2023-25)",
+      "value": -3.86,
+      "formatted": "-3.86%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1540,
+      "denominator": 39880,
+      "sample_n": 38340,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Environmental Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2081",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2081_med_2025",
+      "label": "Environmental Engineer Median Wage (May 2025)",
+      "value": 107110,
+      "formatted": "$107,110",
+      "format_spec": "usd",
+      "numerator": 107110,
+      "denominator": 1,
+      "sample_n": 38340,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS straight-time gross median (SOC 17-2081)",
+      "formula": "sum_filter(median_2025) for SOC_17_2081",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": [
+        "chart-water-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_17_2081_real_wage_chg_pct",
+      "label": "Environmental Eng Real Wage (May 2023-25)",
+      "value": 1.242,
+      "formatted": "+1.24%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1243.09,
+      "denominator": 100090,
+      "sample_n": 38340,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Environmental median wage real CPI-U change",
+      "formula": "deflate_real(SOC 17-2081 via CPI-U)",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2051_emp_chg_pct",
+      "label": "Civil Engineers Emp Growth (May 2023-25)",
+      "value": 12.16,
+      "formatted": "+12.16%",
+      "format_spec": "signed_pct_2",
+      "numerator": 39890,
+      "denominator": 327950,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Civil Engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2051",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2051_med_2025",
+      "label": "Civil Engineer Median Wage (May 2025)",
+      "value": 100840,
+      "formatted": "$100,840",
+      "format_spec": "usd",
+      "numerator": 100840,
+      "denominator": 1,
+      "sample_n": 367840,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "May 2025 BLS OEWS straight-time gross median (SOC 17-2051)",
+      "formula": "sum_filter(median_2025) for SOC_17_2051",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": [
+        "chart-water-pay-spread.png"
+      ]
+    },
+    {
+      "id": "soc_51_8031_emp_chg_pct",
+      "label": "Water Operators Emp Growth (May 2023-25)",
+      "value": 6.45,
+      "formatted": "+6.45%",
+      "format_spec": "signed_pct_2",
+      "numerator": 7780,
+      "denominator": 120710,
+      "sample_n": 128490,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Operators OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 51-8031",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_8031_real_wage_chg_pct",
+      "label": "Water Operators Real Wage (May 2023-25)",
+      "value": 3.4485,
+      "formatted": "+3.45%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1892.86,
+      "denominator": 54890,
+      "sample_n": 128490,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Operators median wage real CPI-U change",
+      "formula": "deflate_real(SOC 51-8031 via CPI-U)",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3025_emp_chg_pct",
+      "label": "Environmental Eng Techs Emp (May 2023-25)",
+      "value": -11.54,
+      "formatted": "-11.54%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1590,
+      "denominator": 13780,
+      "sample_n": 12190,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Environmental technicians OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3025",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3022_emp_chg_pct",
+      "label": "Civil Eng Techs Emp (May 2023-25)",
+      "value": 7.8,
+      "formatted": "+7.80%",
+      "format_spec": "signed_pct_2",
+      "numerator": 4960,
+      "denominator": 63560,
+      "sample_n": 68520,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Civil technicians OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3022",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_2213_local_emp_2025",
+      "label": "QCEW 2213 Local-Gov Disclosed Emp (2025)",
+      "value": 161506,
+      "formatted": "161,506",
+      "format_spec": "int",
+      "numerator": 161506,
+      "denominator": 1,
+      "sample_n": 42,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW municipal NAICS 2213 disclosed employment",
+      "formula": "sum(qcew_2213_local_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": []
+    },
+    {
+      "id": "qcew_237110_emp_2025",
+      "label": "QCEW 237110 Private Disclosed Emp (2025)",
+      "value": 219638,
+      "formatted": "219,638",
+      "format_spec": "int",
+      "numerator": 219638,
+      "denominator": 1,
+      "sample_n": 46,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private water/sewer construction employment",
+      "formula": "sum(qcew_237110_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "nhcci_21_25_chg_pct",
+      "label": "FHWA NHCCI Heavy-Civil Proxy (2021-2025)",
+      "value": 56.63,
+      "formatted": "+56.63%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1.1661,
+      "denominator": 2.0593,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FHWA NHCCI heavy-civil proxy 2021 to 2025",
+      "formula": "100 * (NHCCI_2025 - NHCCI_2021) / NHCCI_2021",
+      "csv_file": "macro_water_reconciliation.csv",
+      "csv_sha256": "8fa5789a97159264798a9882d31bf9bddd2ec58b40517d109461bf270b2e9e47",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_grants_per_civ_usd",
+      "label": "48-State FY2025 Grants per Civil Engineer",
+      "value": 28263.76,
+      "formatted": "$28,264",
+      "format_spec": "usd",
+      "numerator": 10321924098,
+      "denominator": 365200,
+      "sample_n": 48,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "48 eligible states (>=1,000 May 2025 Civil Engineers)",
+      "formula": "sum(grants_fy2025_usd) / sum(soc_17_2051_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 Civil Eng, RSE <=30%)",
+      "value": 48,
+      "formatted": "48",
+      "format_spec": "int",
+      "numerator": 48,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Civil Engineers (17-2051)",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "water infrastructure federal grants",
+    "EPA SRF WaterSMART",
+    "environmental engineers SOC 17-2081",
+    "civil engineers SOC 17-2051",
+    "water wastewater operators 51-8031",
+    "BLS QCEW NAICS 2213 237110"
+  ],
+  "measurement_technique": "Public-record cross-join of USAspending.gov FY2021-FY2026 EPA SRF and Reclamation WaterSMART grants, BLS QCEW NAICS 2213 (local government and private) and private 237110, FHWA NHCCI heavy-civil proxy, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated wages across 5 SOCs.",
+  "variable_measured": [
+    "FY2021-FY2026 Federal Water Grant Obligations (USD)",
+    "BLS QCEW NAICS 2213 Local/Private & 237110 Establishments and Employment",
+    "May 2023 to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "fy25_us51_grants_usd",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "grants_fy2025_usd"
+    },
+    {
+      "id": "fy21_25_grants_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "grants_fy2025_usd"
+      },
+      "b_spec": {
+        "op": "sum",
+        "csv_file": "data.csv",
+        "column": "grants_fy2021_usd"
+      }
+    },
+    {
+      "id": "nc_fy25_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "grants_fy2025_usd",
+      "where": {
+        "state_code": "NC"
+      }
+    },
+    {
+      "id": "qcew_2213_local_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_2213_local_emp_2025"
+    },
+    {
+      "id": "qcew_237110_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_237110_emp_2025"
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "major_cohort_grants_per_civ_usd",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "grants_fy2025_usd",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "soc_17_2051_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2081_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2081"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2081"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2081_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_water_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2081"
+      }
+    },
+    {
+      "id": "soc_17_2081_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2081"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2081"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2051_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2051"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2051"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2051_med_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_water_reconciliation.csv",
+      "column": "median_2025",
+      "where": {
+        "key": "SOC_17_2051"
+      }
+    },
+    {
+      "id": "soc_51_8031_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_8031"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_8031"
+        }
+      }
+    },
+    {
+      "id": "soc_51_8031_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_51_8031"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_51_8031"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3025_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3025"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3022_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3022"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3022"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nhcci_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "FHWA_NHCCI_2021_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_water_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "FHWA_NHCCI_2021_2025"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "fy25_us51_grants",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "grants_fy2025_usd"
+    },
+    {
+      "dimension": "state",
+      "scope": "qcew_237110_estabs",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_237110_estabs_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "non_us51_and_partial_fy",
+      "entity": "USAspending Territories & Partial FY2026",
+      "note": "Territory rows (PR, VI, GU) are isolated in secondary_usd outside US51 totals (for example, FY2024 $674.50M and FY2025 $116.77M). FY2026 reflects a partial, in-progress federal fiscal year and is excluded from the headline growth rate."
+    },
+    {
+      "dimension": "qcew_ownership_and_suppression",
+      "entity": "BLS QCEW NAICS 2213 Municipal Ownership & Suppression",
+      "note": "Water utility employment (NAICS 2213) is predominantly local government (own_code=3: 161,506 disclosed emp, 9 suppressed states) rather than private (own_code=5: 48,164 disclosed emp, 17 suppressed states). Private NAICS 237110 has 5 suppressed states in 2025. All 'N'-suppressed employment cells stay blank rather than zero."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures straight-time gross annual wages (excluding overtime, nonproduction bonuses, equity, per diem, relocation, and benefits) across all industries. Elevated relative standard error (EMP_PRSE >30%) affects SOC 17-2081 in RI (31.2%), SOC 17-3022 in CO (32.9%), HI (32.2%), NH (30.4%), and SOC 17-3025 in 11 states (AL (37.1%), CT (40.7%), FL (39.6%), GA (33.8%), IL (35.0%), IN (40.5%), LA (46.0%), MA (30.4%), MI (35.1%), MO (45.7%), WI (36.4%)). SOC 17-2081 is unpublished in DC and suppresses NC employment."
+    },
+    {
+      "dimension": "deflator_caveat",
+      "entity": "FHWA NHCCI Heavy-Civil Cost Proxy",
+      "note": "BLS CPI-U (CUUR0000SA0, +5.70% from May 2023 baseline to May 2025) deflates wages exclusively. FHWA NHCCI (+56.63% from 2021 to 2025) appears strictly as a heavy-civil construction cost proxy, not a water-only deflator."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:37:45Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "4b8af219e7d95942f5bd7e5ee570734abde94da1f4d38d557ea24bbdaa0e9cd0",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-water-infrastructure-funding-vs-environmental-civil-engineers_verification_brief.pdf",
+    "path": "us-water-infrastructure-funding-vs-environmental-civil-engineers_verification_brief.pdf",
+    "sha256": "361eda9910bd27daa4eaa55ef05e1f1d954b06a340fa46258a4e34f6f89c4b20",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied to May 2023 to May 2025 BLS OEWS straight-time gross median wages across 5 SOCs. FHWA NHCCI is a separate heavy-civil proxy."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 and May 2025 state estimates share two overlapping panels; two-year shifts exceeding one-third or exact carryovers are flagged. SOC 17-2081 is unpublished in DC, suppresses NC employment, and exceeds 30% relative standard error in RI (31.2%); SOC 17-3025 exceeds 30% relative standard error in 11 states."
+    },
+    {
+      "state": "AL",
+      "state_name": "Alabama",
+      "soc_code": "17-2081",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "AL tot_emp=780 unchanged 2023->2025"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2081",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "GA tot_emp=830 unchanged 2023->2025"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -34.78,
+      "detail": "HI tot_emp: 230->150 (-34.78%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -44.44,
+      "detail": "IA tot_emp: 270->150 (-44.44%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 90.48,
+      "detail": "ID tot_emp: 210->400 (+90.48%)"
+    },
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -41.61,
+      "detail": "IL tot_emp: 1610->940 (-41.61%)"
+    },
+    {
+      "state": "MA",
+      "state_name": "Massachusetts",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.68,
+      "detail": "MA tot_emp: 1170->1880 (+60.68%)"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 90.74,
+      "detail": "MD tot_emp: 540->1030 (+90.74%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 57.14,
+      "detail": "ME tot_emp: 140->220 (+57.14%)"
+    },
+    {
+      "state": "MS",
+      "state_name": "Mississippi",
+      "soc_code": "17-2081",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "MS tot_emp=260 unchanged 2023->2025"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 127.27,
+      "detail": "NM tot_emp: 220->500 (+127.27%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 45.0,
+      "detail": "NV tot_emp: 200->290 (+45.00%)"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.76,
+      "detail": "NY tot_emp: 2370->3170 (+33.76%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -59.89,
+      "detail": "OH tot_emp: 1820->730 (-59.89%)"
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 66.67,
+      "detail": "RI tot_emp: 120->200 (+66.67%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -57.14,
+      "detail": "TN tot_emp: 1260->540 (-57.14%)"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "soc_code": "17-2081",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 120.0,
+      "detail": "VT tot_emp: 50->110 (+120.00%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 33.5,
+      "detail": "ID tot_emp: 1970->2630 (+33.50%)"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.57,
+      "detail": "MN tot_emp: 3500->4710 (+34.57%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 47.69,
+      "detail": "OH tot_emp: 7150->10560 (+47.69%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.26,
+      "detail": "TN tot_emp: 4070->5790 (+42.26%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "17-2051",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 50.8,
+      "detail": "UT tot_emp: 3760->5670 (+50.80%)"
+    },
+    {
+      "state": "AK",
+      "state_name": "Alaska",
+      "soc_code": "51-8031",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 56.25,
+      "detail": "AK tot_emp: 480->750 (+56.25%)"
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "51-8031",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "AR tot_emp=2010 unchanged 2023->2025"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "51-8031",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 54.17,
+      "detail": "ID tot_emp: 960->1480 (+54.17%)"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "soc_code": "51-8031",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.15,
+      "detail": "ND tot_emp: 410->550 (+34.15%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "51-8031",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 52.9,
+      "detail": "NM tot_emp: 1380->2110 (+52.90%)"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "soc_code": "51-8031",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 35.71,
+      "detail": "UT tot_emp: 1400->1900 (+35.71%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-engineering-plant-leadership-regional-pay-premiums",
+  "topic_title": "U.S. Engineering & Plant Leadership Regional Pay Premiums vs. Workforce Concentration",
+  "sector": "Engineering, Manufacturing & Plant Leadership",
+  "checked_utc": "2026-12-24T01:47:41Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "engineering manager regional pay premium BLS OEWS metro location quotient",
+    "industrial production manager salary metro concentration QCEW 2025",
+    "SOC 11-9041 SOC 11-3051 metro pay premium comparison"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "SOC 11-9041",
+    "SOC 11-3051",
+    "LOC_QUOTIENT",
+    "BLS OEWS",
+    "MSA_M2025_dl",
+    "QCEW"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 0,
+  "max_overlap_score": 0.0,
+  "duplicate_matches": [],
+  "prior_art_sample": [],
+  "differentiation_rationale": "Cross-joins May 2025 BLS OEWS metro (top 50 CBSAs) and state (51 jurisdictions) straight-time base pay with Location Quotient concentration across 8 core technical and leadership SOCs plus private-sector QCEW NAICS 1013, 23, and 5413 employment context under CC BY 4.0.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "e86718f11ca1aa961ae70c4a6b32503858dcdc54f7a24b2080c83ad34ff4a678"
+}

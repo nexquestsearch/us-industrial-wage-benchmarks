@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "aerospace-defense-federal-awards-vs-engineering-workforce",
+  "verified_utc": "2026-12-24T00:31:06Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "aerospace-defense-federal-awards-vs-engineering-workforce_verification_brief.pdf": "348a714073de9678fd2999082070d2659b2b031b1836b2051dd2be09f9e97d92",
+    "chart-aero-awards-fy21-26.png": "59db23615f38270c7aa6ec5b2a7c58e1abe9e38d7e5912b6a607a206618f9380",
+    "chart-aero-pay-spread.png": "6c1248c1d479b13d049742368b48af5ad3f972896f4a7b4ad4c49035ba49e982",
+    "chart-aero-top10-states.png": "77726d12bf56fba447c35aaea00ed9c2eddc93c8f918ffab27617d809b709ace",
+    "data.csv": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+    "index.html": "bd98d20d7de91125e97b5f81c3a0de4d6ee8bc3cb1c24cbcec9dadee24f9df1a",
+    "macro_aero_reconciliation.csv": "14131cdbb90965faf95bab1d8485dbd23830e42ed588c4e4e7f9951bf5956cc2",
+    "novelty_receipt.json": "9c5f91a19a95a0eea17a69c76b134493f4a8fabfae89dc203551299fd118bfdf",
+    "reproducible_queries.json": "1a918c88168d48265efeda36a363eb97b328c842131b3f573d711d18c4eedd56",
+    "research_manifest.json": "08cc3cdbe053edcffdf427dea5c0f5e90a7e650bb30928babba9d0e35570cb8f",
+    "study.md": "69d2ac9dad1ec82148b5fba5cefc38aaeba30a9c115d60fe1ff7baff6e4d91e7"
+  },
+  "bundle_sha256": "fb444d0eabd8937e7fc14e484686614d40802078bcabf21d846f049f556bc849",
+  "passed": true,
+  "receipt_sha256": "e04c003e580a566ad7da7cc278078d382d9cbc3fe81dbe8c1695232f99ef8f68"
+}

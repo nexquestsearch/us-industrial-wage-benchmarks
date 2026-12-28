@@ -1,0 +1,1153 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-q-oilfield-upstream-workforce",
+  "slug": "us-oilfield-services-upstream-petroleum-workforce-vs-production",
+  "route_path": "/resources/us-oilfield-services-upstream-petroleum-workforce-vs-production/",
+  "title": "U.S. Oilfield Services & Upstream Petroleum Workforce vs. Production",
+  "meta_title": "Oilfield Services & Upstream Workforce | NexQuest",
+  "meta_description": "2025 BLS QCEW NAICS 211, 213111, and 213112 joined with EIA crude output, May 2023-2025 OEWS upstream wages, and FRED WTI and Henry Hub prices.",
+  "dek": "Between the 2023 baseline and 2025, U.S. crude oil field production rose +5.32% to 4,986,606 thousand barrels. Over the May 2023-May 2025 window, Petroleum Engineers (SOC 17-2171) contracted -11.43%. Over the same May 2023-May 2025 window, Rotary Drill Operators (SOC 47-5012) expanded +3.45%. Meanwhile, WTI spot crude averaged -15.71% lower in 2025 before rebounding in 2026.",
+  "sector": "Energy & Upstream Oil & Gas",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "2025 EIA + BLS QCEW + May 2023-2025 OEWS + FRED",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "eia-crude-xls",
+      "name": "EIA Annual Crude Oil Field Production (PET_CRD_CRPDN_ADC_MBBL_A.xls)",
+      "url": "https://www.eia.gov/dnav/pet/pet_crd_crpdn_adc_mbbl_a.htm",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline annual"
+    },
+    {
+      "id": "bls-qcew-2023-2025",
+      "name": "BLS QCEW Annual State Files (2023-2025, NAICS 211, 213111, 213112)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023-2025 baseline private-sector (`own_code=5`)"
+    },
+    {
+      "id": "bls-oews-may-2023-2025",
+      "name": "BLS OEWS (May 2023-May 2025, 5 Upstream Oil & Gas SOCs)",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline state & national"
+    },
+    {
+      "id": "fred-wti",
+      "name": "FRED WTI Spot Crude Oil Price (DCOILWTICO)",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline through 2026-12-22"
+    },
+    {
+      "id": "fred-hh",
+      "name": "FRED Henry Hub Natural Gas Spot Price (DHHNGSP)",
+      "url": "https://fred.stlouisfed.org/series/DHHNGSP",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline through 2026-12-22"
+    },
+    {
+      "id": "bls-cpi-u",
+      "name": "BLS CPI-U All Urban Consumers (CUUR0000SA0)",
+      "url": "https://www.bls.gov/cpi/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023-May 2025 baseline (304.127 to 321.465)"
+    }
+  ],
+  "citation_allowlist": [
+    "https://www.eia.gov/dnav/pet/pet_crd_crpdn_adc_mbbl_a.htm",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/",
+    "https://fred.stlouisfed.org/series/DCOILWTICO",
+    "https://fred.stlouisfed.org/series/DHHNGSP",
+    "https://www.bls.gov/cpi/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 51,
+  "exclusion_ledger": [
+    {
+      "reason": "no_us51_jurisdictions_dropped",
+      "label": "All 51 U.S. Jurisdictions Retained in data.csv",
+      "dropped_count": 0,
+      "scope": "us51_all",
+      "notes": "All 51 U.S. jurisdictions stay in data.csv. Suppressed 2025 QCEW 'N' counts: NAICS 211 (12), NAICS 213111 (15), NAICS 213112 (11). All absent and suppressed cells stay blank."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+  "additional_csv_files": [
+    {
+      "path": "macro_oilfield_2023_2025.csv",
+      "sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "label": "Download National OEWS, EIA Crude, FRED Spot & QCEW Macro CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-crude-production-top10-states.png",
+      "path": "chart-crude-production-top10-states.png",
+      "sha256": "a4db45c9e73a05dfb9f387d528a1b9862d9964bcc7b93431761846de34fdd0af",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of 2025 EIA onshore crude oil production in thousand barrels across the top 10 U.S. states, led by Texas at 2,102,613.",
+      "caption": "Figure 1. Top 10 onshore U.S. crude oil producing states in 2025 (EIA thousand barrels), led by Texas and New Mexico.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "eia_crude_2025_mbbl",
+        "secondary_value_column": "eia_crude_2023_mbbl",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 2102613,
+            "secondary_value": 2007963
+          },
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 804950,
+            "secondary_value": 672246
+          },
+          {
+            "label": "North Dakota",
+            "row_key": "North Dakota",
+            "value": 427561,
+            "secondary_value": 435295
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 173306,
+            "secondary_value": 167762
+          },
+          {
+            "label": "Alaska",
+            "row_key": "Alaska",
+            "value": 154033,
+            "secondary_value": 155819
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 147467,
+            "secondary_value": 157057
+          },
+          {
+            "label": "Wyoming",
+            "row_key": "Wyoming",
+            "value": 105315,
+            "secondary_value": 96743
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 105172,
+            "secondary_value": 123186
+          },
+          {
+            "label": "Utah",
+            "row_key": "Utah",
+            "value": 67902,
+            "secondary_value": 56486
+          },
+          {
+            "label": "Ohio",
+            "row_key": "Ohio",
+            "value": 50118,
+            "secondary_value": 30356
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-upstream-headcount-divergence.png",
+      "path": "chart-upstream-headcount-divergence.png",
+      "sha256": "92489e79f7d3460fe30f01eac9dced75d95ce11959164a4f23a3c009f0564a3a",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Diverging bar chart of May 2023 to May 2025 national employment changes across Rotary Drill Operators, Roustabouts, Geoscientists, Service Unit Operators, and Petroleum Engineers.",
+      "caption": "Figure 2. National all-industry employment change across five BLS OEWS upstream petroleum occupations over the May 2023-May 2025 baseline window, contrasting Rotary Drill Operators and Roustabouts against Petroleum Engineer contraction.",
+      "chart_data_spec": {
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "label_column": "series_or_soc",
+        "value_column": "emp_chg_pct",
+        "secondary_value_column": "emp_2025",
+        "series": [
+          {
+            "label": "47-5012",
+            "row_key": "47-5012",
+            "value": 3.45,
+            "secondary_value": 12600
+          },
+          {
+            "label": "47-5071",
+            "row_key": "47-5071",
+            "value": 2.6,
+            "secondary_value": 44970
+          },
+          {
+            "label": "19-2042",
+            "row_key": "19-2042",
+            "value": -4.67,
+            "secondary_value": 23470
+          },
+          {
+            "label": "47-5013",
+            "row_key": "47-5013",
+            "value": -6.52,
+            "secondary_value": 43140
+          },
+          {
+            "label": "17-2171",
+            "row_key": "17-2171",
+            "value": -11.43,
+            "secondary_value": 18060
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-oilfield-support-213112-top10.png",
+      "path": "chart-oilfield-support-213112-top10.png",
+      "sha256": "161e7762aa86f598770257dbbc6b128cc08f1a65d48114edc3be11f4aa7bcb22",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by 2025 NAICS 213112 oilfield support employment, led by Texas at 108,747 workers.",
+      "caption": "Figure 3. Top 10 disclosed U.S. states by 2025 BLS QCEW private NAICS 213112 (Support Activities for Oil and Gas Operations) employment.",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "qcew_213112_emp",
+        "secondary_value_column": "qcew_213112_estabs",
+        "series": [
+          {
+            "label": "Texas",
+            "row_key": "Texas",
+            "value": 108747,
+            "secondary_value": 5116
+          },
+          {
+            "label": "Louisiana",
+            "row_key": "Louisiana",
+            "value": 18216,
+            "secondary_value": 946
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 13620,
+            "secondary_value": 1536
+          },
+          {
+            "label": "New Mexico",
+            "row_key": "New Mexico",
+            "value": 13212,
+            "secondary_value": 766
+          },
+          {
+            "label": "North Dakota",
+            "row_key": "North Dakota",
+            "value": 10569,
+            "secondary_value": 468
+          },
+          {
+            "label": "Colorado",
+            "row_key": "Colorado",
+            "value": 9361,
+            "secondary_value": 670
+          },
+          {
+            "label": "Pennsylvania",
+            "row_key": "Pennsylvania",
+            "value": 6352,
+            "secondary_value": 372
+          },
+          {
+            "label": "California",
+            "row_key": "California",
+            "value": 5740,
+            "secondary_value": 260
+          },
+          {
+            "label": "Wyoming",
+            "row_key": "Wyoming",
+            "value": 5020,
+            "secondary_value": 495
+          },
+          {
+            "label": "Alaska",
+            "row_key": "Alaska",
+            "value": 4998,
+            "secondary_value": 82
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "us_crude_2025",
+      "label": "U.S. Crude Oil Field Production (2025, thousand bbl)",
+      "value": 4986606,
+      "formatted": "4,986,606",
+      "format_spec": "int",
+      "numerator": 4986606,
+      "denominator": 1,
+      "sample_n": 32,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA annual U.S. total incl. Federal Offshore Gulf and Pacific (thousand bbl)",
+      "formula": "sum_filter(val_2025) for EIA_US_CRUDE_MBBL",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-crude-production-top10-states.png"
+      ]
+    },
+    {
+      "id": "us_crude_chg_pct",
+      "label": "U.S. Crude Production Growth (2023-2025)",
+      "value": 5.3204,
+      "formatted": "+5.32%",
+      "format_spec": "signed_pct_2",
+      "numerator": 251906,
+      "denominator": 4734700,
+      "sample_n": 32,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "EIA U.S. total (4,734,700 to 4,986,606 thousand bbl)",
+      "formula": "100 * (EIA_2025 - EIA_2023) / EIA_2023",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "wti_23_25_chg_pct",
+      "label": "WTI Spot Crude Avg Change (2023-2025)",
+      "value": -15.7115,
+      "formatted": "-15.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": -12.1884,
+      "denominator": 77.5765,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED DCOILWTICO annual avg ($77.58 to $65.39)",
+      "formula": "100 * (WTI_2025 - WTI_2023) / WTI_2023",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "hh_23_25_chg_pct",
+      "label": "Henry Hub Gas Avg Change (2023-2025)",
+      "value": 38.7788,
+      "formatted": "+38.78%",
+      "format_spec": "signed_pct_2",
+      "numerator": 0.9825,
+      "denominator": 2.5336,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED DHHNGSP annual avg ($2.53 to $3.52)",
+      "formula": "100 * (HH_2025 - HH_2023) / HH_2023",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "nat_pet_eng_emp_chg_pct",
+      "label": "Petroleum Engineer Emp Chg (2023-2025)",
+      "value": -11.4272,
+      "formatted": "-11.43%",
+      "format_spec": "signed_pct_2",
+      "numerator": -2330,
+      "denominator": 20390,
+      "sample_n": 18060,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2171 (20,390 to 18,060)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 17-2171",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-upstream-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_geosci_emp_chg_pct",
+      "label": "Geoscientist Emp Chg (2023-2025)",
+      "value": -4.671,
+      "formatted": "-4.67%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1150,
+      "denominator": 24620,
+      "sample_n": 23470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-2042 (24,620 to 23,470)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 19-2042",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-upstream-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_svc_unit_emp_chg_pct",
+      "label": "Service Unit Operator Emp Chg (2023-2025)",
+      "value": -6.5222,
+      "formatted": "-6.52%",
+      "format_spec": "signed_pct_2",
+      "numerator": -3010,
+      "denominator": 46150,
+      "sample_n": 43140,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-5013 (46,150 to 43,140)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 47-5013",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-upstream-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_rotary_emp_chg_pct",
+      "label": "Rotary Drill Operator Emp Chg (2023-2025)",
+      "value": 3.4483,
+      "formatted": "+3.45%",
+      "format_spec": "signed_pct_2",
+      "numerator": 420,
+      "denominator": 12180,
+      "sample_n": 12600,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-5012 (12,180 to 12,600)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 47-5012",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-upstream-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_roustabout_emp_chg_pct",
+      "label": "Roustabout Emp Chg (2023-2025)",
+      "value": 2.601,
+      "formatted": "+2.60%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1140,
+      "denominator": 43830,
+      "sample_n": 44970,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-5071 (43,830 to 44,970)",
+      "formula": "100 * (emp_2025 - emp_2023) / emp_2023 for SOC 47-5071",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": [
+        "chart-upstream-headcount-divergence.png"
+      ]
+    },
+    {
+      "id": "nat_pet_eng_real_chg_pct",
+      "label": "Petroleum Engineer Real Median Chg (2023-2025)",
+      "value": 1.035,
+      "formatted": "+1.03%",
+      "format_spec": "signed_pct_2",
+      "numerator": 1404.38,
+      "denominator": 135690,
+      "sample_n": 18060,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 17-2171 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 17-2171 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "nat_geosci_real_chg_pct",
+      "label": "Geoscientist Real Median Chg (2023-2025)",
+      "value": 4.151,
+      "formatted": "+4.15%",
+      "format_spec": "signed_pct_2",
+      "numerator": 3843.01,
+      "denominator": 92580,
+      "sample_n": 23470,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 19-2042 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 19-2042 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "nat_rotary_real_chg_pct",
+      "label": "Rotary Drill Operator Real Median Chg (2023-2025)",
+      "value": 3.9799,
+      "formatted": "+3.98%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2458.4,
+      "denominator": 61770,
+      "sample_n": 12600,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-5012 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 47-5012 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "nat_roustabout_real_chg_pct",
+      "label": "Roustabout Real Median Chg (2023-2025)",
+      "value": -4.1277,
+      "formatted": "-4.13%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1912.76,
+      "denominator": 46340,
+      "sample_n": 44970,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "National SOC 47-5071 real median change (CPI-U +5.70%)",
+      "formula": "deflate_real(SOC 47-5071 median 2023-2025 baseline via CPI-U)",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    },
+    {
+      "id": "t_112_emp_25",
+      "label": "NAICS 213112 Oilfield Support Disclosed Emp (2025)",
+      "value": 213043,
+      "formatted": "213,043",
+      "format_spec": "int",
+      "numerator": 213043,
+      "denominator": 1,
+      "sample_n": 36,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "36 disclosed states (47 present; 11 suppressed 'N')",
+      "formula": "sum(qcew_213112_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": [
+        "chart-oilfield-support-213112-top10.png"
+      ]
+    },
+    {
+      "id": "t_112_est_25",
+      "label": "NAICS 213112 Oilfield Support Estabs (2025)",
+      "value": 13638,
+      "formatted": "13,638",
+      "format_spec": "int",
+      "numerator": 13638,
+      "denominator": 1,
+      "sample_n": 47,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "2025 BLS QCEW private NAICS 213112 establishments",
+      "formula": "sum(qcew_213112_estabs) across 47 present states",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": []
+    },
+    {
+      "id": "t_211_emp_25",
+      "label": "NAICS 211 Oil & Gas Extraction Disclosed Emp (2025)",
+      "value": 116052,
+      "formatted": "116,052",
+      "format_spec": "int",
+      "numerator": 116052,
+      "denominator": 1,
+      "sample_n": 29,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "29 disclosed states (41 present; 12 suppressed 'N')",
+      "formula": "sum(qcew_211_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": []
+    },
+    {
+      "id": "t_111_emp_25",
+      "label": "NAICS 213111 Drilling Disclosed Emp (2025)",
+      "value": 37464,
+      "formatted": "37,464",
+      "format_spec": "int",
+      "numerator": 37464,
+      "denominator": 1,
+      "sample_n": 30,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "30 disclosed states (45 present; 15 suppressed 'N')",
+      "formula": "sum(qcew_213111_emp) disclosed states",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": []
+    },
+    {
+      "id": "tx_112_share_pct",
+      "label": "Texas Share of Disclosed NAICS 213112 Emp (2025)",
+      "value": 51.04,
+      "formatted": "51.04%",
+      "format_spec": "pct_2",
+      "numerator": 108747,
+      "denominator": 213043,
+      "sample_n": 36,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas share of disclosed 2025 BLS QCEW NAICS 213112 employment",
+      "formula": "100 * sum_filter(qcew_213112_emp, TX) / sum(qcew_213112_emp)",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": []
+    },
+    {
+      "id": "tx_crude_share_pct",
+      "label": "Texas Share of Onshore Crude Production (2025)",
+      "value": 49.21,
+      "formatted": "49.21%",
+      "format_spec": "pct_2",
+      "numerator": 2102613,
+      "denominator": 4273163,
+      "sample_n": 32,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Texas share of 2025 EIA onshore state crude oil production",
+      "formula": "100 * sum_filter(eia_crude_2025_mbbl, TX) / sum(eia_crude_2025_mbbl)",
+      "csv_file": "data.csv",
+      "csv_sha256": "7fed0df250cf90054da3e1a1c009badcc1f40a74011d0b0eef76c3150ecff801",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "label": "BLS CPI-U Inflation (May 2023-May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CUUR0000SA0 NSA: 304.127 (May 2023) to 321.465 (May 2025)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "csv_sha256": "0df95416cc731e035289cf6878800f8ab1a0b90ede9238bd1265890d648543d8",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2023"
+  ],
+  "keywords": [
+    "petroleum engineers SOC 17-2171",
+    "geoscientists SOC 19-2042",
+    "rotary drill operators SOC 47-5012",
+    "NAICS 213112 oilfield services",
+    "NAICS 211",
+    "EIA crude production",
+    "WTI DCOILWTICO",
+    "Henry Hub DHHNGSP"
+  ],
+  "measurement_technique": "Public-record cross-join of EIA annual crude oil field production with 2023-2025 baseline BLS QCEW private state records (NAICS 211, 213111, 213112), May 2023-May 2025 BLS OEWS all-industry wages, FRED spot prices, and BLS CPI-U.",
+  "variable_measured": [
+    "EIA Onshore State Crude Oil Production (thousand bbl)",
+    "BLS QCEW NAICS 213112 Oilfield Support Employment",
+    "May 2023-May 2025 Upstream Petroleum Workforce Change",
+    "CPI-U Deflated Real Median Base Wage Change"
+  ],
+  "recompute_spec": [
+    {
+      "id": "us_crude_2025",
+      "op": "sum_filter",
+      "csv_file": "macro_oilfield_2023_2025.csv",
+      "column": "val_2025",
+      "where": {
+        "metric_id": "EIA_US_CRUDE_MBBL"
+      }
+    },
+    {
+      "id": "us_crude_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "EIA_US_CRUDE_MBBL"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "EIA_US_CRUDE_MBBL"
+        }
+      }
+    },
+    {
+      "id": "wti_23_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "FRED_DCOILWTICO"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "FRED_DCOILWTICO"
+        }
+      }
+    },
+    {
+      "id": "hh_23_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "FRED_DHHNGSP"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "FRED_DHHNGSP"
+        }
+      }
+    },
+    {
+      "id": "nat_pet_eng_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_17_2171"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_17_2171"
+        }
+      }
+    },
+    {
+      "id": "nat_geosci_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_19_2042"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_19_2042"
+        }
+      }
+    },
+    {
+      "id": "nat_svc_unit_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_47_5013"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_47_5013"
+        }
+      }
+    },
+    {
+      "id": "nat_rotary_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_47_5012"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_47_5012"
+        }
+      }
+    },
+    {
+      "id": "nat_roustabout_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2025",
+        "where": {
+          "metric_id": "SOC_47_5071"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "emp_2023",
+        "where": {
+          "metric_id": "SOC_47_5071"
+        }
+      }
+    },
+    {
+      "id": "nat_pet_eng_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_17_2171"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_17_2171"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_geosci_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_19_2042"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_19_2042"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_rotary_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_47_5012"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_47_5012"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "nat_roustabout_real_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "SOC_47_5071"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "SOC_47_5071"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "t_112_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_213112_emp"
+    },
+    {
+      "id": "t_112_est_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_213112_estabs"
+    },
+    {
+      "id": "t_211_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_211_emp"
+    },
+    {
+      "id": "t_111_emp_25",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_213111_emp"
+    },
+    {
+      "id": "tx_112_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "qcew_213112_emp",
+      "where": {
+        "state": "TX"
+      }
+    },
+    {
+      "id": "tx_crude_share_pct",
+      "op": "pct",
+      "csv_file": "data.csv",
+      "column": "eia_crude_2025_mbbl",
+      "where": {
+        "state": "TX"
+      }
+    },
+    {
+      "id": "cpi_u_2023_2025_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2025",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_oilfield_2023_2025.csv",
+        "column": "val_2023",
+        "where": {
+          "metric_id": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "t_112_emp_25",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_213112_emp"
+    },
+    {
+      "dimension": "state",
+      "scope": "eia_crude_2025_mbbl",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "eia_crude_2025_mbbl"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "oews_all_industry_scope",
+      "entity": "All-Industry BLS OEWS Scope & Field Pay",
+      "note": "BLS OEWS SOC 17-2171, 19-2042, 47-5013, 47-5012, and 47-5071 report all-industry employment and straight-time base pay across every employer sector. Rig day-rate bonuses, rotation per diem, and overtime are excluded from OEWS base wages."
+    },
+    {
+      "dimension": "eia_federal_offshore",
+      "entity": "Federal Offshore Excluded from State Rows",
+      "note": "EIA U.S. total crude oil field production (4,986,606 thousand barrels in 2025) includes Federal Offshore Gulf and Pacific output. State rows in data.csv reflect onshore production only."
+    },
+    {
+      "dimension": "qcew_oews_suppression",
+      "entity": "Federal Suppression & Elevated EMP_PRSE (> 30.0)",
+      "note": "In 2025 BLS QCEW, 12 states are suppressed in NAICS 211, 15 in NAICS 213111, and 11 in NAICS 213112. State OEWS Petroleum Engineers (17-2171) appear in 21/51 states (7 above EMP_PRSE 30.0); Rotary Drill Operators (47-5012) appear in 25/51 states (11 above 30.0)."
+    },
+    {
+      "dimension": "state",
+      "entity": "Texas",
+      "scope": "t_112_emp_25",
+      "note": "Geographic concentration (Simpson risk): Texas accounts for 51.04% of disclosed 2025 BLS QCEW NAICS 213112 oilfield support employment."
+    },
+    {
+      "dimension": "state",
+      "entity": "Texas",
+      "scope": "eia_crude_2025_mbbl",
+      "note": "Geographic concentration (Simpson risk): Texas accounts for 49.21% of 2025 EIA onshore state crude oil production (excluding Federal Offshore)."
+    },
+    {
+      "dimension": "cpi_missing_month",
+      "entity": "BLS CPI-U Missing October 2025 Observation",
+      "note": "The raw BLS CUUR0000SA0 JSON feed reports '-' for 2025 M10. Real wage deflation uses published May 2023 (304.127) and May 2025 (321.465) observations aligned strictly with OEWS survey months."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:54:24Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "2d3e54188d800658f7327b025984746ce3ee0b48ab3e3f77e0e7af51c5232a6e",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-oilfield-services-upstream-petroleum-workforce-vs-production_verification_brief.pdf",
+    "path": "us-oilfield-services-upstream-petroleum-workforce-vs-production_verification_brief.pdf",
+    "sha256": "982381ffd70ff71702e9647cf4a9e35005df8278d2e8c79a975bc755d4571353",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7009
+  },
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

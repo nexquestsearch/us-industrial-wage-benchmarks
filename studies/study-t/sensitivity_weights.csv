@@ -1,0 +1,6 @@
+scheme_name,weights_c_e_m_p,eligible_states,spearman_rho_vs_baseline,rank_1_state,rank_1_code,top5_overlap_count,top10_overlap_count,iowa_rank,oklahoma_rank,texas_rank
+Baseline Equal,25/25/25/25,40,1.0000,Iowa,IA,5,10,1,2,3
+Capital-Build Heavy,35/15/35/15,40,0.9501,Iowa,IA,4,8,1,2,5
+Engineering-Scarcity Heavy,15/45/20/20,40,0.9034,Oklahoma,OK,4,6,3,1,2
+Energy-Grid Heavy,15/20/20/45,40,0.9019,Iowa,IA,3,9,1,2,3
+Manufacturing-Reshoring Heavy,15/20/45/20,40,0.9083,Iowa,IA,4,7,1,2,4

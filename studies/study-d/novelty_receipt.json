@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-metro-construction-activity-vs-pm-superintendent-supply",
+  "topic_title": "U.S. Metro Construction Activity vs Construction Managers Supervisors and Cost Estimators",
+  "sector": "Construction",
+  "checked_utc": "2026-12-23T23:58:59Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "construction manager shortage workforce 2025 2026",
+    "construction cost estimator shortage BLS",
+    "commercial construction superintendent workforce metro"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "QCEW NAICS 2362 237 2382",
+    "BLS OEWS 11-9021 47-1011",
+    "Cost Estimators 13-1051 ratio",
+    "OMB July 2023 CBSA BPS residential"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 30,
+  "max_overlap_score": 0.1176,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "commercial construction superintendent workforce metro",
+      "title": "Construction Workforce Trends Show Wide Variance Among 12 Largest U.S. Metro Areas - The Pew Charitable Trusts",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3RmZjRmUVNJakxhQnMyOXJvc0ZBemdOWVhaeWtHNUJ1MC05Vi1rNzRLTHZMSGZ1ZGt3aGdmSVFUN0NrVWVEOFBjZVdXWE80cHNxNUVHVjhiUjJMWDY4M0JMVkx0VUtaY1FlUExUNnlTVHlCdkVkcEdZckZ4Tzk4alNRUkpLSkIzdHJQXzZKa0pDRGMwT3czYjJwWHVNUXdNVnN2eGQ4UEpYOXFKaHF5MkR2Z1JmNThKOEJ2Vk5RdzFhSjY1Mk9icUNIVFlhUW0tSjVwOFAxclc2LWNJT3c4?oc=5",
+      "source": "The Pew Charitable Trusts",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.1176,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction cost estimator shortage BLS",
+      "title": "The Cost of Deportations Calculator: Technical documentation - Economic Policy Institute",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmktYTRka0xlYm5aRGtjNm9PRzd2TFNyYWJZaFVBVUQ3cGV5RGlwRmR2c3IxcTgyX0ctZjMtaUJQZlVDaGIyWEhOanV2LVZEVEdFNTJMLUtBY0dBVmVSam1RMlJTY2gwTUFCYnFiNjR6OVNOc2RFWmVDM1ZmWDQybVlIa0RQR2JQYktfNzkyZGRTZDg1cDY4?oc=5",
+      "source": "Economic Policy Institute",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction manager shortage workforce 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction manager shortage workforce 2025 2026",
+      "title": "America\u2019s Construction Workforce Shortage Is Everyone\u2019s Problem | Opinion - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXJ5NHYtRUFyVUU3QUo5WnRhR0g5a1I3NjVJaklqeWRrWGp6Y0prQlg0TkFoYkMzU0I0WUx2T0taS3BxS0tEcVpyTHJoWGotS0l1Y1ZCY0F5bDFEM2x6TE9JMUNtQWhpMkI2Z3ZNY29hZ3B6c25UaU5XTTZwTVpTbUtQRzhHbmI1?oc=5",
+      "source": "Newsweek",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "commercial construction superintendent workforce metro",
+      "title": "Construction Companies Hurting for Workforce - The Tennessee Tribune",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WemJydFFRZjVsdjV4VC11eXJQVEEtcW1DZjVBZEtEcG80UVY4bXplbFQ1VHUxaTM2V2dHVk1RTFdYVTFEaXl5R2JpMmxEa1hXcWhGckt2RmJib3F3OFJWcnRIZmJ2Z2tyZ2VEcVlNSlE?oc=5",
+      "source": "The Tennessee Tribune",
+      "published": "Fri, 28 Apr 2017 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "commercial construction superintendent workforce metro",
+      "title": "Construction Job Growth Concentrated In Half Of U.S. Metros - Business Facilities",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1Y5NGRTUlI3STlrWWNXbkpLMDZHWlJlWUN1M0tXTjgwRVpsX3RWMnhaTlJmb0sxWUlGM05FTk1OQjFfOXlUb2JNNDJieHBleTR6X2JpcWxKQUNTYmg4NXJHQ0dla3oycGZ5X3FJTGkxRDlMZXpCakRYN0FXZ29hUmIyaUVyUWJBdjVJYnJQbnVXb0hMYjk0RmtB?oc=5",
+      "source": "Business Facilities",
+      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction cost estimator shortage BLS",
+      "title": "Construction employment jumps by 33,000 jobs in January 2026 - Supply House Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGZWZkRUYWdQSHZCYmdWNlpGWll0UU4zbk9STzd4dGVQMUlObXlveWludzhDZmFDYTIzT1RORnF2bjNxeWpmby16WVU2SVA4NUQ0ekc4eDRDZmZyTlo4c1pjQUN6VG54Q0hyOXUzZDFFblNBMExRLVRaS282RjYwYVl1U1hkZUJObGNrZHlSc3Vrcy1RdmZXUWdtaUJKQzc1dkc4?oc=5",
+      "source": "Supply House Times",
+      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction manager shortage workforce 2025 2026",
+      "title": "Global Construction Costs Index 2026 - JLL",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycHRQVEozeWZFYUhPQ2ZVVEJEVjZjUW9FSVV6UmdPVnVfVzhFNHVKNVRvcWg1YUlNTURKQkpzXzBYMUVtcnIwZXVnS1lYQUVwdkxLaWRSYk1XMHFYQmg1TXZVUmVDa2NsSEE0QS1lWEZJQl9Q?oc=5",
+      "source": "JLL",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "commercial construction superintendent workforce metro",
+      "title": "High demand for new construction trades workers in Detroit - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2tIVXM2UWRJSlZ0eWF2b0psNFhTUHFoTjU4X1dFa1U5aTJQdDhOZXNnTDVQQmpQQXhoM3hSTW9EcmZHR0V5V1FZZldJY1dGenFBUGRQcGE5UDRSUlRBdUs1WmppR0xuV3NOVXQ0cWMydk9MRFItNktBaW5sb0hGSDI1ZHVSaE5CWEhPaFM2aWNFRmhKMHRR?oc=5",
+      "source": "Detroit Free Press",
+      "published": "Tue, 13 Nov 2018 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction manager shortage workforce 2025 2026",
+      "title": "Managing Delays in Utility Construction: Root Causes, Real Impacts and Proven Mitigation Strategies - TRC Companies",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVlk3dk4zd1NUSzlNeWZyTFNqSmJkT3Fwc1FKZ25GdjJXQWdkVEUtSUtiajFCYmFRamF0M280bnNDdTVDYW5GNnBubl9Oc2ljM3F4T3F0bmI4a1B0QWliYjhXYXRpaVVmb2NEOEpvQjQ0Y1FoMnd0UWFrSmlfYVkwby1TbTdjbGo5enFOcG43RHVTZjRneDV4XzZGeThlLVJPa1VQXzgzdzM2Uk1oNG10Sno1b3pWb1BlS2t5UVlrVFNSMGZXX1M1REhNT21BYUJNX2c?oc=5",
+      "source": "TRC Companies",
+      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction cost estimator shortage BLS",
+      "title": "News Releases | ABC: Construction Industry Must Attract 439,000 Workers in 2025 - ABC National",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFJYelk0YzA3M0pOZTNMNlVZSHdob1Y0am83enlBeHVoNE9FWXZQVlZ4Tm5LUjlSZ3FuV0tyRUVxU0VSN2xpSlAzem5MX0ttUUVhOTFPY2prREtxblJ3YlAtQTlHZzFFa2NIN1pFazlEeEdsMnFURlhCYUs1cHBtTGdQNTFOdDE4MmFfQmxJd3Y2alpzTjhBOUZ2cFp0aU9FeG9NRENhSjM5UQ?oc=5",
+      "source": "ABC National",
+      "published": "Fri, 24 Jan 2025 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction cost estimator shortage BLS",
+      "title": "Nonresidential building construction overhead and profit markups: 2018 through 2022 : Beyond the Numbers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHByRGxOemxjd0ZlQkowc044UzBoZ0ZCNll1RENWa0QtY3RHdWxLa2gyYjNzSDY3d0JCSDVJNUJDQjJOcVVFRldGZERqSXgzSWtJS3dBeWFOZFU2VmhsbUlETVVKVkdkV0IxbWpPaFlHSDBTOG9EbXQzR21wLVdqa3UycHZLSE9oS2JYUk1mTlV0TkV2alktNzhTNy15V2VFRG12dC13NGVMWlE?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 28 Nov 2023 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction manager shortage workforce 2025 2026",
+      "title": "Quinnipiac to launch bachelor's degree in construction management in fall 2027 - Quinnipiac University",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDQxNlpBRE5BdGNsUWJ1d2ZHSURPLWFCQkcxbEs0ZXpOOUVyV3dKaDZ6enBBbU9NRGd0RGhfTDdjMGRtYVBUN01fVERlcC1CM3YxTlRNTXFKbUhmQldvZWNNWWdsaU9Qd0syZF9ILW1vRWRhY0F1ZEVzTkVxY3dUbWczUkhsYzNCeTl2LWI1cHk5Q2JoQ3NwOWp5QjZ4R3lXSmtxbllTbUNULWxDakRvU2dyWUFQUmpFSVVPRTZB?oc=5",
+      "source": "Quinnipiac University",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "commercial construction superintendent workforce metro",
+      "title": "Sydney Metro to probe exploitation claims against firms - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlBtOUZONmNlNmVmU2tvdFViakx5NGQ0ekFoQVB0NjJHNlVRMWwwdDlwTG1qRHJyNnpuTDd3T1NydDRJcjlZV1hLWVUta1pQd1RSTHZsYk0zcnZzXzUyR01FYmRsM1VhRFRGN2xOVDMtTzVHX1JRR3QyRklLOHhNSnYzOEJldUtGNldZenV0SGhSMEV3eHNKSm9panZMdGdDSVczc0Z6OUs4RlhfQmtlRG9BUTh1SlF4dTZHYzRXMGhPTk0tb1RRb2E2SQ?oc=5",
+      "source": "AFR",
+      "published": "Wed, 10 Sep 2025 07:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "construction cost estimator shortage BLS",
+      "title": "The U.S. construction industry will need half a million new workers next year - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM3JrUktNM0h0ZXptRDJkWVN3cFVJSm5aQjNxVS1NaGJSVHRWdGN2RG9iMFBtTHBiMnE5Vm1QMTdsN0RNVmFWMnc4LTVhVS1weXlaamZ6UlBpaXl3X0NpcVpqY1k1WVRieW5RSTc5ZGdfYThoTElwTE5MNnNjRFBTRGgxWXZPRFduQTAyRlNYUEtBVmFhNndjZjliY25CRnNKdmZtSmViQ19acjhnam91cmNZdVNZYXdJYzBRRWdvMGRXTWFtYlJHblNDXzI?oc=5",
+      "source": "Fortune",
+      "published": "Sat, 07 Feb 2026 08:00:00 GMT",
+      "overlap_score": 0.0588,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Joins county-aggregated 2025 BLS QCEW private NAICS 2362, 237, and 2382 employment with May 2025 BLS OEWS metro Construction Manager (11-9021), First-Line Supervisor (47-1011), and Cost Estimator (13-1051) counts/wages, OMB 2018-to-2023 boundary reconciliation, CPI-U real P75 pay, and Census BPS residential-only context across Top-100 U.S. MSAs.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "5d732266cbb617a32dc0807ebab3a670e7745a13691e89756be6ffe0ddf2f4fc"
+}

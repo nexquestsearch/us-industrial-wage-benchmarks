@@ -1,0 +1,182 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-infrastructure-construction-cost-inflation-vs-workforce-wages",
+  "topic_title": "U.S. Construction Cost Inflation vs. Craft & Engineering Wages (2021-2026)",
+  "sector": "Construction & Infrastructure",
+  "checked_utc": "2026-12-24T01:50:12Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "FHWA NHCCI highway construction cost inflation vs wages",
+    "nonresidential construction spending vs civil engineer electrician pay",
+    "BLS OEWS construction manager civil engineer real wage growth"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "FHWA NHCCI",
+    "TLNRESCONS",
+    "WPUSI012011",
+    "NAICS 2362",
+    "BLS OEWS 47-2221"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 33,
+  "max_overlap_score": 0.1538,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.1538,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "AI data center boom is eating away homebuilders' construction cost relief\u2014these two charts tell the story - ResiClub",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzhiTkR0dW1MMmx4NGUwRFhzNnV0OFEzcnVEOGxEbEVKdHBWZERiS1VURjVqTVF2QnlFaXRJSDljZTVGeWl0YUZHYzZaVmNnazNJUGp2RlhodVFHV1BjeTVYVVlEZFN1X29FcEpLLXhycmlfU1h1bEhmaHMwaTFTZGw3MjhXUW1Md1Fvb2NaMjVLelBJVEFra2tndGs5N01jQUlsYWpfSEU1aGtF?oc=5",
+      "source": "ResiClub",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.1538,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "BLS OEWS construction manager civil engineer real wage growth",
+      "title": "11-9021 Construction Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aRm5KRk1kWGRZYjFvQ1pEY3RCZ1BVOHhnZWJDRHhHYlNXTHpyamlCMFBYb2V5MUtNSzVHZ3IyVk9BMkp5eVlDc3U1SFJmSWNjYTBaUk11b1Fydw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 15 Apr 2024 05:12:39 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "BLS OEWS construction manager civil engineer real wage growth",
+      "title": "11-9021 Construction Managers - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdGpKT3ZaZmwyQzdiRnFub1M1djRZWEEzMm84aXluMFhxS19WMDA0dkJWWWRoUjhmU3g4UzAyT1FPLWVVN1FveFF1YUhSSXlWaVg4THY0R3k2QQ?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Fri, 05 Apr 2024 03:11:55 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "6 Best Construction Stocks for 2026 and How to Invest - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSDg5eG1tZmF2dXB4UnpiTlJRR3pIUXlrLXViUDN1cXhOZzd1U1ZjaFNzSEhZNUloQVdyTXdOaGtvbWQwYmlXUGpkeTZ3ZEdYWG1aMzFwVERyYTRhTThtT3RzdU9fMmhCNDVqR3JvVElmRXl6S2Rjb2RHTXVvZFpHVFdnMjVRaUZRbEZ1SlhXbEtQeDVWRlE?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "Australia's data centre boom to drive construction jobs eightfold by 2030, straining trades - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTNmbmdhNVJCbXF4d0doUzV4VV9oVUZTNzJpOFZ6ZE16Q2tMTmpwMElKVDFCejVqR1FYR2RBRE9yeVlvTmNMeXhBRUZVUGx4Ti1mUXJHQkRuRGJQWkxVS0NtclluSlpGRkdFSjB0dVQwLWpUdUJzX2hMS0pDdTZNeERLS2JwN2dFemJKX19LQUNQT3g3UldRLWFjSTQ2cl9ERndqekR5b24wZUpDWWdBeHMyM2w4dlhPS1V1aWNhTlBnLXVKSWJlVw?oc=5",
+      "source": "Data Centre Solutions",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "BLS OEWS construction manager civil engineer real wage growth",
+      "title": "Careers in construction: Building opportunity : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EX0NGQUc1VHhKTHdrOGVXLTY0VUlsTGFfQk10dS1zbzRWUjd6U256di10SlRUS1RfcGtpOFpTRmtPTUx1a2FuMV8wVXdCU2ZKUXJUNXYzT0w1aExWQ2lUOWpzM2pNaFlia3ktci0xSWliUThxZEJWcV9CQ3FSWlE?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 21 Aug 2018 23:13:47 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "Construction Industry Gains Jobs Amid Softening US Labor Market - Contractor Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzNFbzBBMkNkQk1VbFRXbTdrTXZrUlZRMHlxZ0lzaFRyN0F2VnJvTHl0QjlWc2xFZjhhdElEdWZRZ3ptUU9ybW9rZ1pya01DOXc5TGZ6cUZuTW9DVDRhSFNnSnZBTkZ2amVCSHVtWTZkcEdKaERVanFVdnJlNUhOMng0SGhwZ0dycDAxdFh5eVRoUEE1emZHZWFwQ290VUtwU3kweXZoVV9XLVJsTUJyMU5kaEhUYmZCYjdGVUlvR3BfSTg?oc=5",
+      "source": "Contractor Magazine",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "BLS OEWS construction manager civil engineer real wage growth",
+      "title": "Construction Management at Illinois Tech: Master's Degrees, Bachelor's Degrees in a Growing Career Path - Illinois Institute of Technology",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xSHp5X0ppdkd1dTBTVVZYVjNUMHVXVEl6ZkZvNlRuLWpleVFwVGJKM1Z2TWRqazZBNDBNYklUeEtRdnQwYjduQzVrQzBTWXh0dzNpSjdJc3FhX1V1VVlMeTY5Y21NMkZRcmI2dTN0X1ZubXlsOURmdTI1UQ?oc=5",
+      "source": "Illinois Institute of Technology",
+      "published": "Wed, 04 Sep 2024 02:44:19 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "nonresidential construction spending vs civil engineer electrician pay",
+      "title": "DeepSeek Posts Civil Engineering Jobs as Chinese Tech Giants Re-Define Their Asset Boundary Around Compute Infrastructure - Pandaily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGNKaWVYUzNWa0l1YlFVMnpoQXk1TlY2N3h4THRIelNtdi1xX01NSXlyczZRT2k5Qk1FM3ZYZnJvcnpCX2tiNFNXM3lmb2NCX2UxcVV1dURlOXEtRDRUWXAtaWFGVXB1cG9vMXhWREF6MmpUbUZ4VnF1X0g3UlpFX2FzWFpIQWxpUEg1SlNrdHR2M3J2LXpEN2t1dVhiZHly?oc=5",
+      "source": "Pandaily",
+      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "FHWA NHCCI highway construction cost inflation vs wages",
+      "title": "Highway Construction Costs Grow for 11th Straight Quarter - Planetizen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEZ5WmdRY0ViemFIYXphVWE4emUyS2lKYTN4VHFnTW1IX0hCTG5CX296T2Q5amVCUlJKOWRScWxxcXkxakFHM1dmSzFuSEg3RXFJT3B0VEZOMFZRdEdnOFBscDRIMGhRVHFXc2NTZVNVYlJ0MUs5aENzamRvRHNzejJjbjZzcUtIeEozcjlKclVCUGxKaWk5a2diazNlRXlLS3c?oc=5",
+      "source": "Planetizen",
+      "published": "Fri, 05 Apr 2024 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "FHWA NHCCI highway construction cost inflation vs wages",
+      "title": "Highway Construction Costs Have Risen 50% in Two Years - Eno Center for Transportation",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUFZR2h1NUoybDRFQ0dnWXExUHM3TUV4QnBaa21yYnpBazhMbjNyVXRJMlNkT1NnVVp1cDk4MGh3aXhsdXFpNjZfR1ZyY2cwT0JqSzlZWEJBOU9jNzlfZXRSd2EycWhXc0YyZVJaX3lsQlNlb1A2MUs5bnZLR3ZhaVRuY0ViSnpxemNv?oc=5",
+      "source": "Eno Center for Transportation",
+      "published": "Tue, 18 Apr 2023 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "FHWA NHCCI highway construction cost inflation vs wages",
+      "title": "Highway Construction Costs Up Again (If Seasonally Adjusted) - Eno Center for Transportation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXJfMjJVQzlTNFFlQ0E4UkVyMVp4a3I5Y0VoVVVQRjhVLWJLNTBoQW5wbTVSZHNxLTdCLVR6UmVmWmtUVHpXbWQzcTNkbkQ2YWhrWmpCUXVTTW9sV3ZCWEctbDc0RkxaejkxbHFINVJneG5tRHY4WEpVSlhvRFgtdlZDdlZwRDladmEtcVFLdGkyUQ?oc=5",
+      "source": "Eno Center for Transportation",
+      "published": "Fri, 21 Jun 2024 07:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "BLS OEWS construction manager civil engineer real wage growth",
+      "title": "How to Become a Construction Manager [Degree, Salary & Job Outlook] - BestColleges",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fWEp4Q1ZwU0M5U0tGVmlVaEZxTUlUbzZYQVVvbW5RTExaaWJ6OFd1Q0xNcGtkcEE3LVpSeEgwYkFrcENfd2s3U2I2TDRHa1dzaG9MSEN3RU1DdjZCSWtKMmZMMjRFeF9FQ3RPX1JubjlBdXo1RVBTMkxWa280Zw?oc=5",
+      "source": "BestColleges",
+      "published": "Wed, 05 Nov 2025 08:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    },
+    {
+      "query": "FHWA NHCCI highway construction cost inflation vs wages",
+      "title": "Measuring productivity growth in construction - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWpQV29PUE1CTG9SNGlwX3BNMzJRSkVFVHBpeDR1a1hycHotMlNXOXVzT3l3REZSaDB6aWZNT25laXRlNUVyc0dLTjBKc2Judl8xSWs5dng0bEtLQXhFQjNwQ3JEM0Q5NW1KQVlqUVlJYmU0VzV4cjloRDJLSWhFalZyaGxSRzhOSkExZmxrTG9hZDVHV0E?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Mon, 08 Jan 2018 08:00:00 GMT",
+      "overlap_score": 0.0769,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 5
+    }
+  ],
+  "differentiation_rationale": "Cross-joins FHWA NHCCI highway bid-item inflation, FRED Census C30 nonresidential and public spending, BLS PPI construction materials, BLS QCEW private NAICS 2362+237 staffing, and CPI-U deflated BLS OEWS all-industry straight-time wages across 6 construction and engineering SOCs in 51 U.S. jurisdictions.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "31bad23e905d80b5be7f513d629200e1bb3b0cd130ae6049d43c0c749b7d9cfa"
+}

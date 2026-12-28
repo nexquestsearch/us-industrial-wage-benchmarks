@@ -1,0 +1,213 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "us-industrial-technical-workforce-outlook-50-state-index",
+  "pinned_utc": "2026-12-24T01:04:38Z",
+  "public_record_only": true,
+  "sub_indicators": [
+    {
+      "id": "C1",
+      "pillar": "construction",
+      "study_slug": "us-architecture-licensing-vs-commercial-building-activity",
+      "state_col": "state",
+      "value_col": "nonres_2362_emp_per_arch",
+      "higher_is_tighter": true,
+      "label": "Nonres workers per Architect"
+    },
+    {
+      "id": "C2",
+      "pillar": "construction",
+      "study_slug": "us-water-infrastructure-funding-vs-environmental-civil-engineers",
+      "state_col": "state_code",
+      "value_col": "grants_fy2025_per_civil_eng_usd",
+      "higher_is_tighter": true,
+      "label": "Water grants per Civil Eng (USD)"
+    },
+    {
+      "id": "E1",
+      "pillar": "engineering",
+      "study_slug": "aerospace-defense-federal-awards-vs-engineering-workforce",
+      "state_col": "state_code",
+      "value_col": "fy25_awards_per_ie_usd",
+      "higher_is_tighter": true,
+      "label": "DoD+NASA awards per IE (USD)"
+    },
+    {
+      "id": "E2",
+      "pillar": "engineering",
+      "study_slug": "us-executive-search-technical-leadership-pay-compression",
+      "state_col": "state",
+      "value_col": "eng_mgr_med_to_ee_p90_ratio",
+      "higher_is_tighter": false,
+      "label": "Eng Mgr med / EE P90 ratio (inverted)"
+    },
+    {
+      "id": "M1",
+      "pillar": "manufacturing",
+      "study_slug": "manufacturing-capex-vs-controls-automation-workforce",
+      "state_col": "state_code",
+      "value_col": "real_mfg_gdp_per_ie_usd",
+      "higher_is_tighter": true,
+      "label": "Real Mfg GDP per IE (USD)"
+    },
+    {
+      "id": "M2",
+      "pillar": "manufacturing",
+      "study_slug": "us-welding-cnc-machining-skilled-trades-pay-vs-industrial-demand",
+      "state_col": "state",
+      "value_col": "mfg_332_333_emp_per_welder",
+      "higher_is_tighter": true,
+      "label": "Fab/Machinery workers per Welder"
+    },
+    {
+      "id": "P1",
+      "pillar": "energy",
+      "study_slug": "energy-industrial-process-engineering-workforce-bottlenecks",
+      "state_col": "state_code",
+      "value_col": "elec_gen_mwh_per_ee",
+      "higher_is_tighter": true,
+      "label": "Net gen MWh per Electrical Eng"
+    },
+    {
+      "id": "P2",
+      "pillar": "energy",
+      "study_slug": "us-renewable-solar-wind-workforce-vs-clean-generation",
+      "state_col": "state_code",
+      "value_col": "wnd_sun_share_pct_2025",
+      "higher_is_tighter": true,
+      "label": "Wind + Solar grid share (%)"
+    }
+  ],
+  "source_csv_sha256": {
+    "C1": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+    "C2": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+    "E1": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+    "E2": "6b71122c014eca158eb46b5360c500470b3ed2379ccba4df1dec3761a42c221b",
+    "M1": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+    "M2": "f3952a5ba11af7be9c46ddaa61a25b9420a77c52e372231c00ef9b7a165b5ccf",
+    "P1": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+    "P2": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9"
+  },
+  "max_weighting_rank_shift": 3,
+  "snapshots": [
+    {
+      "source_id": "staged-c1-us-architecture-licensin",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/us-architecture-licensing-vs-commercial-building-activity/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "us-architecture-licensing-vs-commercial-building-activity/data.csv",
+      "archive_sha256": "799fb3aff68a66053c953e6c66de77a551b35c35e9b5823960bec0300bfa7bf8",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "C1 (construction): nonres_2362_emp_per_arch"
+    },
+    {
+      "source_id": "staged-c2-us-water-infrastructure-",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/us-water-infrastructure-funding-vs-environmental-civil-engineers/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "us-water-infrastructure-funding-vs-environmental-civil-engineers/data.csv",
+      "archive_sha256": "c04f65ac005dcfaeadf86ef981b80c55147531199929d079665494331eadf708",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "C2 (construction): grants_fy2025_per_civil_eng_usd"
+    },
+    {
+      "source_id": "staged-e1-aerospace-defense-federa",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/aerospace-defense-federal-awards-vs-engineering-workforce/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "aerospace-defense-federal-awards-vs-engineering-workforce/data.csv",
+      "archive_sha256": "05f3e0d0bdc355ff3b157d5913dd2b14187e402df870d4f5eeb78c63c0afc3bd",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "E1 (engineering): fy25_awards_per_ie_usd"
+    },
+    {
+      "source_id": "staged-e2-us-executive-search-tech",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/us-executive-search-technical-leadership-pay-compression/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "us-executive-search-technical-leadership-pay-compression/data.csv",
+      "archive_sha256": "6b71122c014eca158eb46b5360c500470b3ed2379ccba4df1dec3761a42c221b",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "E2 (engineering): eng_mgr_med_to_ee_p90_ratio"
+    },
+    {
+      "source_id": "staged-m1-manufacturing-capex-vs-c",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/manufacturing-capex-vs-controls-automation-workforce/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "manufacturing-capex-vs-controls-automation-workforce/data.csv",
+      "archive_sha256": "d96336b2342358536fe0637226f7473ef693a0325ba89f4efc37b484b32ffcb2",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "M1 (manufacturing): real_mfg_gdp_per_ie_usd"
+    },
+    {
+      "source_id": "staged-m2-us-welding-cnc-machining",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/us-welding-cnc-machining-skilled-trades-pay-vs-industrial-demand/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "us-welding-cnc-machining-skilled-trades-pay-vs-industrial-demand/data.csv",
+      "archive_sha256": "f3952a5ba11af7be9c46ddaa61a25b9420a77c52e372231c00ef9b7a165b5ccf",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "M2 (manufacturing): mfg_332_333_emp_per_welder"
+    },
+    {
+      "source_id": "staged-p1-energy-industrial-proces",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/energy-industrial-process-engineering-workforce-bottlenecks/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "energy-industrial-process-engineering-workforce-bottlenecks/data.csv",
+      "archive_sha256": "78049dd413c2db1d68765f0f3440a255143038b4e1c97198cf7e8e7657f5e7e0",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "P1 (energy): elec_gen_mwh_per_ee"
+    },
+    {
+      "source_id": "staged-p2-us-renewable-solar-wind-",
+      "provider": "nexquest_staged_gov_csv",
+      "url": "https://nexquestsearch.com/resources/us-renewable-solar-wind-workforce-vs-clean-generation/",
+      "retrieved_utc": "2026-12-23T20:00:00Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "us-renewable-solar-wind-workforce-vs-clean-generation/data.csv",
+      "archive_sha256": "6ccb82a121049354c6efd237cf43f8bc61ed4a963ffc85feaa533a42a80de3e9",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "P2 (energy): wnd_sun_share_pct_2025"
+    }
+  ]
+}

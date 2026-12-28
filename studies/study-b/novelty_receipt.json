@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-grid-queue-megawatts-vs-electrical-workforce",
+  "topic_title": "LBNL Grid Interconnection Queue Primary-Resource Megawatts vs May 2025 BLS Electrical Engineers and Power-Line Installers by State",
+  "sector": "Energy",
+  "checked_utc": "2026-12-17T22:52:24Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "LBNL interconnection queue 2025 2026",
+    "grid interconnection queue electrical engineers workforce",
+    "LBNL Queued Up megawatts BLS electrical engineers state ranking"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "LBNL Queued Up mw_1 primary-resource",
+    "IA Executed Construction megawatts",
+    "May 2025 BLS OEWS 17-2071 49-9051",
+    "CPI-U electrical engineer wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 24,
+  "max_overlap_score": 0.0952,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "DOE Distributed Energy Resource Interconnection Roadmap - Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXprZkEyRUhZX0NhYXMyckEyM2k1OWNKTzVUb2xqZ21aZW5USXpBVXRLWWFjaWxGQ210N3c0MUc3aEVHdmpFQzFQVDZDQmpIVzRuSUF6UG5RSDJ6dG03UWZzWTV2QnpSX1hrUmZQNWppRGVvZmp3ckE1LVV2S2NfU1BhZW1wZEdZRngtZE5KSDE?oc=5",
+      "source": "Department of Energy (.gov)",
+      "published": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "Grid Access, Not Land, Emerges as Bottleneck for Data Center Construction - Engineering News-Record",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWZtUEdiX3gxdHBGenk5Q0FQbnpLd0cyN2F3OFduRVpfXzVoMEdMMGMzLXVyMXdYbUt5RkhJQWY5SmVpbnJEOUZ4MEh3aThHNDZPS3pUcTEwaDc2dFI3dDVDenk0VTQ3X3JuR2J6VzBNZ2o5ck5OaEZMYmRiRGVGbkxHUUhEMU11dnVFTE9rbEdxYWVYTUY1Slc0SE9SWTNNQnNYRWZGN21ZQQ?oc=5",
+      "source": "Engineering News-Record",
+      "published": "Thu, 18 Dec 2025 08:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "How Long It Actually Takes to Power a Data Center in 2026: A U.S. Market-by-Market Reality Check - Construction Owners",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUkpwN3dGWW1xVFg0MERodjJpemJIeVBLdjdvQkY0MXg1RkV4VmtvVlduaUxaTm1tQ1JjeTItYURhaTdqZmVkZW9EUWtkS0tUWHJTR2NCWURhVkhNakpJYVhUUHVQamVQMElYUTNPTlF3dUNHWFlvSHI4TjhHZ1JsRHFoWldtMXFfRGZIMUl3WVUzNWQ1WUMwTnVJcFpoNmtmUzBMTmZhcGtxNlNlNFZfbXY1Ui1jQkRBTTh0ejZLNlhOMFdMLXNOZU9RRE14RlNCNW94aw?oc=5",
+      "source": "Construction Owners",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "LBNL: Interconnection Queues Showing Early Signs of Improvement - RTO Insider",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTFXS3BpOUdrck5GUGZaTFBrRFhRM0dPU2o0clpZOHpkX3EzR1l4aWFUY0RuZXlzckFFRVI1Ni1ia25VR01XWE5pMFY0a3gwUnZiYWZIT19KUkVEVmJ3LWRIS21NWnhlZVpJZ0dTbGh0R1JHVXVKbHdYbmF5LUFfdW9CWFVtc0VxZ3NXbEV3?oc=5",
+      "source": "RTO Insider",
+      "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "United Infrastructure to develop data centre grid connection standards - New Civil Engineer",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWk1VUU55UmZFdU1qM0thOTViUU5hLXVhS3picFpIWW5RNGIxSC1EblEtOWh5SVJHMWVTZnVNWVQzVi1YdFdjZVVqcmZEWk04Q2dzSG43RUYwY2xWZHhfT1RiaWo4WExyRHRZVkxqYlRYdDF0WGU1c3BQNHd0VDlxSERWWmZRbEVkV3IxaWNGVHlkNHdBcGlweENiTUl1NkNtQi0tYUVwejZ6NFlvZ3ZjY1RFVkN0SkF4V1ZNWWNGUQ?oc=5",
+      "source": "New Civil Engineer",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "Fixing America\u2019s grid logjam: FERC is pressing grid operators to move faster as power demand surges - CoBank",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOODd1MDdDNHN2eUV4RFVHWmRNTGt0Z1A0OEVDclhfZmg2SE12X0RKZS03a2t0ckh3cXpLcmpRSlJmQy02SFZXd0VETnIzNkFKOU5wdVVTRkgzbzRfRkoycWNiOTZsdEpoZEQ2RkFmSXpzNzBYbG1qM29DNzJ1T2U5MGQ4RElYQ05pTzJPME5GcVJfb2VhY1JIQVhVNUhjaXA1Y2toZnBsYVF1a0p3c3g4QjlrbkVNdGJzV3k0d1pWQlVRUl9YNFh0NkhBZWlEcEd1OTJVcUpR?oc=5",
+      "source": "CoBank",
+      "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "Resolving the Interconnection Queue Bottleneck Along with Transmission Expansion is Critical for Timely U.S. Energy Deployment to Meet Demand - Novogradac",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU1ZFbzhkdDUzOE9hUUhsc1Z5Tmk5WkpKdTlEcWRBV2hSVHZYM2JXcTBZYkRXb3JaN0loZjhDYms2WVpBbHZGS0RwUXczb2F5ZUV1QkpRVV9sbGN1cHBpNHZoSTNNRGRScURaR3BiMnk5bXdsTzZOWmpXR0pwbU1mai1UTFEzX0x2YjZadGRZMkJIVWxXS0xuTXBuUXdWbmJaWmFKNUtWVE5OSjZBMXhDTFJjRVBkQVVMTVJzcFNBWTdMa0JxbnFPMFBRWXdJMGk1V2pVSHlkS2JLV04xa3NkcVl4bnA2czl3TlhjTWJlc0ljS0ZWWF9BLUZwSmxudTNzYTIzY0dwN2hHVFphNkZFelJR?oc=5",
+      "source": "Novogradac",
+      "published": "Wed, 21 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "The Interconnection Fast Pass: Can a $17M Battery Really Replace 5 Years in the Queue? - Substack",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hVzI1ZUhZdnh1dEs3N3NzRDdmWnJFaVRqUHJHTUJTTm9fbmpHRG5qMUVEVzh0SGp2RFBNc0p1SGgtYUtGeVBFX1RHQVdNcmwwNjZNcHg0T2dqdmZkYzRvMVpvNkVIV1IwRDlGUUdFbXdfWWdBc0lDRQ?oc=5",
+      "source": "Substack",
+      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "The Interconnection Queue Continues to Be a Barrier to US Economic Competitiveness - RMI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnJ1N28xZWFRX2lCM0JyY202VkdfREtrbzJMc2J3OWZVNzJaMVFiaU13MmJ2Ukh0VGlodW9iSTlYZG9Lb2tseUJvS3NLVHFOal9RU2JCVFVCTmdqNDE0OVlvR3ZheEJEVFZaTC1zclBLVzFlQ0Z4NUlyQThyUlN2d1htOEM0MDc1?oc=5",
+      "source": "RMI",
+      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "These AI tools could help get clean power onto the grid faster - Canary Media",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUtSSHZvZmxObkpNRkFDdlUxbUZtTWstQXUzYUxTMXNhQ1dfLXJwck9LWXlIWnd0LXlqV3UzSGtwMkV3eVVLeUk4SXdGelo2ZnI3T2t3bURuWHB3b3BUR3VrWnFGZTlrSklOZGlhMlEta3hZVjlJYnFfVFh0RFktQw?oc=5",
+      "source": "Canary Media",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.0952,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "AI, Data Centers, and the U.S. Electric Grid: A Watershed Moment - HARVARD Kennedy School - Belfer Center",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVNtOVFPcWZpNTFNNFlRdDlUT1htLVRJNkZPN3czeU9RcU04amhCd0JjMF9ZS1VvR2ZwSDZEZ2xocjJtUHlnR21OQTN2U01OMnNGX0dTMjlBcjB2cWFSRllKRVJvdXhzdmFza0owM1hfVkFMZGhrWVNReW9fZzVxdVY3Ulpwdw?oc=5",
+      "source": "HARVARD Kennedy School - Belfer Center",
+      "published": "Tue, 10 Feb 2026 08:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "ERCOT outperformed on interconnection in 2024 likely due to \u201cconnect and manage\u201d - pv magazine USA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEdaYjVNUVp6aGxBRVZCRTA3Rm81OGdldVNHMFpyM2NkNjR2M0MyQU8zMVAzUVE4cEJtVEFvaHotd3VhN09ZaW9rME9rUUhzSlZkZUNlVFA4S0J3clg2ZzByUS1jUHJDdVVDbzZlYzJEek1YVVdfRVNDSzVveTVTWVFpVVJzdEtpQXY1NGg1LW94VWNpTWFZNDYtblpQZ3ZveEdvOWJ4QmV2Uk9BQmFVVDZyNWRBZEg2VWc?oc=5",
+      "source": "pv magazine USA",
+      "published": "Wed, 07 Jan 2026 08:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "How civil engineers should manage the data center explosion - American Society of Civil Engineers (ASCE)",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNN0NBWW5kWDA5OWNCaHFCS0h5YTEwdzBjUGVIZ2VGWmFGWWdMMm1WQ0dsTmZ2dHJZRG5USTdSQnpINXFZTC01aUpmU1dXMnlLaVVoU2JMeEVtbXNRbDQyckQ2b1NqUGl5dk9DTDdpZkRkb0p6cVBZQXhoS1ZQZE85OGZZdmhUTkF3RFdHVTRObkFacjlMUUlBQktHNHhiSVlQa2l0NXBQcG5yWXFFVHhpUndwX3FLRXE1M1kxeGtBbHU3UXlMTE1maUFEbFQ3dC1Rb2xlRlhlWERocGZVX0pzR3JyZTBYdllrU3JaT0NQTU9MT1lFMlZYZG52X3VUemVIbWY1Qk1zSXdwbTNnWndwR21sUFRfVHFyZGozYg?oc=5",
+      "source": "American Society of Civil Engineers (ASCE)",
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "grid interconnection queue electrical engineers workforce",
+      "title": "Navigating the $150B power boom and reality gap - BIC Magazine",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zQzdGa294UWI5c05vUTZFblFFUVF3UzJFRXdOSmRMQjg5M3lIbW1UNG54cWhCbkZZVXYtYkhjcFU3SnpFdlZXeXJRT2ZLT2NhdXRWUHJ5UmxuVFlFWmZQU19CS1hJNXBDaDlxZXNUVQ?oc=5",
+      "source": "BIC Magazine",
+      "published": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "LBNL interconnection queue 2025 2026",
+      "title": "Speed to Power Shapes AI Data Center Energy Costs - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTEJiMmZMXzB5bVZFUk5Zb014NzNrUU5PY0l3WlE2UWQwa3VIc19VQ1c2QVlrTVBCNjNZLWRKN3NudU8xVy1RRS1FNm5yZlN6UnpPMk1yMUlyeHEtN0JiNkFLYkJMOHB3cThITVRtNm1CNTViQ192dml2Q0dYN2txeVhOaw?oc=5",
+      "source": "CASRAI",
+      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0476,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "50-state plus DC cross-record public dataset combining LBNL Queued Up 2026 primary-resource (mw_1) and late-stage IA Executed plus Construction megawatts with May 2023 to May 2025 BLS OEWS Electrical Engineers (17-2071), Power-Line Installers (49-9051), and Electricians (47-2111), with CPI-U real wage deflation, FOREIGN_MX isolation, Sheet 27 post-IA attrition benchmarks, and resolved-only capacity-weighted completion rates.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "00021cbd4dbab0a2c9a9219292443fa8b78bf36640765754c6961b1cd74a76eb"
+}

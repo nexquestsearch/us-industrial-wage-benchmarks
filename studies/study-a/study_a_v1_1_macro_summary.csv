@@ -1,0 +1,102 @@
+metric_id,label,numerator,denominator,value,scope,source
+pure7_us51_fy2023_usd,Pure7 DOT Grants US51 FY2023,78338970220.41,1,78338970220.41,US51,USAspending Pure7
+pure7_us51_fy2025_usd,Pure7 DOT Grants US51 FY2025,86594579999.09999,1,86594579999.09999,US51,USAspending Pure7
+pure7_us51_fy2026_usd,Pure7 DOT Grants US51 FY2026,90861343447.24998,1,90861343447.24998,US51,USAspending Pure7
+pure7_us51_growth_fy23_25_pct,Pure7 US51 FY23-25 nominal growth %,8255609778.689987,78338970220.41,10.538318,US51 FY23 Pure7,USAspending Pure7
+pure7_us51_real_nhcci_fy23_25_pct,Pure7 US51 FY23-25 real NHCCI growth %,293313480.308044,78338970220.41,0.374416,US51 FY23 Pure7 real NHCCI,USAspending + FHWA NHCCI
+pure7_us51_covid_fy2023_usd,Pure7 US51 FY23 COVID DEFC,2965622755.720001,1,2965622755.720001,US51,USAspending COVID DEFC
+pure7_us51_ex_covid_fy2023_usd,Pure7 US51 FY23 ex-COVID,75373347464.69,1,75373347464.69,US51,USAspending Pure7 ex-COVID
+pure7_us51_ex_covid_fy2025_usd,Pure7 US51 FY25 ex-COVID,86703559557.68,1,86703559557.68,US51,USAspending Pure7 ex-COVID
+pure7_us51_ex_covid_growth_fy23_25_pct,Pure7 US51 ex-COVID FY23-25 growth %,11330212092.98999,75373347464.69,15.03212,US51 ex-COVID Pure7,USAspending Pure7 ex-COVID
+pure7_us51_ex_covid_real_nhcci_fy23_25_pct,Pure7 US51 ex-COVID FY23-25 real NHCCI %,3357895219.002853,75373347464.69,4.455017,US51 ex-COVID Pure7 real NHCCI,USAspending + FHWA NHCCI
+pure7_us51_fy25_26_pct,Pure7 US51 FY25-26 growth %,4266763448.149994,86594579999.09999,4.927287,US51 FY25 Pure7,USAspending Pure7
+pure7_us51_fy25_26_excl_20229_pct,Pure7 US51 FY25-26 like-for-like excl 20.229 %,4104604929.939987,86594579999.09999,4.740025,US51 FY25 Pure7 like-for-like,USAspending Pure7
+pure7_c35_fy2023_usd,Pure7 Clean-35 FY2023,51609603439.179985,1,51609603439.179985,Clean-35,USAspending Pure7
+pure7_c35_fy2025_usd,Pure7 Clean-35 FY2025,59229295332.26001,1,59229295332.26001,Clean-35,USAspending Pure7
+pure7_c35_growth_fy23_25_pct,Pure7 Clean-35 FY23-25 growth %,7619691893.080025,51609603439.179985,14.764097,Clean-35 FY23 Pure7,USAspending Pure7
+pure7_c35_real_nhcci_fy23_25_pct,Pure7 Clean-35 FY23-25 real NHCCI %,2173609713.517212,51609603439.179985,4.211638,Clean-35 Pure7 real NHCCI,USAspending + FHWA NHCCI
+pure7_c35_covid_fy2023_usd,Pure7 Clean-35 FY23 COVID DEFC,1679876838.46,1,1679876838.46,Clean-35,USAspending COVID DEFC
+pure7_c35_ex_covid_fy2023_usd,Pure7 Clean-35 FY23 ex-COVID,49929726600.719986,1,49929726600.719986,Clean-35,USAspending Pure7 ex-COVID
+pure7_c35_ex_covid_fy2025_usd,Pure7 Clean-35 FY25 ex-COVID,59311303674.97001,1,59311303674.97001,Clean-35,USAspending Pure7 ex-COVID
+pure7_c35_ex_covid_growth_fy23_25_pct,Pure7 Clean-35 ex-COVID FY23-25 growth %,9381577074.250023,49929726600.719986,18.789562,Clean-35 ex-COVID Pure7,USAspending Pure7 ex-COVID
+pure7_c35_ex_covid_real_nhcci_fy23_25_pct,Pure7 Clean-35 ex-COVID FY23-25 real NHCCI %,3927954298.917786,49929726600.719986,7.866965,Clean-35 ex-COVID Pure7 real NHCCI,USAspending + FHWA NHCCI
+pure8_us51_fy2023_usd,Pure8 US51 FY2023,78586640602.41,1,78586640602.41,US51,USAspending Pure8
+pure8_us51_fy2025_usd,Pure8 US51 FY2025,95076015860.11002,1,95076015860.11002,US51,USAspending Pure8
+pure8_us51_fy2026_usd,Pure8 US51 FY2026,91453993033.24997,1,91453993033.24997,US51,USAspending Pure8
+pure8_us51_growth_fy23_25_pct,Pure8 US51 FY23-25 growth %,16489375257.700012,78586640602.41,20.982415,US51 FY23 Pure8,USAspending Pure8
+pure8_us51_real_nhcci_fy23_25_pct,Pure8 US51 FY23-25 real NHCCI %,7747218310.282227,78586640602.41,9.858187,US51 Pure8 real NHCCI,USAspending + FHWA NHCCI
+pure8_us51_ex_covid_growth_fy23_25_pct,Pure8 US51 ex-COVID FY23-25 growth %,19563977572.000015,75621017846.69,25.871085,US51 ex-COVID Pure8,USAspending Pure8 ex-COVID
+pure8_us51_ex_covid_real_nhcci_fy23_25_pct,Pure8 US51 ex-COVID FY23-25 real NHCCI %,10811800048.977036,75621017846.69,14.297348,US51 ex-COVID Pure8 real NHCCI,USAspending + FHWA NHCCI
+pure8_us51_fy25_26_pct,Pure8 US51 FY25-26 drop %,-3622022826.860046,95076015860.11002,-3.809607,US51 FY25 Pure8,USAspending Pure8
+pure8_c35_fy2023_usd,Pure8 Clean-35 FY2023,51749203439.179985,1,51749203439.179985,Clean-35,USAspending Pure8
+pure8_c35_fy2025_usd,Pure8 Clean-35 FY2025,63620632004.94001,1,63620632004.94001,Clean-35,USAspending Pure8
+pure8_c35_growth_fy23_25_pct,Pure8 Clean-35 FY23-25 growth %,11871428565.760025,51749203439.179985,22.940312,Clean-35 FY23 Pure8,USAspending Pure8
+pure8_c35_real_nhcci_fy23_25_pct,Pure8 Clean-35 FY23-25 real NHCCI %,6021566799.366348,51749203439.179985,11.636057,Clean-35 Pure8 real NHCCI,USAspending + FHWA NHCCI
+pure8_c35_ex_covid_growth_fy23_25_pct,Pure8 Clean-35 ex-COVID FY23-25 growth %,13633313746.930023,50069326600.719986,27.228874,Clean-35 ex-COVID Pure8,USAspending Pure8 ex-COVID
+pure8_c35_ex_covid_real_nhcci_fy23_25_pct,Pure8 Clean-35 ex-COVID FY23-25 real NHCCI %,7775911384.766922,50069326600.719986,15.53029,Clean-35 ex-COVID Pure8 real NHCCI,USAspending + FHWA NHCCI
+ncees_c35_res_pe_2023,Clean-35 Resident PE 2023 (IL P.E.-only),256765,1,256765,Clean-35,NCEES Squared 2023
+ncees_c35_res_pe_2025,Clean-35 Resident PE 2025 (IL P.E.-only),264103,1,264103,Clean-35,NCEES Squared 2025
+ncees_c35_res_pe_growth_pct,Clean-35 Resident PE 2023-2025 growth %,7338,256765,2.857866,Clean-35 2023 Resident PEs,NCEES Squared 2023-2025
+ncees_c35_nonres_pe_2023,Clean-35 Nonresident PE 2023,383838,1,383838,Clean-35,NCEES Squared 2023
+ncees_c35_nonres_pe_2025,Clean-35 Nonresident PE 2025,418577,1,418577,Clean-35,NCEES Squared 2025
+ncees_c35_nonres_pe_growth_pct,Clean-35 Nonresident PE 2023-2025 growth %,34739,383838,9.050433,Clean-35 2023 Nonresident PEs,NCEES Squared 2023-2025
+ncees_c35_tot_pe_2023,Clean-35 Total PE 2023,640603,1,640603,Clean-35,NCEES Squared 2023
+ncees_c35_tot_pe_2025,Clean-35 Total PE 2025,682680,1,682680,Clean-35,NCEES Squared 2025
+ncees_c35_tot_pe_growth_pct,Clean-35 Total PE 2023-2025 growth %,42077,640603,6.568343,Clean-35 2023 Total PEs,NCEES Squared 2023-2025
+bls_c35_civ_eng_2023,Clean-35 BLS Civil Eng 2023,214650,1,214650,Clean-35,BLS OEWS May 2023
+bls_c35_civ_eng_2025,Clean-35 BLS Civil Eng 2025,239210,1,239210,Clean-35,BLS OEWS May 2025
+bls_c35_civ_eng_growth_pct,Clean-35 BLS Civil Eng growth %,24560,214650,11.441882,Clean-35 2023 BLS Civil Eng,BLS OEWS 2023-2025
+bls_nat_civ_eng_2023,National BLS Civil Eng 2023,327950,1,327950,National,BLS OEWS May 2023
+bls_nat_civ_eng_2025,National BLS Civil Eng 2025,367840,1,367840,National,BLS OEWS May 2025
+bls_nat_civ_eng_growth_pct,National BLS Civil Eng growth %,39890,327950,12.16344,National 2023 BLS Civil Eng,BLS OEWS 2023-2025
+nhcci_fy23_25_pct,FHWA NHCCI FY23-25 inflation %,0.296821,2.931277,10.125989,FY23 NHCCI,FHWA NHCCI r94d-n4f9
+nhcci_fy21_25_pct,FHWA NHCCI FY21-25 inflation %,1.24933,1.978768,63.136745,FY21 NHCCI,FHWA NHCCI r94d-n4f9
+wpufd432_fy23_25_pct,BLS WPUFD432 PPI FY23-25 %,3.97875,167.413,2.376608,FY23 WPUFD432,BLS PPI
+cpiu_fy23_25_pct,BLS CPI-U FY23-25 %,17.707333,302.28925,5.857745,FY23 CPI-U,BLS CPI-U
+split38_majority_nonres_pct,Split-38 >50% nonresident share %,33,38,86.842105,38 split-tracked jurisdictions,NCEES Squared 2025
+c35_majority_nonres_2023_pct,Clean-35 >50% nonresident 2023 %,30,35,85.714286,35 Clean-35 states 2023,NCEES Squared 2023
+c35_majority_nonres_2025_pct,Clean-35 >50% nonresident 2025 %,31,35,88.571429,35 Clean-35 states 2025,NCEES Squared 2025
+pure8_fy21_real_nhcci_pct,Pure8 US51 FY21-25 all-DEFC real NHCCI %,-9165583158.440582,67445534599.670006,-13.589607,US51 FY21 all-DEFC Pure8,USAspending + NHCCI
+pure8_fy21_ex_covid_real_nhcci_pct,Pure8 US51 FY21-25 ex-COVID real NHCCI %,5700708609.162277,52646045414.450005,10.82837,US51 FY21 ex-COVID Pure8,USAspending + NHCCI
+pure7_fy21_ex_covid_real_nhcci_pct,Pure7 US51 FY21-25 ex-COVID real NHCCI %,582256047.975807,52565524652.450005,1.107677,US51 FY21 ex-COVID Pure7,USAspending + NHCCI
+pure8_us51_fy25_covid_usd,Pure8 US51 FY25 net COVID DEFC,-108979558.58,1,-108979558.58,US51,USAspending COVID DEFC
+pure8_us51_fy21_covid_usd,Pure8 US51 FY21 COVID DEFC,14799489185.22,1,14799489185.22,US51,USAspending COVID DEFC
+fsp_20326_fy25_us51_usd,FSP 20.326 FY25 US51,8481435861.009999,1,8481435861.009999,US51,USAspending 20.326
+fsp_20326_fy25_all_pop_usd,FSP 20.326 FY25 all-PoP,10596068003.67,1,10596068003.67,All-PoP,USAspending 20.326
+fsp_20340_fy26_us51_usd,CRISI/FSP successor 20.340 FY26 US51,592649586.0,1,592649586.0,US51,USAspending 20.340
+cfda_20229_fy26_us51_usd,20.229 FY26 US51,162158518.21,1,162158518.21,US51,USAspending 20.229
+cfda_20937_fy26_us51_usd,Mega 20.937 FY26 US51,667685157.0,1,667685157.0,US51,USAspending 20.937
+const_us51_growth_fy23_25_pct,Non-DOT Const US51 FY23-25 %,-1961088264.889992,41061017083.18,-4.776034,US51 Construction FY23,USAspending NAICS 2362/2371/2373/2379
+const_236220_fy25_share_us51_pct,NAICS 236220 share of US51 const %,25898115920.2,39099928818.29001,66.235711,US51 FY25 Construction,USAspending 236220
+ct_res_pe_per_civ_eng_ratio,CT resident PE / BLS CivEng ratio,3444,4370,0.788101,CT ratio,NCEES + BLS
+dc_res_pe_per_civ_eng_ratio,DC resident PE / BLS CivEng ratio,353,1650,0.213939,DC ratio,NCEES + BLS
+ok_res_pe_growth_pct,OK resident PE 2023-2025 growth %,518,3549,14.595661,OK 2023 Resident PEs,NCEES
+ok_bls_civ_eng_growth_pct,OK BLS Civil Eng 2023-2025 %,-430,2610,-16.475096,OK 2023 BLS Civil Eng,BLS OEWS
+aip_20106_share_fy25_p7_pct,20.106 share of FY25 US51 Pure7,8731379008.0,86594579999.09999,10.083055,FY25 US51 Pure7,USAspending 20.106
+aip_20106_share_gain_p7_pct,20.106 share of FY23-25 US51 Pure7 gain,1888527032.320002,8255609778.689987,22.875682,FY23-25 US51 Pure7 gain,USAspending 20.106
+hw_20205_share_fy25_p7_pct,20.205 share of FY25 US51 Pure7,66681472584.560005,86594579999.09999,77.00421,FY25 US51 Pure7,USAspending 20.205
+hw_20205_us51_growth_pct,20.205 US51 FY23-25 growth %,3358034036.580002,63323438547.98,5.302988,FY23 US51 20.205,USAspending 20.205
+hw_20205_us51_real_nhcci_pct,20.205 US51 FY23-25 real NHCCI %,-2773269358.346306,63323438547.98,-4.379531,FY23 US51 20.205 real NHCCI,USAspending + NHCCI
+hw_20205_us51_ex_covid_growth_pct,20.205 US51 ex-COVID FY23-25 %,6004984393.840004,60700892217.0,9.892745,FY23 US51 ex-COVID 20.205,USAspending 20.205
+hw_20205_us51_ex_covid_real_pct,20.205 US51 ex-COVID real NHCCI %,-128562930.072586,60700892217.0,-0.211797,FY23 US51 ex-COVID 20.205 real,USAspending + NHCCI
+fsp_share_us51_p8_gain_pct,FSP 20.326 share of FY23-25 US51 Pure8 gain,8233765479.009999,16489375257.700012,49.933763,FY23-25 US51 Pure8 gain,USAspending 20.326
+fsp_share_ct_p8_pct,FSP 20.326 share of CT FY25 Pure8,1623966698.0,2986536821.93,54.376249,CT FY25 Pure8,USAspending 20.326
+fsp_share_md_p8_pct,FSP 20.326 share of MD FY25 Pure8,5568092363.0,6952772775.83,80.084486,MD FY25 Pure8,USAspending 20.326
+tx_dhs_236220_share_const_pct,TX FY26 DHS 236220 share of TX const,17778598696.98,20015293091.72,88.825073,TX FY26 construction contracts,USAspending TX DHS 236220
+tx_p7_fy25_26_pct,TX Pure7 FY25-26 %,-134275480.54,6804215584.15,-1.973416,TX FY25 Pure7,USAspending Pure7
+il_pe_only_nonres_2025_pct,IL P.E.-only 2025 nonresident share %,10871,22535,48.240515,IL P.E.-only 2025 licenses,NCEES Squared 2025
+ncees_c35_res_pe_pe_se_growth_pct,Clean-35 Resident PE w/ IL PE+SE growth %,7309,257993,2.833023,Clean-35 w/ IL PE+SE,NCEES Squared
+pearson_r_pe_only,Clean-35 Pure7 vs Nonres PE Pearson r,0.193005,1,0.193005,Clean-35 correlation,Computed
+spearman_rho_pe_only,Clean-35 Pure7 vs Nonres PE Spearman rho,0.176471,1,0.176471,Clean-35 correlation,Computed
+ncees_exam_noncivil_pct,2025 NCEES PE exam non-civil share %,37.1,100,37.1,2025 NCEES PE exam takers,NCEES Squared 2025
+ct_pure8_fy25_26_pct,CT Pure8 FY25-26 %,-1469542136.83,2986536821.93,-49.205559,CT FY25 Pure8,USAspending Pure8
+ny_pure8_fy25_26_pct,NY Pure8 FY25-26 %,-2714776579.09,8120512799.66,-33.431098,NY FY25 Pure8,USAspending Pure8
+md_pure8_fy25_26_pct,MD Pure8 FY25-26 %,-5324567628.45,6952772775.83,-76.581931,MD FY25 Pure8,USAspending Pure8
+fsp_20326_fy25_unmapped_pop_gap_usd,FSP 20.326 FY25 unmapped/non-US51 PoP gap,2114632142.66,1,2114632142.66,All-PoP minus US51,USAspending 20.326
+ca_fsp_20326_fy25_deob_usd,CA FSP 20.326 FY25 de-obligation,-1710543933.67,1,-1710543933.67,CA FY25 20.326,USAspending 20.326
+pure8_us51_ex_ca_deob_growth_fy23_25_pct,Pure8 US51 ex-CA de-obligation FY23-25 growth %,18199919191.37,78586640602.41,23.15905,US51 FY23 Pure8 ex-CA deob,USAspending Pure8
+il_pe_se_nonres_2025_pct,IL PE+SE 2025 nonresident share %,13337,26200,50.90458,IL PE+SE 2025 licenses,NCEES Squared 2025
+split38_majority_nonres_pe_se_pct,Split-38 >50% nonresident share w/ IL PE+SE %,34,38,89.473684,38 split-tracked jurisdictions w/ IL PE+SE,NCEES Squared 2025
+c35_majority_nonres_2025_pe_se_pct,Clean-35 >50% nonresident 2025 w/ IL PE+SE %,32,35,91.428571,35 Clean-35 states 2025 w/ IL PE+SE,NCEES Squared 2025
+pearson_r_pe_se,Clean-35 Pure7 vs Nonres PE Pearson r (IL PE+SE),0.18337,1,0.18337,Clean-35 correlation (IL PE+SE),Computed
+spearman_rho_pe_se,Clean-35 Pure7 vs Nonres PE Spearman rho (IL PE+SE),0.166667,1,0.166667,Clean-35 correlation (IL PE+SE),Computed

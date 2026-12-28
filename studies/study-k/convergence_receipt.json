@@ -1,0 +1,115 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce",
+  "verified_utc": "2026-12-24T00:42:25Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-semi-output-vs-mfg-capex.png": "ee7f015fdb9fea954a52fc05165a1a731395f67d73b0bf2e164fe86a9075c5a0",
+    "chart-semi-pay-spread.png": "2756cbc03415c8db1e723160c7007a416cd1eb4b3d3b01468005c1f1486843c4",
+    "chart-semi-top10-states.png": "b8a8d85cd174fc6cc2be7d025b1838fc92036a1f4a9052fc2206b1371660952c",
+    "data.csv": "526c03ae51e831e58372749f9d385f9a6a1a2dc819400bb00053dee9ccbd0d93",
+    "index.html": "d103eb7f452699293e8c7987438602063bae9208b340febf9356997b448c0efe",
+    "macro_semi_reconciliation.csv": "658cfa1034e9ab86b3f347cd175e5ebe08c386e28a8f39d9065b40f709ea08a2",
+    "novelty_receipt.json": "92f7a2f349372757793e880faed317fc2b025b4d56578662333d81b50cfdc206",
+    "reproducible_queries.json": "3b54b2926f67c53f5d2ff339566f7a2ad4cd60bd638d8ae63e1addb30be2b9fd",
+    "research_manifest.json": "7416dd0b4bec33acfe6fe6236850f1c6a0aacdb1f89b0ca459f9e0c968a60a48",
+    "study.md": "98c6b0b755aa2c58cde5c70694d82bf1e7fcef23709e1ed7996a36727473a37e",
+    "us-semiconductor-fab-capex-vs-cleanroom-engineering-workforce_verification_brief.pdf": "c0ad307f01a6f1c8ca180c690f6f2a288ee83b5dac6dbdc7cba25986e6cab65a"
+  },
+  "bundle_sha256": "c7c6461957fac2af7fa85a98c43244f6e7fe5c458ee474eabe2521c819bc98d1",
+  "passed": true,
+  "receipt_sha256": "6d1c27c51b0ea0eff6ceebba92d1d1e82e5cedbb4bccc1685b24e3e22e04bbf1"
+}

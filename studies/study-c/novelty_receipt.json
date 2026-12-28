@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "manufacturing-capex-vs-controls-automation-workforce",
+  "topic_title": "U.S. Manufacturing Construction Spending and BEA Real Manufacturing GDP vs. Controls, Automation, and Industrial Engineering Workforce by State",
+  "sector": "Manufacturing",
+  "checked_utc": "2026-12-23T23:51:34Z",
+  "search_backend": "custom_search_fn",
+  "queries": [
+    "US manufacturing construction spending 2025 2026",
+    "manufacturing workforce industrial engineers shortage",
+    "automation controls engineering wages manufacturing"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "Census C30 TLMFGCONS manufacturing construction",
+    "BEA SAGDP9 real manufacturing GDP NAICS 31-33",
+    "May 2025 BLS OEWS 17-2112 17-3024 17-2071",
+    "QCEW NAICS 31-33 establishments per engineer"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 27,
+  "max_overlap_score": 0.1364,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "Re-Engineering Manufacturing for the Great Workforce Adaption - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWVabkN4elNiVUZCRHNfQUZmUE54U2xrZnRYMFUyNkJCM0pSWGUzRlVLNTVUbHl3UkVzbGh2NDRzRzRlZW1MSGVDZnpIRTc2dFJvNm5vQjVQa2UtOGJ2em4zMjkxQXYxNGE4ZlpRZ3VoYjRQcHVCYU90d2dkdm84ajVTaWU5QjJ1OTBlUlN5ZllCWTZySXN3dlFwNHhNZ3FON2Qzakw0ZVVWdm1CNXJmWlNCTU1NVzFfYjRTYnJBT25pOVRXYVNZWUpZN0JPaTYxdUc1aDhESQ?oc=5",
+      "source": "Supply & Demand Chain Executive",
+      "published": "Sat, 17 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.1364,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "U.S. construction spending projected to slip 1.3% in 2026 as manufacturing slump drags market - Chicago Construction News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN09EWTF4VXNqVjR2dG5ITDRIZy1CNnFKZmxCelpLLTBJR05yZ2lLczFVVjZheWx2OHBLbzF4TGw1V05CakY1Yk9kNS1MbXlUcnpzU2lIYkNrY0FROWRiM2ZBYS1jOWV3ODd2aGFicXpJcDhNeXg5RlQtbXlNa0Z5T1JUTVdQLXZjM2NaWFM1YVpqMGdCZVU5SUNoU3VjY01XMDAtSVFaSUVqNkREQXFNTEdkcVBiSEJScG5GaHFxcVltSEpHdF80OGlsbHg?oc=5",
+      "source": "Chicago Construction News",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.1364,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "Business Insights | Manufacturing Jobs Growing in the Age of Automation - CBRE",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0d1c2EwTVhOWTNjUnk4Z1o2STlQbVFWN3BBMXJGVjd6RlpCR0NkX1A3TWs3cFE3LWZlRWpNNjBfeUMwS3BZTkFIYkxTZl9yRWQ3eTh0Tm9VdktRWWlHdG5OQlgxWDVWTmRiQ2FIdkRGdDhobWxOUElhZVNGOTZodjQ1ZWpZbFFMUG5oaTBnSWE4eWZmNkdpa0dn?oc=5",
+      "source": "CBRE",
+      "published": "Thu, 15 Oct 2026 17:14:49 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "Infographic: U.S. Manufacturing Construction Weakest Among Sectors - Statista",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUozcVhEdDBoUkN6a0ZOUHIwV3ktY1FLN2wxdmFIZDdzS0JMaHg1WUowSDUtNTFscXR3ZFo1TXd1U2s5NnFsMmRpbF9LYi1wZE9FOGM3WGZ4LUluU2NSTTRJTkNYTWJhbzdicHp5X0NNYmhiSHFKNXI3YXN6b3BMdEl1dXBkMThoa01kbWx0Y0dIQjlm?oc=5",
+      "source": "Statista",
+      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "Pharma\u2019s manufacturing boom has a workforce problem - Pharma Voice",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhMRWtsQkVLckJ5aXRibkI4eVIxNUVGdmplWTFoOFpFekZEZkhwNndhY3Z4THVLa2ZkQTVFbGhycGVVSFNKNktaT2d3S3ZGYjJ5bTBVeHZhQW1jZWdzQlhSNGFDTkZkcGxWekZNZF9VTWQ5WWFRbHh0OF9uempYa3UwTGJtRDgwUUJhcGxmOA?oc=5",
+      "source": "Pharma Voice",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "US semiconductor workforce shortage threatens AI manufacturing growth - Manufacturing Today",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelZRNFc2NU5DcTZma2NySzdKWnZ0WUNwTFFVS3p6MDFkX3VSLS1xUXJsX3VqNkZEcm1ITHV0aXJxU29ET190Ym5UR213SmJSWXZfTmFxcEZwZkJ0OVEtY3YxeXhlZUFvRm5fWDJiQ2RhYjhOTDY4OE5odUdiZ2ZlRnlud29IcFZUX0E?oc=5",
+      "source": "Manufacturing Today",
+      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "automation controls engineering wages manufacturing",
+      "title": "Controls Engineer Salary: How Much Can You Make? - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUlR2aXlOU1poQWxZYzV0ODVBM2dFXzJfb1VmaXp0Nm9ZNy1IUGtTNkdMeTljV0lETnlQZk9vdHpBTUpNU0VGbDRsYUFMN19aMVFFYzM3aDdWa0E3d2xPMmtRWWFtbmxJMmc?oc=5",
+      "source": "Coursera",
+      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "July U.S. Construction Spending Falls to Near 3-Year Low Despite Data Center Boom - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRS0zM1R3YU05eHEtWEhRWXdSWmZMbC13X3RPb0tlUWVPeGV5NnliYkNkVXRjcjBJd1pHZkdVb2Z1Y016M3h3ck5aZURobWJwSUNjTnRqNUdYNGdEek04YjRZay1nZUN0WVJ2cVozOVo3Qmg2NHR4UmR3Q3lGUHhRcmpXSE5xYzR3MGZsTTZzMTNLSmtjNEZMLWlkZHVhaEhWUktqLTJ0TWE5RWFzM1Zr?oc=5",
+      "source": "National Association of Wholesaler-Distributors",
+      "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "The risk to the AI economy: Engineering and construction labor shortage - PwC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFFyand5d2lITV8yZF9jaDBvU2RFNTlySDk0dmM0UFRya3FLVktaN0wyaU5ldS13T25kalpCRUxBMFl4cVlKQUV3eUpTZlZYanowUnF4YlkzUFE2bG50Y2hFbUNSZ3lJbUpvcGxYTWtZNnJrdVUwdzM3cnBZMk5VaGhJbEdLWkVGZDV3TkNwZE0tTlVOeTlEWERqME80WGVuR3A0eFFtZ0pzT2FWX0NUTFlB?oc=5",
+      "source": "PwC",
+      "published": "Sat, 13 Jun 2026 16:01:12 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "U.S. construction spending forecast to decline about 1% in 2026 - Building Design + Construction",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnYyZDBqaVNuLW1VRWtwYlVramM5dklMb2ZvaUM1bXUzREhIdmVfQTlwMWc2TWZ5VElEVjVvUDlzclVSWEFpMm1raFFMTDdNQk9FN2t4NHlHSG5NZmF4QjQ5TzdON2tVUW11V21aQnIwel9jUXZYeWktQUFzdmtCbWtGZEx1Nm5wa0pYc1F1ZGxxMTBGaktVOThqMEZleGh6ZjNhT0J6d2Nja3JYaFVHRGRydHFoT1U?oc=5",
+      "source": "Building Design + Construction",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "US construction spending falls 1.9% in September as home renovation outlays slump - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzlUNG1yZkhCUjZxMWJzV1NkTnZMZU1DWEZ6T0doS3VUMjVvR2xqY2dmclMtc1k3OWh6UU5CZkZiQlJjR1EwZVgzazVseTYzVzdKaGJpNmxTZUZ5Rk54VTdxV1RIeHpYU21HZW42WHRlLW9EdG90cDhBY3VoTG9lNDlR?oc=5",
+      "source": "CEO Economy",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing workforce industrial engineers shortage",
+      "title": "Addressing Workforce Constraints That Threaten the Resilience of the Space Industrial Base - RAND",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RUFEOVRuUU1uNTNscGNqTUNTS1NLcVZJTnNMQzRhaWtUMXZBN0pwSEZQRkFkdHAyN1pTNEpxUjg3R2pYNm9zZHVGdTh6RTlfNm5qSjI2dUYyVWFYWmJzQ216d2lzM1d0?oc=5",
+      "source": "RAND",
+      "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.0909,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "US manufacturing construction spending 2025 2026",
+      "title": "2027 Manufacturing Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "automation controls engineering wages manufacturing",
+      "title": "Amazon moves further into robotics manufacturing with Indiana expansion - Manufacturing Today",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUt2WnBQQ1Y3dWsxQzZaRzRTdUxoYWRjM29qbHI5MnY5VEdfRmRWekRMQ0VMSWJkUWtvSDA4RXA2XzVuNXVNM2lZc081QjBvQkhoV2JOUWxpVEUyeUtwcVgwZzN5Z1RCUDJyYVBsTmxaZGZxYUFQYVAwVG9EVFBlZFhiejliay1Wek80R2UwTFdNdlVCQ2JyX2VKN2dlVXotTElURzRnQ2J6M3pSVkE?oc=5",
+      "source": "Manufacturing Today",
+      "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "overlap_score": 0.0455,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins U.S. Census C30 / FRED TLMFGCONS manufacturing construction spending, BEA SAGDP2/SAGDP9 state NAICS 31-33 nominal and real manufacturing GDP through 2025, BLS QCEW NAICS 31-33 state establishments and employment (2023-2025), and May 2023 to May 2025 BLS OEWS employment and CPI-U real wages across 7 manufacturing, industrial, electrical, mechanical, and mechatronics/controls occupations.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "491a0004d3a2288085c81a45924446b15172da4d32bdc0051d712b23a7af85c4"
+}

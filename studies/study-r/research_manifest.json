@@ -1,0 +1,1018 @@
+{
+  "schema": "nexquest-research-manifest/v2",
+  "study_id": "study-r-us-quality-continuous-improvement-manufacturing-engineering-pay",
+  "slug": "us-quality-continuous-improvement-manufacturing-engineering-pay",
+  "route_path": "/resources/us-quality-continuous-improvement-manufacturing-engineering-pay/",
+  "title": "U.S. Quality, Inspection & Continuous Improvement Engineering Pay by State",
+  "meta_title": "Quality & CI Engineering Pay | NexQuest",
+  "meta_description": "Census M3 durable goods orders joined with BLS QCEW NAICS 31-33 and May 2023-2025 OEWS pay across 5 quality, Lean, Six Sigma, and EHS roles.",
+  "dek": "U.S. durable goods new orders (Census M3 / FRED DGORDER) climbed +20.03% from 2021 to 2025. Across 38 eligible states, manufacturing averages 28.25 workers per IE and IE Tech, while Health & Safety Engineers (17-2111) fell -4.71% with +5.07% real median wage growth.",
+  "sector": "Manufacturing",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "data_vintage": "FRED DGORDER (2021-Nov 2026) + BLS QCEW 31-33 (2025) + OEWS/CPI-U (May 2023 baseline-2025)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "spatial_coverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "sources": [
+    {
+      "id": "fred-dgorder",
+      "name": "Census M3 / FRED DGORDER (Durable Goods New Orders)",
+      "url": "https://fred.stlouisfed.org/series/DGORDER",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2021 to Nov 2026 (SA, USD millions)"
+    },
+    {
+      "id": "bls-qcew-31-33",
+      "name": "BLS QCEW Private NAICS 31-33 Manufacturing (2023 baseline & 2025)",
+      "url": "https://www.bls.gov/cew/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "2023 baseline and 2025 annual averages"
+    },
+    {
+      "id": "bls-oews-cpi",
+      "name": "BLS OEWS (May 2023 baseline & May 2025, 5 SOCs) + CPI-U CUUR0000SA0",
+      "url": "https://www.bls.gov/oes/",
+      "retrieved_date": "2026-12-23",
+      "source_class": "public_government_record",
+      "vintage": "May 2023 baseline to May 2025"
+    }
+  ],
+  "citation_allowlist": [
+    "https://fred.stlouisfed.org/series/DGORDER",
+    "https://www.bls.gov/cew/",
+    "https://www.bls.gov/oes/"
+  ],
+  "total_raw_rows": 51,
+  "included_rows": 38,
+  "exclusion_ledger": [
+    {
+      "reason": "below_ie_floor_or_qcew_suppressed",
+      "label": "Small-Workforce or Suppressed States (<1,000 IEs or 31-33 N)",
+      "dropped_count": 13,
+      "scope": "headline_cohort",
+      "notes": "13 jurisdictions (AK, DC, DE, HI, LA, MD, MT, ND, RI, SD, VT, WV, WY) fall below 1,000 May 2025 BLS IEs (17-2112) or suppress NAICS 31-33 employment and remain published in data.csv."
+    }
+  ],
+  "csv_file": "data.csv",
+  "csv_sha256": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+  "additional_csv_files": [
+    {
+      "path": "macro_quality_ci_reconciliation.csv",
+      "sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "label": "Download DGORDER, IPMAN & 5-SOC Quality/CI OEWS CSV"
+    }
+  ],
+  "chart_files": [
+    {
+      "filename": "chart-mfg-workers-per-ie-tech.png",
+      "path": "chart-mfg-workers-per-ie-tech.png",
+      "sha256": "6a67f1c87b1c7daec8bb47abf0f8dfc20a90f959f935f1d31c20f8079b8bf20b",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of top 10 states by manufacturing workers per Industrial Engineer plus IE Tech, led by Arkansas (77.92), Nebraska (73.35), and Mississippi (56.64).",
+      "caption": "Figure 1. Top 10 of 38 eligible states (>=1,000 May 2025 BLS IEs, disclosed NAICS 31-33) by manufacturing workers per resident IE + IE Tech (cohort average: 28.25).",
+      "chart_data_spec": {
+        "csv_file": "data.csv",
+        "label_column": "state_name",
+        "value_column": "mfg_workers_per_ie_tech",
+        "secondary_value_column": "ie_plus_tech_emp_2025",
+        "series": [
+          {
+            "label": "Arkansas",
+            "row_key": "Arkansas",
+            "value": 77.92,
+            "secondary_value": 2040
+          },
+          {
+            "label": "Nebraska",
+            "row_key": "Nebraska",
+            "value": 73.35,
+            "secondary_value": 1400
+          },
+          {
+            "label": "Mississippi",
+            "row_key": "Mississippi",
+            "value": 56.64,
+            "secondary_value": 2450
+          },
+          {
+            "label": "Iowa",
+            "row_key": "Iowa",
+            "value": 50.22,
+            "secondary_value": 4310
+          },
+          {
+            "label": "Oklahoma",
+            "row_key": "Oklahoma",
+            "value": 48.32,
+            "secondary_value": 2920
+          },
+          {
+            "label": "Idaho",
+            "row_key": "Idaho",
+            "value": 45.58,
+            "secondary_value": 1630
+          },
+          {
+            "label": "Missouri",
+            "row_key": "Missouri",
+            "value": 44.81,
+            "secondary_value": 6290
+          },
+          {
+            "label": "Kansas",
+            "row_key": "Kansas",
+            "value": 43.26,
+            "secondary_value": 4020
+          },
+          {
+            "label": "Georgia",
+            "row_key": "Georgia",
+            "value": 39.43,
+            "secondary_value": 10780
+          },
+          {
+            "label": "Maine",
+            "row_key": "Maine",
+            "value": 38.07,
+            "secondary_value": 1340
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-dgorder-2021-2026.png",
+      "path": "chart-dgorder-2021-2026.png",
+      "sha256": "9b12fd62527892d02afd8b7987c71ce17f8823d89b882d7ec288f71f50b1f4ad",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Horizontal bar chart of FRED DGORDER durable goods new orders from 2021 through 2025 and 2026 Jan-Nov partial average (334,982.55 million USD per month).",
+      "caption": "Figure 2. Census M3 / FRED DGORDER durable goods new orders (monthly SA average, USD millions), rising +20.03% from 2021 (259,303.33) to 2025 (311,249.00).",
+      "chart_data_spec": {
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "value_num",
+        "series": [
+          {
+            "label": "2021 DGORDER Annual Avg",
+            "row_key": "2021 DGORDER Annual Avg",
+            "value": 259303.33
+          },
+          {
+            "label": "2022 DGORDER Annual Avg",
+            "row_key": "2022 DGORDER Annual Avg",
+            "value": 282246.42
+          },
+          {
+            "label": "2023 DGORDER Annual Avg",
+            "row_key": "2023 DGORDER Annual Avg",
+            "value": 292682.33
+          },
+          {
+            "label": "2024 DGORDER Annual Avg",
+            "row_key": "2024 DGORDER Annual Avg",
+            "value": 287781.92
+          },
+          {
+            "label": "2025 DGORDER Annual Avg",
+            "row_key": "2025 DGORDER Annual Avg",
+            "value": 311249.0
+          },
+          {
+            "label": "2026 DGORDER (Jan-Nov, Partial)",
+            "row_key": "2026 DGORDER (Jan-Nov, Partial)",
+            "value": 334982.55
+          }
+        ]
+      }
+    },
+    {
+      "filename": "chart-quality-ci-pay-spread.png",
+      "path": "chart-quality-ci-pay-spread.png",
+      "sha256": "71c1106d15179a3c6f792dc8774fd4b7b75394f47a5040cc7e1029d58418085b",
+      "width": 2400,
+      "height": 1350,
+      "alt": "Grouped bar chart of May 2025 median and p90 wages across Health & Safety Engineers ($115,160 / $171,250), Industrial Engineers ($102,440 / $159,860), Management Analysts ($101,860 / $171,640), Industrial Eng Techs ($66,120 / $99,150), and Inspectors & Testers ($48,570 / $77,860).",
+      "caption": "Figure 3. May 2025 BLS OEWS national straight-time gross annual wages (median vs. 90th percentile) across 5 quality, continuous improvement, EHS, and inspection occupations.",
+      "chart_data_spec": {
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "label_column": "label",
+        "value_column": "median_2025",
+        "secondary_value_column": "p90_2025",
+        "series": [
+          {
+            "label": "Health & Safety Engineers",
+            "row_key": "Health & Safety Engineers",
+            "value": 115160.0,
+            "secondary_value": 171250.0
+          },
+          {
+            "label": "Industrial Engineers",
+            "row_key": "Industrial Engineers",
+            "value": 102440.0,
+            "secondary_value": 159860.0
+          },
+          {
+            "label": "Management Analysts",
+            "row_key": "Management Analysts",
+            "value": 101860.0,
+            "secondary_value": 171640.0
+          },
+          {
+            "label": "Industrial Eng Techs",
+            "row_key": "Industrial Eng Techs",
+            "value": 66120.0,
+            "secondary_value": 99150.0
+          },
+          {
+            "label": "Inspectors & Testers",
+            "row_key": "Inspectors & Testers",
+            "value": 48570.0,
+            "secondary_value": 77860.0
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "dgorder_21_25_chg_pct",
+      "label": "Durable Goods New Orders Growth (2021-2025)",
+      "value": 20.0328,
+      "formatted": "+20.03%",
+      "format_spec": "signed_pct_2",
+      "numerator": 51945.67,
+      "denominator": 259303.33,
+      "sample_n": null,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "FRED DGORDER durable goods orders 2021-2025",
+      "formula": "(DGORDER_2025 - DGORDER_2021) / DGORDER_2021",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": [
+        "chart-dgorder-2021-2026.png"
+      ]
+    },
+    {
+      "id": "qcew_31_33_emp_2025",
+      "label": "QCEW 31-33 Disclosed Mfg Emp (2025)",
+      "value": 12289168,
+      "formatted": "12,289,168",
+      "format_spec": "int",
+      "numerator": 12289168,
+      "denominator": 1,
+      "sample_n": 45,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "BLS QCEW private NAICS 31-33 disclosed employment",
+      "formula": "sum(qcew_31_33_emp_2025)",
+      "csv_file": "data.csv",
+      "csv_sha256": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+      "chart_files": []
+    },
+    {
+      "id": "cohort_mfg_per_ie_tech",
+      "label": "38-State Mfg Workers per IE/IE Tech",
+      "value": 28.25,
+      "formatted": "28.25",
+      "format_spec": "float2",
+      "numerator": 12057723,
+      "denominator": 426880,
+      "sample_n": 38,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "38 eligible states manufacturing workers per IE and tech",
+      "formula": "sum(qcew_31_33_emp_2025) / sum(ie_plus_tech_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+      "chart_files": [
+        "chart-mfg-workers-per-ie-tech.png"
+      ]
+    },
+    {
+      "id": "cohort_mfg_per_inspector",
+      "label": "38-State Mfg Workers per Inspector",
+      "value": 21.05,
+      "formatted": "21.05",
+      "format_spec": "float2",
+      "numerator": 12057723,
+      "denominator": 572770,
+      "sample_n": 38,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "38 eligible states manufacturing workers per inspector",
+      "formula": "sum(qcew_31_33_emp_2025) / sum(soc_51_9061_emp_2025) [eligible]",
+      "csv_file": "data.csv",
+      "csv_sha256": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2111_emp_chg_pct",
+      "label": "Health & Safety Engineers Emp (May 2023 baseline to 2025)",
+      "value": -4.709,
+      "formatted": "-4.71%",
+      "format_spec": "signed_pct_2",
+      "numerator": -1060,
+      "denominator": 22510,
+      "sample_n": 21450,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Safety engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2111",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2111_real_wage_chg_pct",
+      "label": "Health & Safety Engineers Real Wage (May 2023 baseline to 2025)",
+      "value": 5.0718,
+      "formatted": "+5.07%",
+      "format_spec": "signed_pct_2",
+      "numerator": 5258.92,
+      "denominator": 103690,
+      "sample_n": 21450,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Safety engineers median wage real CPI-U change",
+      "formula": "deflate_real(SOC 17-2111 via CPI-U)",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "label": "Industrial Engineers Emp (May 2023 baseline to 2025)",
+      "value": 9.8747,
+      "formatted": "+9.87%",
+      "format_spec": "signed_pct_2",
+      "numerator": 32870,
+      "denominator": 332870,
+      "sample_n": 365740,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Industrial engineers OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-2112",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "soc_13_1111_emp_chg_pct",
+      "label": "Management Analysts Emp (May 2023 baseline to 2025)",
+      "value": 7.1754,
+      "formatted": "+7.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 60140,
+      "denominator": 838140,
+      "sample_n": 898280,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Management analysts all-industry OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 13-1111",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "soc_17_3026_emp_chg_pct",
+      "label": "Industrial Eng Techs Emp (May 2023 baseline to 2025)",
+      "value": 3.4922,
+      "formatted": "+3.49%",
+      "format_spec": "signed_pct_2",
+      "numerator": 2550,
+      "denominator": 73020,
+      "sample_n": 75570,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Industrial technicians OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 17-3026",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "soc_51_9061_emp_chg_pct",
+      "label": "Inspectors & Testers Emp (May 2023 baseline to 2025)",
+      "value": 2.1792,
+      "formatted": "+2.18%",
+      "format_spec": "signed_pct_2",
+      "numerator": 12740,
+      "denominator": 584630,
+      "sample_n": 597370,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "Inspectors OEWS employment May 2023-2025",
+      "formula": "100 * (count_2025 - count_2023) / count_2023 for SOC 51-9061",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "label": "BLS CPI-U Inflation (May 2023 baseline to May 2025)",
+      "value": 5.7009,
+      "formatted": "+5.70%",
+      "format_spec": "signed_pct_2",
+      "numerator": 17.338,
+      "denominator": 304.127,
+      "sample_n": 24,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "CPI-U CUUR0000SA0 index May 2023 (304.127) to May 2025 (321.465)",
+      "formula": "100 * (CPI_May2025 - CPI_May2023) / CPI_May2023",
+      "csv_file": "macro_quality_ci_reconciliation.csv",
+      "csv_sha256": "982527fd9ce9b16337011d267e00dff7d78bf74149f3deb7fdffd3ffe12eeb19",
+      "chart_files": []
+    },
+    {
+      "id": "major_cohort_state_count",
+      "label": "Eligible States (>=1,000 IEs, Disclosed 31-33)",
+      "value": 38,
+      "formatted": "38",
+      "format_spec": "int",
+      "numerator": 38,
+      "denominator": 51,
+      "sample_n": 51,
+      "min_n_threshold": 20,
+      "headline_eligible": true,
+      "scope_level": "headline",
+      "denominator_scope": "States with >=1,000 May 2025 BLS Industrial Engineers (17-2112) and disclosed 31-33 emp",
+      "formula": "count(eligibility_flag == 'true')",
+      "csv_file": "data.csv",
+      "csv_sha256": "b15bce238a87f718782677980c9c5f0376dd43df9f212f9ffa5f89cbb4c639cc",
+      "chart_files": []
+    }
+  ],
+  "historical_baselines": [
+    "2021",
+    "2023"
+  ],
+  "keywords": [
+    "quality engineering pay",
+    "continuous improvement Six Sigma",
+    "FRED DGORDER durable goods",
+    "industrial engineers 17-2112",
+    "health safety engineers 17-2111",
+    "inspectors testers 51-9061"
+  ],
+  "measurement_technique": "Public-record cross-join of Census M3 / FRED DGORDER durable goods new orders, BLS QCEW private NAICS 31-33 manufacturing employment, and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated wages across 5 quality, CI, EHS, and inspection SOCs.",
+  "variable_measured": [
+    "FRED DGORDER Durable Goods New Orders (SA, USD millions)",
+    "BLS QCEW Private NAICS 31-33 Manufacturing Workers per IE/IE Tech and per Inspector",
+    "May 2023 baseline to May 2025 BLS OEWS Employment and Real Median Wages (5 SOCs)"
+  ],
+  "recompute_spec": [
+    {
+      "id": "dgorder_21_25_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "DGORDER_2025"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "value_num",
+        "where": {
+          "key": "DGORDER_2021"
+        }
+      }
+    },
+    {
+      "id": "qcew_31_33_emp_2025",
+      "op": "sum",
+      "csv_file": "data.csv",
+      "column": "qcew_31_33_emp_2025"
+    },
+    {
+      "id": "major_cohort_state_count",
+      "op": "count",
+      "csv_file": "data.csv",
+      "where": {
+        "eligibility_flag": "true"
+      }
+    },
+    {
+      "id": "cohort_mfg_per_ie_tech",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_31_33_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "ie_plus_tech_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "cohort_mfg_per_inspector",
+      "op": "ratio",
+      "numerator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "qcew_31_33_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      },
+      "denominator_spec": {
+        "op": "sum_filter",
+        "csv_file": "data.csv",
+        "column": "soc_51_9061_emp_2025",
+        "where": {
+          "eligibility_flag": "true"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2111_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2111"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2111"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2111_real_wage_chg_pct",
+      "op": "deflate_real",
+      "nominal_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "SOC_17_2111"
+        }
+      },
+      "nominal_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "SOC_17_2111"
+        }
+      },
+      "deflator_start_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "deflator_end_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    },
+    {
+      "id": "soc_17_2112_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_2112"
+        }
+      }
+    },
+    {
+      "id": "soc_13_1111_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_13_1111"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_13_1111"
+        }
+      }
+    },
+    {
+      "id": "soc_17_3026_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_17_3026"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_17_3026"
+        }
+      }
+    },
+    {
+      "id": "soc_51_9061_emp_chg_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2025",
+        "where": {
+          "key": "SOC_51_9061"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "count_2023",
+        "where": {
+          "key": "SOC_51_9061"
+        }
+      }
+    },
+    {
+      "id": "cpi_u_change_pct",
+      "op": "pct_delta",
+      "a_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2025",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      },
+      "b_spec": {
+        "op": "sum_filter",
+        "csv_file": "macro_quality_ci_reconciliation.csv",
+        "column": "median_2023",
+        "where": {
+          "key": "CPI_U_MAY"
+        }
+      }
+    }
+  ],
+  "concentration_checks": [
+    {
+      "dimension": "state",
+      "scope": "qcew_31_33_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "qcew_31_33_emp_2025"
+    },
+    {
+      "dimension": "state",
+      "scope": "soc_17_2112_emp_2025",
+      "csv_file": "data.csv",
+      "entity_column": "state_name",
+      "count_column": "soc_17_2112_emp_2025"
+    }
+  ],
+  "methodology_caveats": [
+    {
+      "dimension": "qcew_suppression",
+      "entity": "BLS QCEW NAICS 31-33 Suppression",
+      "note": "Private NAICS 31-33 suppresses employment ('N') in 6 states (AK, DC, HI, LA, MD, WY) in 2025. Suppressed cells stay blank in data.csv rather than zero."
+    },
+    {
+      "dimension": "bls_scope_and_rse",
+      "entity": "BLS OEWS All-Industry Scope & relative standard error",
+      "note": "BLS OEWS measures all-industry occupation employment and straight-time gross annual wages (excluding overtime, bonuses, equity, per diem, relocation, and benefits). Management Analysts (SOC 13-1111) serves as an all-industry consulting and Six Sigma/CI proxy rather than manufacturing-only roles. Health & Safety Engineers (SOC 17-2111) exceed EMP_PRSE 30 relative standard error in 6 states (AK (39.0%), DC (35.0%), HI (45.6%), MA (35.5%), ME (37.6%), MO (37.9%)) and are unpublished in 4 states."
+    },
+    {
+      "dimension": "rolling_panels",
+      "entity": "BLS Rolling Semi-Annual Panels",
+      "note": "May 2023 baseline and May 2025 BLS state releases share 2 of 6 rolling semi-annual panels; shifts exceeding one-third or exact carryovers are flagged in rolling_panel_flag."
+    }
+  ],
+  "pinned_snapshot_utc": "2026-12-24T00:54:47Z",
+  "query_kit": [
+    {
+      "path": "reproducible_queries.json",
+      "sha256": "0f43473fa624dfcb503f5297a4678a3b6e92b7a5576a6e73a68cc00ef9d337b1",
+      "label": "Reproducible Query Specification"
+    }
+  ],
+  "verification_brief_pdf": {
+    "filename": "us-quality-continuous-improvement-manufacturing-engineering-pay_verification_brief.pdf",
+    "path": "us-quality-continuous-improvement-manufacturing-engineering-pay_verification_brief.pdf",
+    "sha256": "1bcafc1616e79250110df8602433a10ab9091b36d10ed8a34c5f10826731cdf0",
+    "page_count": 5
+  },
+  "novelty_receipt": "novelty_receipt.json",
+  "deflation_spec": {
+    "deflator_name": "BLS CPI-U All Urban Consumers (CUUR0000SA0, NSA)",
+    "base_period": "May 2023",
+    "comparison_period": "May 2025",
+    "base_index": 304.127,
+    "comparison_index": 321.465,
+    "cumulative_inflation_pct": 5.7,
+    "recompute_op": "deflate_real",
+    "notes": "Applied exclusively to May 2023 baseline to May 2025 BLS OEWS straight-time gross median wages across 5 SOCs."
+  },
+  "panel_anomaly_disclosures": [
+    {
+      "scope": "BLS OEWS rolling semi-annual survey structure",
+      "period": "May 2023 baseline to May 2025",
+      "note": "BLS OEWS collects six semi-annual panels over three years, so May 2023 baseline and May 2025 state estimates share two overlapping panels; two-year shifts exceeding one-third or exact carryovers are flagged. SOC 13-1111 (Management Analysts) is an all-industry consulting/CI proxy rather than manufacturing-only. SOC 17-2111 (Health & Safety Engineers) exceeds EMP_PRSE 30 relative standard error in 6 states."
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 34.02,
+      "detail": "MD tot_emp: 2910->3900 (+34.02%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 37.33,
+      "detail": "ME tot_emp: 750->1030 (+37.33%)"
+    },
+    {
+      "state": "NM",
+      "state_name": "New Mexico",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 42.5,
+      "detail": "NM tot_emp: 800->1140 (+42.50%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 60.2,
+      "detail": "NV tot_emp: 980->1570 (+60.20%)"
+    },
+    {
+      "state": "OR",
+      "state_name": "Oregon",
+      "soc_code": "17-2112",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 43.1,
+      "detail": "OR tot_emp: 4060->5810 (+43.10%)"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "soc_code": "17-2112",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "WY tot_emp=240 unchanged 2023->2025"
+    },
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -35.0,
+      "detail": "AR tot_emp: 200->130 (-35.00%)"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 145.45,
+      "detail": "CT tot_emp: 110->270 (+145.45%)"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -41.67,
+      "detail": "FL tot_emp: 1320->770 (-41.67%)"
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -43.55,
+      "detail": "GA tot_emp: 620->350 (-43.55%)"
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 75.0,
+      "detail": "HI tot_emp: 40->70 (+75.00%)"
+    },
+    {
+      "state": "IA",
+      "state_name": "Iowa",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 64.29,
+      "detail": "IA tot_emp: 140->230 (+64.29%)"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 177.78,
+      "detail": "ID tot_emp: 90->250 (+177.78%)"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -46.43,
+      "detail": "KY tot_emp: 560->300 (-46.43%)"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "soc_code": "17-2111",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "ME tot_emp=70 unchanged 2023->2025"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -47.62,
+      "detail": "MN tot_emp: 420->220 (-47.62%)"
+    },
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 65.52,
+      "detail": "NC tot_emp: 290->480 (+65.52%)"
+    },
+    {
+      "state": "NE",
+      "state_name": "Nebraska",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "NE tot_emp: 180->90 (-50.00%)"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -48.81,
+      "detail": "NJ tot_emp: 840->430 (-48.81%)"
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -52.94,
+      "detail": "NV tot_emp: 170->80 (-52.94%)"
+    },
+    {
+      "state": "OH",
+      "state_name": "Ohio",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 41.3,
+      "detail": "OH tot_emp: 460->650 (+41.30%)"
+    },
+    {
+      "state": "PA",
+      "state_name": "Pennsylvania",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -50.0,
+      "detail": "PA tot_emp: 980->490 (-50.00%)"
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "soc_code": "17-2111",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "RI tot_emp=40 unchanged 2023->2025"
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -45.1,
+      "detail": "SC tot_emp: 510->280 (-45.10%)"
+    },
+    {
+      "state": "TN",
+      "state_name": "Tennessee",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -42.86,
+      "detail": "TN tot_emp: 420->240 (-42.86%)"
+    },
+    {
+      "state": "TX",
+      "state_name": "Texas",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": 48.45,
+      "detail": "TX tot_emp: 2910->4320 (+48.45%)"
+    },
+    {
+      "state": "VA",
+      "state_name": "Virginia",
+      "soc_code": "17-2111",
+      "kind": "exact_carryover",
+      "pct_change": 0.0,
+      "detail": "VA tot_emp=380 unchanged 2023->2025"
+    },
+    {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -54.55,
+      "detail": "WI tot_emp: 550->250 (-54.55%)"
+    },
+    {
+      "state": "WV",
+      "state_name": "West Virginia",
+      "soc_code": "17-2111",
+      "kind": "yoy_jump_or_purge",
+      "pct_change": -34.38,
+      "detail": "WV tot_emp: 320->210 (-34.38%)"
+    }
+  ],
+  "source_provenance": {
+    "public_record_only": true,
+    "source_classes": [
+      "public_government_record"
+    ]
+  },
+  "publishable": false
+}

@@ -1,0 +1,344 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "aerospace-defense-federal-awards-vs-engineering-workforce",
+  "pinned_utc": "2026-12-24T00:31:05Z",
+  "public_record_only": true,
+  "cpi_u_deflator": {
+    "series_id": "CUUR0000SA0",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "usaspending_geo_summary": {
+    "2021": {
+      "total_rows": 52,
+      "us51_total_usd": 105142977443.33,
+      "non_us51_rows": 1,
+      "non_us51_total_usd": 178325.6,
+      "non_us51_detail": [
+        {
+          "code": "PR",
+          "amount_usd": 178325.6
+        }
+      ]
+    },
+    "2022": {
+      "total_rows": 53,
+      "us51_total_usd": 115276007733.13,
+      "non_us51_rows": 2,
+      "non_us51_total_usd": 279978.33,
+      "non_us51_detail": [
+        {
+          "code": "PR",
+          "amount_usd": 255228.33
+        },
+        {
+          "code": "GU",
+          "amount_usd": 24750.0
+        }
+      ]
+    },
+    "2023": {
+      "total_rows": 53,
+      "us51_total_usd": 154123398103.97,
+      "non_us51_rows": 2,
+      "non_us51_total_usd": 6176536.91,
+      "non_us51_detail": [
+        {
+          "code": "PR",
+          "amount_usd": 381294.5
+        },
+        {
+          "code": "GU",
+          "amount_usd": 5795242.41
+        }
+      ]
+    },
+    "2024": {
+      "total_rows": 53,
+      "us51_total_usd": 135156516235.6,
+      "non_us51_rows": 2,
+      "non_us51_total_usd": 4136576.99,
+      "non_us51_detail": [
+        {
+          "code": "GU",
+          "amount_usd": 3434130.99
+        },
+        {
+          "code": "PR",
+          "amount_usd": 702446.0
+        }
+      ]
+    },
+    "2025": {
+      "total_rows": 54,
+      "us51_total_usd": 167950856801.5,
+      "non_us51_rows": 3,
+      "non_us51_total_usd": 31191761.83,
+      "non_us51_detail": [
+        {
+          "code": "PR",
+          "amount_usd": 21015633.08
+        },
+        {
+          "code": "GU",
+          "amount_usd": 5722442.71
+        },
+        {
+          "code": "BLANK",
+          "amount_usd": 4453686.04
+        }
+      ]
+    },
+    "2026": {
+      "total_rows": 54,
+      "us51_total_usd": 176869532431.95,
+      "non_us51_rows": 3,
+      "non_us51_total_usd": 49967600.04,
+      "non_us51_detail": [
+        {
+          "code": "PR",
+          "amount_usd": 49833060.22
+        },
+        {
+          "code": "GU",
+          "amount_usd": 134539.82
+        },
+        {
+          "code": "BLANK",
+          "amount_usd": 0.0
+        }
+      ]
+    }
+  },
+  "qcew_3364_suppressed_2025": [
+    "DC",
+    "HI",
+    "IA",
+    "ME",
+    "ND",
+    "RI",
+    "SD",
+    "WY"
+  ],
+  "bls_unpublished_2025_by_soc": {
+    "17-2011": [
+      "DE",
+      "ME",
+      "MT",
+      "ND",
+      "RI",
+      "SD",
+      "WV",
+      "WY"
+    ],
+    "17-2141": [],
+    "17-2112": [],
+    "51-4041": [],
+    "51-9061": []
+  },
+  "bls_high_rse_gt_30_2025_by_soc": {
+    "17-2011": [
+      [
+        "AK",
+        36.3
+      ],
+      [
+        "HI",
+        35.1
+      ],
+      [
+        "IA",
+        36.4
+      ],
+      [
+        "LA",
+        45.1
+      ],
+      [
+        "MN",
+        43.6
+      ],
+      [
+        "NE",
+        31.2
+      ],
+      [
+        "NV",
+        38.3
+      ]
+    ],
+    "17-2141": [],
+    "17-2112": [],
+    "51-4041": [],
+    "51-9061": []
+  },
+  "snapshots": [
+    {
+      "source_id": "usaspending-aero-fy2021",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:26:57Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2021.json",
+      "archive_sha256": "d57407f3d28b314793943fa4a3caf39ed9494210f6031e496908d3950f1eb096",
+      "row_count": 52,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2021; us51=$105.14B"
+    },
+    {
+      "source_id": "usaspending-aero-fy2022",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:27:08Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2022.json",
+      "archive_sha256": "5ca8cab3b4c4be28fdcdf6d7679a9cc6f391157859a08d946b60c5014a2d18a4",
+      "row_count": 53,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2022; us51=$115.28B"
+    },
+    {
+      "source_id": "usaspending-aero-fy2023",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:27:14Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2023.json",
+      "archive_sha256": "916db2e56c9d8f85ee6830f6411fcc614f72b8c7647f9c1a255ea723016a4827",
+      "row_count": 53,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2023; us51=$154.12B"
+    },
+    {
+      "source_id": "usaspending-aero-fy2024",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:27:24Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2024.json",
+      "archive_sha256": "180dd8e584965195d719dab2948c3860141017609b2d1b942a1cb2896eca7113",
+      "row_count": 53,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2024; us51=$135.16B"
+    },
+    {
+      "source_id": "usaspending-aero-fy2025",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:27:28Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2025.json",
+      "archive_sha256": "a2c51442f804145f8598d9842851dad4411504ab306fc4162cf03dbcb277614e",
+      "row_count": 54,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2025; us51=$167.95B"
+    },
+    {
+      "source_id": "usaspending-aero-fy2026",
+      "provider": "usaspending",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "retrieved_utc": "2026-12-24T00:27:36Z",
+      "calendar_type": "FY",
+      "seasonality": "ANNUAL",
+      "archive_path": "usaspending_aero_dod_nasa_fy2026.json",
+      "archive_sha256": "41e1e87b87cdaaa85bd4659f20bfcd48710d0cdee12f8abb9a53b00f7be3b03c",
+      "row_count": 54,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "DoD+NASA NAICS 3364+541715 contracts FY2026; us51=$176.87B"
+    },
+    {
+      "source_id": "bls-qcew-2025-3364",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/3364.csv",
+      "retrieved_utc": "2026-12-24T00:26:47Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_3364.csv",
+      "archive_sha256": "906730c8e3b707d7076324a7c6c38b431b0834f9095e1008c632186c7b0d93e4",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "Private NAICS 3364; suppressed N=['DC', 'HI', 'IA', 'ME', 'ND', 'RI', 'SD', 'WY']"
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 247,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 243,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    }
+  ]
+}

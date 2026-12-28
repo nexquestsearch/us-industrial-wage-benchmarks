@@ -1,0 +1,137 @@
+{
+  "schema": "nexquest-reproducible-queries/v2",
+  "study_slug": "federal-infrastructure-dollars-vs-licensed-engineers",
+  "pinned_snapshot_utc": "2026-12-17T00:53:45Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cohorts": {
+    "US51": "50 U.S. states plus District of Columbia",
+    "Clean-35": "35 states with consistent 2023-2025 NCEES resident/nonresident PE splits (excludes 11 combined-only states, CA, ID, DC, HI, NJ; IL counted P.E.-only)",
+    "Split-38": "38 jurisdictions reporting 2025 NCEES splits excluding HI and NJ (DC carries 2024 data)",
+    "Clean-24": "24 Clean-35 states with at least 3,000 resident PEs in 2025"
+  },
+  "sources": [
+    {
+      "id": "usaspending_dot_pure7_pure8",
+      "name": "USAspending.gov Federal DOT Capital Grants (Pure7 & Pure8)",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+      "assistance_listings_pure7": [
+        "20.205",
+        "20.106",
+        "20.325",
+        "20.500",
+        "20.525",
+        "20.933",
+        "20.934"
+      ],
+      "assistance_listing_pure8_addon": [
+        "20.326"
+      ],
+      "covid_defc_codes_separated": [
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "U",
+        "V"
+      ],
+      "fiscal_years": [
+        "FY2021",
+        "FY2023",
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "snapshot_utc": "2026-12-17T00:53:45Z"
+    },
+    {
+      "id": "usaspending_nondot_construction",
+      "name": "USAspending.gov Non-DOT Federal Construction Contracts",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "naics_codes": [
+        "2362",
+        "2371",
+        "2373",
+        "2379"
+      ],
+      "award_type_codes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "fiscal_years": [
+        "FY2023",
+        "FY2025",
+        "FY2026"
+      ]
+    },
+    {
+      "id": "ncees_squared",
+      "name": "NCEES Squared Professional Engineer License Rosters (55 Reporting Jurisdictions)",
+      "url": "https://ncees.org/ncees-squared/",
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    {
+      "id": "bls_oews_civil_17_2051",
+      "name": "BLS OEWS All-Industry Civil Engineers (SOC 17-2051, State & National)",
+      "url": "https://www.bls.gov/oes/tables.htm",
+      "release_windows": [
+        "May 2023",
+        "May 2025"
+      ],
+      "panel_overlap_note": "May 2023 and May 2025 OEWS releases share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "id": "fhwa_nhcci",
+      "name": "FHWA National Highway Construction Cost Index (NHCCI)",
+      "url": "https://www.fhwa.dot.gov/policy/otps/nhcci/",
+      "deflator_fy23_fy25_pct": 10.13
+    },
+    {
+      "id": "bls_ppi_cpi",
+      "name": "BLS PPI Construction for Government (WPUFD432) & CPI-U (CUUR0000SA0)",
+      "url": "https://www.bls.gov/ppi/",
+      "wpufd432_fy23_fy25_pct": 2.38,
+      "cpi_u_fy23_fy25_pct": 5.86
+    }
+  ],
+  "artifact_checksums": {
+    "data.csv": {
+      "repo_path": "launch/homepage-2026-10-15/public/resources/federal-infrastructure-dollars-vs-licensed-engineers/data.csv",
+      "sha256": "1d07fa05a69557220ff044a83e9da95854db732d54afe988888d49e1ffb10f6a"
+    },
+    "study_a_v1_1_macro_summary.csv": {
+      "repo_path": "launch/homepage-2026-10-15/public/resources/federal-infrastructure-dollars-vs-licensed-engineers/study_a_v1_1_macro_summary.csv",
+      "sha256": "745952731b7667bd0b2bffe222c68d4fcb3b6e8082c6f56fbd771252c1953826"
+    },
+    "chart-infra-per-pe.png": {
+      "repo_path": "launch/homepage-2026-10-15/public/resources/federal-infrastructure-dollars-vs-licensed-engineers/chart-infra-per-pe.png",
+      "sha256": "e02933898af28775826fa2fd0ff1ac1b8a8dbae46859de32353da7f62fb74a65"
+    },
+    "chart-stamp-dependency.png": {
+      "repo_path": "launch/homepage-2026-10-15/public/resources/federal-infrastructure-dollars-vs-licensed-engineers/chart-stamp-dependency.png",
+      "sha256": "3390786057e04131a70d23b2fbc3c66d5061170ef81d5117d19ec40c88ba9879"
+    }
+  },
+  "recomputed_checks": {
+    "row_count": 51,
+    "clean35_count": 35,
+    "split38_count": 38,
+    "majority_nonres_count": 33,
+    "clean24_count": 24,
+    "pure7_us51_fy2025_b": 86.59,
+    "pure7_us51_growth_pct": 10.54,
+    "pure7_us51_real_nhcci_pct": 0.37,
+    "pure7_c35_growth_pct": 14.76,
+    "pure7_c35_real_nhcci_pct": 4.21,
+    "ncees_c35_res_pe_growth_pct": 2.86,
+    "ncees_c35_nonres_pe_growth_pct": 9.05,
+    "pearson_r_clean35_grant_vs_nonres": 0.193,
+    "spearman_rho_clean35_grant_vs_nonres": 0.176
+  }
+}

@@ -1,0 +1,14 @@
+record_type,key,label,soc_or_series,year,value_num,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+fred_dgorder,DGORDER_2021,2021 DGORDER Annual Avg,DGORDER,2021,259303.33,12,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_dgorder,DGORDER_2022,2022 DGORDER Annual Avg,DGORDER,2022,282246.42,12,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_dgorder,DGORDER_2023,2023 DGORDER Annual Avg,DGORDER,2023,292682.33,12,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_dgorder,DGORDER_2024,2024 DGORDER Annual Avg,DGORDER,2024,287781.92,12,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_dgorder,DGORDER_2025,2025 DGORDER Annual Avg,DGORDER,2025,311249.0,12,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_dgorder,DGORDER_2026,"2026 DGORDER (Jan-Nov, Partial)",DGORDER,2026,334982.55,11,,,,,,,,0,0,0,Census M3 / FRED monthly SA USD millions; latest 2026-11-01 = 340567.0.
+fred_ipman,IPMAN_2023_2025,FRED IPMAN Manufacturing IP (2023 baseline to 2025),IPMAN,2025,100.03,99.61,100.03,0.4216,99.61,100.03,,,,0,0,0,SA index (2017=100); latest 2026-11-01 = 101.91.
+bls_national_soc,SOC_17_2111,Health & Safety Engineers,17-2111,2025,,22510,21450,-4.709,103690,115160,171250,5.7,5.0718,0,4,6,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2112,Industrial Engineers,17-2112,2025,,332870,365740,9.8747,99380,102440,159860,5.7,-2.4804,0,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_13_1111,Management Analysts,13-1111,2025,,838140,898280,7.1754,99410,101860,171640,5.7,-3.0618,1,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_3026,Industrial Eng Techs,17-3026,2025,,73020,75570,3.4922,62610,66120,99150,5.7,-0.0897,1,5,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_51_9061,Inspectors & Testers,51-9061,2025,,584630,597370,2.1792,45850,48570,77860,5.7,0.219,0,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 baseline to May 2025),CUUR0000SA0,2025,,,,,304.127,321.465,,5.7,,0,0,0,Applied exclusively to May 2023 baseline to May 2025 BLS OEWS straight-time median wages.

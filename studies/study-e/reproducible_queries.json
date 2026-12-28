@@ -1,0 +1,395 @@
+{
+  "schema": "nexquest-reproducible-query-kit/v2",
+  "study_slug": "energy-industrial-process-engineering-workforce-bottlenecks",
+  "pinned_utc": "2026-12-24T00:04:46Z",
+  "public_record_only": true,
+  "cpi_u_deflator": {
+    "series_id": "CUUR0000SA0",
+    "may_2023_index": 304.127,
+    "may_2025_index": 321.465,
+    "cpi_change_pct": 5.7009,
+    "archive_sha256": "866af6f18420dfc67777c84c68768971a0958a1584c9d763284fee45d7f5ff56"
+  },
+  "qcew_suppression_2025": {
+    "211": {
+      "suppressed_N": [
+        "AR",
+        "IA",
+        "IN",
+        "MA",
+        "MD",
+        "MO",
+        "NC",
+        "NE",
+        "NJ",
+        "SC",
+        "SD",
+        "WA"
+      ],
+      "absent": [
+        "CT",
+        "DC",
+        "DE",
+        "HI",
+        "ME",
+        "NH",
+        "OR",
+        "RI",
+        "VT",
+        "WI"
+      ]
+    },
+    "324": {
+      "suppressed_N": [
+        "HI",
+        "ND",
+        "NM",
+        "SD"
+      ],
+      "absent": [
+        "DC"
+      ]
+    },
+    "325": {
+      "suppressed_N": [],
+      "absent": []
+    },
+    "2211": {
+      "suppressed_N": [],
+      "absent": []
+    }
+  },
+  "bls_unpublished_2025_by_soc": {
+    "17-2171": [
+      "AR",
+      "AZ",
+      "CT",
+      "DC",
+      "DE",
+      "GA",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KY",
+      "MA",
+      "MD",
+      "ME",
+      "MO",
+      "MS",
+      "NC",
+      "NH",
+      "NJ",
+      "NV",
+      "NY",
+      "OR",
+      "RI",
+      "SC",
+      "SD",
+      "VA",
+      "VT",
+      "WI"
+    ],
+    "17-2041": [
+      "DC",
+      "HI",
+      "ME",
+      "SD",
+      "VT",
+      "WY"
+    ],
+    "17-2071": [],
+    "17-2141": [],
+    "17-2112": []
+  },
+  "bls_high_rse_gt_30_2025_by_soc": {
+    "17-2171": [
+      [
+        "AL",
+        38.6
+      ],
+      [
+        "CA",
+        45.5
+      ],
+      [
+        "FL",
+        47.3
+      ],
+      [
+        "MN",
+        37.5
+      ],
+      [
+        "NE",
+        43.7
+      ],
+      [
+        "TN",
+        33.6
+      ],
+      [
+        "WV",
+        39.4
+      ]
+    ],
+    "17-2041": [
+      [
+        "AZ",
+        39.2
+      ],
+      [
+        "IN",
+        31.0
+      ],
+      [
+        "MS",
+        38.3
+      ],
+      [
+        "VA",
+        34.7
+      ],
+      [
+        "WI",
+        30.7
+      ]
+    ],
+    "17-2071": [
+      [
+        "RI",
+        33.7
+      ]
+    ],
+    "17-2141": [],
+    "17-2112": []
+  },
+  "snapshots": [
+    {
+      "source_id": "eia-923-elec-gen",
+      "provider": "eia",
+      "url": "https://api.eia.gov/v2/electricity/electric-power-operational-data/data/?api_key=DEMO_KEY&frequency=annual&data[0]=generation&facets[fueltypeid][]=ALL&facets[sectorid][]=99&start=2023&end=2025&length=5000",
+      "retrieved_utc": "2026-12-23T23:59:49Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "eia_api_elec_op_2025.json",
+      "archive_sha256": "9722257838c11a18653df06377c10bffb8188206b3a2eed8f76aa3e553678785",
+      "row_count": 192,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "curl -sS \"https://api.eia.gov/v2/electricity/electric-power-operational-data/data/?api_key=DEMO_KEY&frequency=annual&data[0]=generation&facets[fueltypeid][]=ALL&facets[sectorid][]=99&start=2023&end=2025&length=5000\"",
+      "notes": "EIA-923 annual net electricity generation 2023-2025 (all sectors, all fuels, 51/51 jurisdictions)"
+    },
+    {
+      "source_id": "eia-refinery-cap1-2026",
+      "provider": "eia",
+      "url": "https://api.eia.gov/v2/petroleum/pnp/cap1/data/?api_key=DEMO_KEY&frequency=annual&data[0]=value&start=2024&end=2026&length=5000",
+      "retrieved_utc": "2026-12-23T23:59:15Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "eia_api_refinery_all.json",
+      "archive_sha256": "7b79a37a26e6a29d26d6d1df7f1083608f2d97454cbca9fe8035518349018d9e",
+      "row_count": 6027,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "2-page paginated fetch (5,000 + 1027 = 6027/6027); pg2 sha256=2850c13c56e992e0..."
+    },
+    {
+      "source_id": "eia-seds-2024",
+      "provider": "eia",
+      "url": "https://api.eia.gov/v2/seds/data/?api_key=DEMO_KEY&frequency=annual&data[0]=value&facets[seriesId][]=TEPRB&facets[seriesId][]=TEICB&start=2021&end=2026&length=5000",
+      "retrieved_utc": "2026-12-23T23:59:02Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "eia_api_seds_teprb.json",
+      "archive_sha256": "896eb295a3b328057903f33fbc24c6c1428a7dd88f233d08e2efffaec5f7d7a2",
+      "row_count": 424,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "EIA SEDS TEPRB (total energy production) & TEICB (industrial consumption) through 2024, 51/51 jurisdictions"
+    },
+    {
+      "source_id": "bls-oews-state-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+      "retrieved_utc": "2026-12-10T21:09:11Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25st.zip",
+      "archive_sha256": "74d5be0e1df865517d22dc3bd1fc3a8af5f6f9e3052a2163143021505d8e04c6",
+      "row_count": 220,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-state-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23st.zip",
+      "retrieved_utc": "2026-12-17T04:03:03Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23st.zip",
+      "archive_sha256": "e76daf090fc4ea8bd2061839dcc151b7fbee7007d9f602cfd1645a2261e9d887",
+      "row_count": 223,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (state); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2025",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm25nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:26Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm25nat.zip",
+      "archive_sha256": "b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2025 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-oews-national-may-2023",
+      "provider": "bls",
+      "url": "https://www.bls.gov/oes/special-requests/oesm23nat.zip",
+      "retrieved_utc": "2026-12-17T04:06:25Z",
+      "calendar_type": "CY",
+      "seasonality": "NSA",
+      "archive_path": "oesm23nat.zip",
+      "archive_sha256": "8ce5e8277c3ba68a19f468fec9b4da21170593d5ad9693a813f1afc04c80efa2",
+      "row_count": 5,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "May 2023 BLS OEWS (national); preserves EMP_PRSE/MEAN_PRSE and separates '#' top-code (>=239200) from '*' suppressed cells. Cross-year May 2023->May 2025 comparisons share 2 of 6 rolling semi-annual panels."
+    },
+    {
+      "source_id": "bls-qcew-2023-211",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2023/a/industry/211.csv",
+      "retrieved_utc": "2026-12-23T23:58:25Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2023_211.csv",
+      "archive_sha256": "a09bcb70f19ec43d87eed1fa267f46d30b316555517b7506a63defc32d08915f",
+      "row_count": 42,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2023 private NAICS 211; suppressed N=['IA', 'MA', 'NC', 'NJ', 'SD', 'WA', 'WI']"
+    },
+    {
+      "source_id": "bls-qcew-2025-211",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/211.csv",
+      "retrieved_utc": "2026-12-23T23:58:23Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_211.csv",
+      "archive_sha256": "489cf81dae448846d0f3629f321f17ff71cfe1f886cca834070edab23ce184b2",
+      "row_count": 41,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2025 private NAICS 211; suppressed N=['AR', 'IA', 'IN', 'MA', 'MD', 'MO', 'NC', 'NE', 'NJ', 'SC', 'SD', 'WA']"
+    },
+    {
+      "source_id": "bls-qcew-2023-324",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2023/a/industry/324.csv",
+      "retrieved_utc": "2026-12-23T23:58:25Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2023_324.csv",
+      "archive_sha256": "6342c5b6c14dc898db579542fbf927cffee5890c50e5ded55f4c741163a0ae98",
+      "row_count": 50,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2023 private NAICS 324; suppressed N=['HI', 'ND', 'RI', 'SD', 'WY']"
+    },
+    {
+      "source_id": "bls-qcew-2025-324",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/324.csv",
+      "retrieved_utc": "2026-12-23T23:58:24Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_324.csv",
+      "archive_sha256": "5de7f53e3d63a7f456280a8928f5c55d177187b2a8883672db94d2f5841386cf",
+      "row_count": 50,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2025 private NAICS 324; suppressed N=['HI', 'ND', 'NM', 'SD']"
+    },
+    {
+      "source_id": "bls-qcew-2023-325",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2023/a/industry/325.csv",
+      "retrieved_utc": "2026-12-23T23:58:25Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2023_325.csv",
+      "archive_sha256": "c789ffb7f58feb210f884cd9d3973eaaa6c506e941c1a9aa92d653079587a01f",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2023 private NAICS 325; suppressed N=[]"
+    },
+    {
+      "source_id": "bls-qcew-2025-325",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/325.csv",
+      "retrieved_utc": "2026-12-23T23:58:24Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_325.csv",
+      "archive_sha256": "16484401f01d57b4cdaa539ffeebc8dee83fc361198ac08e7657ff433117848c",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2025 private NAICS 325; suppressed N=[]"
+    },
+    {
+      "source_id": "bls-qcew-2023-2211",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2023/a/industry/2211.csv",
+      "retrieved_utc": "2026-12-23T23:58:26Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2023_2211.csv",
+      "archive_sha256": "27d4bc51fd2b42ebe4cc69626ffdf7006132a09bc1b0e378b0add3316eb236c6",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2023 private NAICS 2211; suppressed N=[]"
+    },
+    {
+      "source_id": "bls-qcew-2025-2211",
+      "provider": "bls_qcew",
+      "url": "https://data.bls.gov/cew/data/api/2025/a/industry/2211.csv",
+      "retrieved_utc": "2026-12-23T23:58:24Z",
+      "calendar_type": "CY",
+      "seasonality": "ANNUAL",
+      "archive_path": "qcew_2025_2211.csv",
+      "archive_sha256": "4b579d88bfe529f78cb0d5da7aa131a9ed1d32eacdecb0c1225b23c7a247a6e3",
+      "row_count": 51,
+      "pagination_exhausted": true,
+      "query_payload": {},
+      "curl_command": "",
+      "notes": "QCEW 2025 private NAICS 2211; suppressed N=[]"
+    }
+  ]
+}

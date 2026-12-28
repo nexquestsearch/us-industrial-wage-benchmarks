@@ -1,0 +1,181 @@
+{
+  "schema": "nexquest-novelty-receipt/v2",
+  "study_slug": "us-quality-continuous-improvement-manufacturing-engineering-pay",
+  "topic_title": "U.S. Quality, Inspection, and Continuous Improvement Manufacturing Engineering Pay and Density by State",
+  "sector": "Manufacturing",
+  "checked_utc": "2026-12-24T00:52:46Z",
+  "search_backend": "google_news_rss",
+  "queries": [
+    "manufacturing quality engineer workforce shortage 2025 2026",
+    "industrial engineer salary demand BLS manufacturing",
+    "Lean Six Sigma continuous improvement hiring manufacturing"
+  ],
+  "successful_queries": 3,
+  "query_errors": [],
+  "distinctive_join_terms": [
+    "BLS QCEW NAICS 31-33 manufacturing employment state",
+    "FRED DGORDER durable goods new orders Census M3",
+    "May 2025 BLS OEWS 17-2112 13-1111 51-9061 17-3026 17-2111",
+    "BLS CPI-U CUUR0000SA0 constant dollar wages"
+  ],
+  "duplicate_threshold": 0.62,
+  "prior_art_checked_count": 36,
+  "max_overlap_score": 0.12,
+  "duplicate_matches": [],
+  "prior_art_sample": [
+    {
+      "query": "Lean Six Sigma continuous improvement hiring manufacturing",
+      "title": "Nearly Two Million Manufacturing Jobs May Remain Unfilled due to Skill Gaps - Quality Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenI3UDNLeU9GVmRVbTBQRVNNMVpnUHl6RW50dDdZWWEtRmI2aGdueDhLNjRqZXlsVmxqWGp4WjBvR0syeXhWLWYxRVhWNjBkSXNONVIyb3JaQmNQOFlJVncxRTRvZmNrWFF6RUttUk1lc2pGblhNaDdHTE1hMkVZZXUyNnpuNFBlY2N0T2NSeTNVdU5KdktKRGoxdmFsSVJZaS1BbnN4VjY0dTM1WEdseDA0RnBjdkJE?oc=5",
+      "source": "Quality Magazine",
+      "published": "Mon, 21 Oct 2024 07:00:00 GMT",
+      "overlap_score": 0.12,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial engineer salary demand BLS manufacturing",
+      "title": "Producing the goods of the future: Job opportunities in manufacturing : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Z1IzMjJydy11R3RRQVdJM1BlTXg4M2xfSWNUVDFuVmY3YU1SMjJlVWNqZGUxWk1ORWJGUWk1TXZGeEcwdWF3MzZHUnlIRXBtcHBXN29Xd1o4dkVWMTR2VVBYdWVVcnhDMHk5MHdVX0dTdw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Tue, 26 May 2026 16:37:00 GMT",
+      "overlap_score": 0.08,
+      "matched_join_anchors": 2,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial engineer salary demand BLS manufacturing",
+      "title": "Engineers: Employment, pay, and outlook : Career Outlook - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZ2U4cHNjbk83SHcyUFVZdVIzWGdFRHJ0VHZpRnIyR1N6YVVfNXNIMjJTTTdJc2duVk1YeExZeU5YMlhXVmVUS29zMVpBUVk2bEJwM3lOZHQ0R1Z4c25CUTV4QzJsZFEySkNMQw?oc=5",
+      "source": "Bureau of Labor Statistics (.gov)",
+      "published": "Thu, 22 Feb 2018 21:07:00 GMT",
+      "overlap_score": 0.08,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "Lean Six Sigma continuous improvement hiring manufacturing",
+      "title": "\ud83c\udfed Tucson Manufacturing Jobs with Multiple Hands-On Engineering Roles - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaWNYVzhReDlueDllbEljWTluSUZBWUQ4QzNwd1lYdFltcllib1BpdU5TRnJaZEcydnBFNmdEMTB3UmhIeUlaV1VzWldvQ0pJQ3FIUFA4SlhhdlE3bG9FcnJUTkxpR3NfajJJX3hwNTNPaXRVcEdGY0hSczRFbWh1WW1yem1PZklSTFkxT1d2M1RmMGQ2LTFBdGV6ZFU0YUNJN29iUkFOemowRUl4elV6S2otd2hKV1ZYX2xELUNLaXZXX1FHQlpTR0hlQXQwSXVCeVhGaA?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "Sat, 12 Dec 2026 21:58:10 GMT",
+      "overlap_score": 0.08,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "Lean Six Sigma continuous improvement hiring manufacturing",
+      "title": "10 manufacturing skills companies are hiring for most in 2026 - Manufacturing Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWlna3IzRFBPcGFjWGFBcFpTQm9KMUF3MlNiZUJQRUt3c1N6RGt4d21ScS1XREE4WEhjRkVPYkJLNndGWVdkTV9FcjlJT2xHOFFoclhtNjN5VVEwbGpxWVB1cDAzQ3o5MzlrS2d6UklfN2FsNXBqVUJ2ajZCaHdBYnE2REM1d2llT1dFZkFMRjdMS1FVcVBlckFibHhtb3g3?oc=5",
+      "source": "Manufacturing Today",
+      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "Lean Six Sigma continuous improvement hiring manufacturing",
+      "title": "19 Companies Hiring Manufacturing Engineers - Built In",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ITFROU2xSandNT1B2VnhiYTB5M1hBNGJLV1NseWNWS0o0YnlJNExGdUZaZUhEY0VDd0hCUU5PS0FxT1lzNkF6dk5UQXdORV9yWFlDajFwQW9CckUxLUV6ajliMGpnTmFXeW1rYmNfZ211dFpKNWgwNA?oc=5",
+      "source": "Built In",
+      "published": "Thu, 30 Apr 2026 15:09:53 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "2027 Manufacturing Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "Aircraft Manufacturing Market Size, Share and Forecast 2034 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHo4OUwtd3hidXozeGoyUE5IOXRkVFNlRHE4ZEdCMDc3WHp4bHZuOW1ZOEhhNVltZTR3bmJhVHY4bGJ6ZkRUSGVnUTNudUFuMGNrb05ScHVUTFhzSXBwU0VsNG5jOXZvVFMzMWloOUsyaTZocnpCbndfZWl3RXZPdDFn?oc=5",
+      "source": "Fortune Business Insights",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "Canada wants to rebuild its manufacturing sector, but it\u2019s losing the immigrant workers it needs - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXNzVW9mZkhZMlIwUUN0OHVqcG94SFVxeDFhMDhuQ2xoY3k2d01pdU83cms0TVZRS2o3bFFPR0dmQURKbjZ6NkR1Y0lhYlM4cEdNUUotLW0yQm5JYnJTd2lFMHZhLVU5cUxzcjliQ29qYXVnN3VCbDNncWxSejhBSmYwdGs4ZVVhNWp6RjNGcU5QZWJkaGxZYUVmWjZQMkhzV0lNa1hEQ2ZNcTdLdGZMNE5hWHdNTGpKNy1QV3BKM0czb0ZtT0xBaQ?oc=5",
+      "source": "The Conversation",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "Manufacturing workforce challenges in a changing sector - Kelly Services",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWprTXJVdmVVY0poQmpZUVduMUFIUWlaSm0wMUZjelFtX2JUSUJ0ZFJJZzdaMUZMWkpjdnlwVFI3dTRaSFJvU1ZfMWFWWHhoNkZsa2hObEQxWFNFeHgzQlJBcXRCbDBGMndUZDBpVHczRTdYX1M4U3JGY1RCVU5FZWt4M3JfTURqZkJya3p5cEdxd3U1Tmp1d0hCONIBqwFBVV95cUxQaTJ0QmlGWkk4dk03ZTk1OXFrNFdfZmtTbVhLYkM3UVhJYTM2ek5LYVk3eG5HdUhscjEzRGdEZVU3bjhiRXBsZXYta2wydEVCaEowUUxMU2drX3gtdGtZdFJRLXBpSUJEVVN0eVdrcWdtZGhyZmpraWU1Q0hnY1QtLUNiVDBxZjdxay15ZTdUcUNwc01wQjhkMGpqTFZlV0xUUHVTSkwxYXg1ZlU?oc=5",
+      "source": "Kelly Services",
+      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "U.S. Manufacturing Reaches Record $2.91 Trillion as Workforce Gap Threatens Next Decade of Growth - Automation.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemhDa293bXZvRHYyNkFfYWxmMDlKZVRnLUFCaE01WE1kLU9WQ3pROFdKY2N5ZVBpelg4dDllUWI1b0gtUGJiOEtQYmo5dW85ektQbUNacXhQWUZnZGJnYkE1aDJfaFZvV25JVk54d3BEVWZzNWN5SGluT2V4bVhzMm5KTjhmcWh4a2RxV3hpMmJqTGFTdWNZdlY4S3pKdjlNeTB4STc3R1JIY0l6QWhvZU0wQVM4UQ?oc=5",
+      "source": "Automation.com",
+      "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "Lean Six Sigma continuous improvement hiring manufacturing",
+      "title": "\ud83c\udfed Newark, DE Manufacturing: Several Skilled Roles Now Hiring - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnBVZENadjc1TXVpMlk5S2VLT1RxRi1nTDVMNUJ4WDFxejREWDJPS1g3bmIxdG9HVzlpb1VZcE9RZ09qc25BTGdHSlY4THBUaGt2LV85UlFFSXIybmRnSTM4YWlHV01hdm0zcVRGMzgtcHNyZURkdVU1alk1bTY0RTAxam5WNkxadkhnUzJ4NXdvMUswcG5QQzdENF9tTUxNNGNlT2NyV0NTYmc4cjFjQWc3Tmh3S3d6OHRuMEtDbW05VjZjN1pv?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "Fri, 04 Dec 2026 15:16:13 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 1,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial engineer salary demand BLS manufacturing",
+      "title": "10 Highest-Paying Engineering Jobs in the US - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CTXRqSWJRbjFKYWllejFWNEFFM3lKU1lBT2poY0pCbElmZTU3dHJaUlZzY0hTRnJ2bnV3UnZKQTZPVG1wNGQ0bG0yOWVjWGg1eHhzV3ZHVndVcEJKbVpqYllWNjZ2VGhaazZrMHJsTjVVeDA?oc=5",
+      "source": "Coursera",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "manufacturing quality engineer workforce shortage 2025 2026",
+      "title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+      "source": "Deloitte",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    },
+    {
+      "query": "industrial engineer salary demand BLS manufacturing",
+      "title": "Highest-Paying Engineering Jobs in 2027: Top 10 by Salary - Simplilearn.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04WkVueTBld1kxTHFQck5xZW92LV9EWDg1dXdyTUtFMXV3dTBzSFhhWHNqaTZGWWZwWU9yRzNudTRYbHpPLS02cUFiSVJidlBHTTFGMDhlaXpCazBRTHJpMVlscUxXTXJTZHFFVWNvdGY4d3hSM1E?oc=5",
+      "source": "Simplilearn.com",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "overlap_score": 0.04,
+      "matched_join_anchors": 0,
+      "total_join_anchors": 4
+    }
+  ],
+  "differentiation_rationale": "Cross-joins BLS QCEW private NAICS 31-33 manufacturing establishments and employment (2023 baseline and 2025), Census M3 / FRED DGORDER durable goods new orders (2021 to 2026), and May 2023 baseline to May 2025 BLS OEWS employment and CPI-U deflated straight-time wages across SOC 17-2112, 13-1111, 51-9061, 17-3026, and 17-2111.",
+  "verdict": "NOVEL",
+  "passed": true,
+  "receipt_sha256": "975fde74d3b7f702f1a8035b596af9dc376d030931c4c8aa94d5592a0993f95d"
+}

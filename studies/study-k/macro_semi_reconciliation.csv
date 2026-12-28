@@ -1,0 +1,18 @@
+record_type,key,label,soc_or_series,year,index_or_usd,count_2023,count_2025,emp_chg_pct,median_2023,median_2025,p90_2025,cpi_may23_to_may25_pct,real_wage_chg_pct,suppressed_states_count,unpublished_states_count,high_rse_states_count,notes
+fred_ipg3344s,IPG3344S_2021,2021 IPG3344S Annual Avg,IPG3344S,2021,92.29,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_ipg3344s,IPG3344S_2022,2022 IPG3344S Annual Avg,IPG3344S,2022,100.0,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_ipg3344s,IPG3344S_2023,2023 IPG3344S Annual Avg,IPG3344S,2023,103.29,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_ipg3344s,IPG3344S_2024,2024 IPG3344S Annual Avg,IPG3344S,2024,109.8,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_ipg3344s,IPG3344S_2025,2025 IPG3344S Annual Avg,IPG3344S,2025,118.23,12,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_ipg3344s,IPG3344S_2026,"2026 IPG3344S (Jan-Nov, Partial)",IPG3344S,2026,128.68,11,,,,,,,,0,0,0,FRED SA index (2017=100); latest observation 2026-11-01 = 137.2.
+fred_context,IPG334S_2021_2025,IPG334S Computer/Electronic Mfg,IPG334S,2025,111.74,105.92,111.74,18.53,94.27,111.74,,,,0,0,0,Macro context only (not semiconductor-only); 2026 partial avg = 118.46 (11 mo).
+fred_context,TLMFGCONS_2021_2025,Census C30 Total Mfg Construction SAAR ($M),TLMFGCONS,2025,215364.83,202151.25,215364.83,162.81,81948.5,215364.83,,,,0,0,0,Macro context only (not semiconductor-only); 2026 partial avg = 174529.8 (10 mo).
+bls_national_soc,SOC_17_2072,Electronics Engineers,17-2072,2025,,96410,96900,0.5082,119200,130220,206960,5.7,3.3529,1,1,1,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2041,Chemical Engineers,17-2041,2025,,21140,21070,-0.3311,112100,125040,182880,5.7,5.5273,2,6,5,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2071,Electrical Engineers,17-2071,2025,,185430,198750,7.1833,106950,120630,184300,5.7,6.7077,0,0,1,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_2131,Materials Engineers,17-2131,2025,,24630,22770,-7.5518,104100,112860,175720,5.7,2.5677,0,6,2,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_17_3023,Electrical/Electronic Techs,17-3023,2025,,97420,95130,-2.3506,72800,78190,115700,5.7,1.6111,0,0,0,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_national_soc,SOC_51_9141,Semiconductor Proc. Techs,51-9141,2025,,26450,31460,18.9414,45850,51430,82540,5.7,6.1203,3,30,5,National all-industry BLS OEWS straight-time gross wages deflated by CPI-U CUUR0000SA0.
+bls_cpi_u,CPI_U_MAY,BLS CPI-U All Urban Consumers (May 2023 to May 2025),CUUR0000SA0,2025,,,,,304.127,321.465,,5.7,,0,0,0,Applied exclusively to May 2023 to May 2025 BLS OEWS straight-time median wages.
+qcew_sector,QCEW_3344_PRIV,QCEW NAICS 3344 Private,3344_OWN5,2025,,6916,7120,-3.09,394798,382590,,,,5,1,0,5 suppressed N states in 2025 kept blank.
+qcew_sector,QCEW_334413_PRIV,QCEW NAICS 334413 Private,334413_OWN5,2025,,2427,2532,-3.19,197239,190941,,,,19,1,0,Narrow semiconductor device mfg; 19 suppressed N states in 2025 kept blank.

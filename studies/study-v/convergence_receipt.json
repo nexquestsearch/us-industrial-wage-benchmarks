@@ -1,0 +1,116 @@
+{
+  "schema": "nexquest-convergence-receipt/v2",
+  "audit_mode": "local_deterministic",
+  "study_slug": "us-engineering-plant-leadership-regional-pay-premiums",
+  "verified_utc": "2026-12-24T01:47:54Z",
+  "integrity_gate_passed": true,
+  "integrity_gate_violation_count": 0,
+  "tier1_backend": "local_python",
+  "tier2_backend": "local_python",
+  "tier1_model": "deterministic_v2",
+  "tier2_model": "deterministic_cross_verify_v2",
+  "required_clean_passes": 2,
+  "consecutive_clean_passes": 2,
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "tier": "local_deterministic",
+      "backend": "local_python",
+      "model": "deterministic_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 1,
+          "role": "chief_data_scientist",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 1,
+          "role": "senior_trade_editor",
+          "tier": "local_deterministic",
+          "backend": "local_python",
+          "model": "deterministic_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "tier": "local_cross_verify",
+      "backend": "local_python",
+      "model": "deterministic_cross_verify_v2",
+      "clean_pass": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 0,
+      "roles": [
+        {
+          "round_num": 2,
+          "role": "chief_data_scientist",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Chief Data Scientist audit (10 exhaustive checks across CSVs, manifest, ratios, panel flags, and provenance) passed with 0 findings.",
+          "raw_output_sha256": "d5cd26fcae574067e68707fd097dcf32a8313e882b9a6b0cdca5cc3378d482db",
+          "error": ""
+        },
+        {
+          "round_num": 2,
+          "role": "senior_trade_editor",
+          "tier": "local_cross_verify",
+          "backend": "local_python",
+          "model": "deterministic_cross_verify_v2",
+          "passed": true,
+          "p0_findings": [],
+          "p1_findings": [],
+          "p2_findings": [],
+          "summary": "Local deterministic Senior Trade Editor audit (10 exhaustive checks across COI, dataset definitions, brand copy, unit stutters, HTML, and 5-page PDF layout/footnotes/checksums) passed with 0 findings.",
+          "raw_output_sha256": "203a96b8dba1469793e807daed1d6c5734d2e11e4345183c738401d1f8ddd1dd",
+          "error": ""
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "chart-metro-eng-mgr-pay-premium-top12.png": "cde544dc6667d723f977ce234fbc24c6da2a7e681e91cc146173c2f65fb32f89",
+    "chart-metro-plant-vs-eng-mgr-top12.png": "f1e7582a96f218cdb1db9f88dbe0fa38298215d1e26fe2e241718cf02b4fe9a6",
+    "chart-state-eng-mgr-prem-vs-lq.png": "a06f77e5a8e36b41ed3d08c805e1d307679075b42ce273ad4332ebd1beabdd72",
+    "data.csv": "d1a8414e8864a0004e8f90a8c343616763485ec88f9207e6d37fd48279b37709",
+    "index.html": "079fccc0b01d14289b84edab18838afd397c1f003b88c146ea8e7c087e536f50",
+    "macro_8soc_2023_2025.csv": "60d2a55c4ae734971d5a286f89cc8d02a987e8f93a4f58732b66ba8b8faa5d17",
+    "novelty_receipt.json": "2eb695d97ca0be133316726d25a13dee25cbd2c2b0f615d17121b20afd63f63a",
+    "reproducible_queries.json": "7866f7b4237f8182e2cebbb9e0b453b39a7ca0baf9a7bc16c36e30278887d273",
+    "research_manifest.json": "6537d6d91769bf4f5a1a1dba5e9c99f906ba48d63fdce57baa81ba5ec9a914a7",
+    "state_regional_premiums.csv": "7fc4e6b2c6fc81400688a6c68d89714ebd79ee522c17fb84cf0550f27a9850ae",
+    "study.md": "0f866ab2405f279f2bf0de620cdeddaf736f5f0585dfe69d64140a56658aafad",
+    "us-engineering-plant-leadership-regional-pay-premiums_verification_brief.pdf": "50e1a7241c68fc6bb17c384a7718fc058055c405b1d6bb7163996919bf0a13c2"
+  },
+  "bundle_sha256": "04b87147bb941c9e788cfac7b294bfced28666b71905d80c7c69d1d6faae0f88",
+  "passed": true,
+  "receipt_sha256": "e2d4f184140b6e8b1c3006203b69a89109230aca196cd876d1f8987c258f12a0"
+}
