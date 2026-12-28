@@ -62,9 +62,9 @@ Total compiled rows: **408** in `benchmarks.csv`/`benchmarks.json`, **58** ranke
 
 ## Cross-Record Original Research Studies (A-V)
 
-All 22 primary-data U.S. industrial, construction, engineering, manufacturing, and energy workforce studies ( through , CC BY 4.0) are archived under [](./studies/README.md) with reproducible CSVs, SHA-256 checksums, , , and 5-page Verification Brief PDFs.
+All 22 primary-data U.S. industrial, construction, engineering, manufacturing, and energy workforce studies (`study-a` through `study-v`, CC BY 4.0) are archived under [`studies/`](./studies/README.md) with reproducible CSVs, SHA-256 checksums, `CITATION.cff`, `datapackage.json`, and 5-page Verification Brief PDFs.
 
 - Canonical Research Hub: https://nexquestsearch.com/resources/
 - Machine Catalog: https://nexquestsearch.com/resources/catalog.json
-- Methodology & dataset inquiries:  (NexQuest Search, https://nexquestsearch.com/contact/)
+- Methodology & dataset inquiries: `research@nexquestsearch.com` (NexQuest Search, https://nexquestsearch.com/contact/)
 - Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25224167
